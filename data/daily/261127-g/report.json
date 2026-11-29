@@ -1463,10 +1463,18 @@
     {
       "handle": "key_official",
       "category": "",
-      "summary": "公开『Summer Pockets Sunnyside Stories』下载版预约，并举办anemoi广播直播。",
+      "summary": "公开『Summer Pockets Sunnyside Stories』下载版预约。",
       "via": [],
       "sources": [
-        "x:2126241367613682144",
+        "x:2126241367613682144"
+      ]
+    },
+    {
+      "handle": "key_official",
+      "category": "",
+      "summary": "预告 anemoi 官方Web电台直播。",
+      "via": [],
+      "sources": [
         "x:2126254386175463919"
       ]
     },

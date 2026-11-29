@@ -33,6 +33,18 @@
       "authorized_on": "2026-11-29",
       "authorized_by": "用户（2026-11-29 周报专项优化：版本与哈希追踪）",
       "reason": "provenance.prompt_version 不再硬编码 1，改为读取真实题面版本；同时写入题面/输入/Schema/Rules 哈希。"
+    },
+    {
+      "path": "data/daily/261128-g/report.json",
+      "authorized_on": "2026-11-29",
+      "authorized_by": "用户（2026-11-29：虹彩都市不得混入 Summer Pockets Sunnyside Stories）",
+      "reason": "把 key_official 与 bili_39471072 两条混合概括按作品/事件拆开，来源逐条归位；不删事实、只消除跨作品误归属与误判非新作。"
+    },
+    {
+      "path": "data/daily/261127-g/report.json",
+      "authorized_on": "2026-11-29",
+      "authorized_by": "用户（2026-11-29：Summer Pockets Sunnyside Stories 应判新作）",
+      "reason": "把 Sunnyside Stories 下载版预约与无关 anemoi 电台直播拆成两行，避免整组被强制词压进非新作栏目。"
     }
   ],
   "batches": [

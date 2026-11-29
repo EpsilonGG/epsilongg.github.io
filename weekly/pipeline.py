@@ -412,11 +412,14 @@ def classify(records: list[dict], corpus: dict, identity: Identity, rules: dict,
         source_conflict = False
         cn_titles = strict + loose
         if source_titles and cn_titles:
-            repaired = next(
+            # 一条来源可能同时提到系列名与更具体的作品名。原推补全要取**最长**
+            # 命中的那个，否则「SummerPockets」会把同一推里的
+            # 「SummerPocketsSunnysideStories」压回母系列，新作标签跟着失效。
+            repaired = max(
                 (s for s in source_titles for c in cn_titles
                  if _norm_text(c) and (_norm_text(c) in _norm_text(s)
                                        or _norm_text(s) in _norm_text(c))),
-                "")
+                key=lambda s: len(_norm_text(s)), default="")
             if repaired and repaired != cn_titles[0]:
                 work, work_basis = repaired, "source+verbatim"
             elif not any(c in source_titles for c in cn_titles):

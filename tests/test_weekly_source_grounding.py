@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import importlib
 import importlib.util
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -133,11 +134,53 @@ class SourceFirstRoutingTests(unittest.TestCase):
         # 中文题名在原推里也确实出现，所以不算冲突；只是不能让同推的主题歌顶掉它。
         self.assertFalse(rec["source_conflict"])
 
+    def test_parent_series_title_does_not_override_specific_new_work(self):
+        original = (
+            "『Summer Pockets』の新作『Summer Pockets Sunnyside Stories』"
+            "マスターアップしました！12月18日発売"
+        )
+        data = _corpus(
+            original,
+            "『Summer Pockets Sunnyside Stories』装盘完成，12月18日发售；同日直播并办人气投票。",
+            ["SummerPockets", "SummerPocketsSunnysideStories"],
+            chinese_titles=["SummerPocketsSunnysideStories"],
+        )
+        result = pipeline.run(data, RULES)
+        rec = result["records"][0]
+        self.assertEqual(rec["work"], "SummerPocketsSunnysideStories")
+        self.assertEqual(rec["work_canonical"], "SummerPocketsSunnysideStories")
+        item = result["sections"][0]["items"][0]
+        self.assertEqual(item["display_column"], config.NEW)
+
     def test_source_text_is_carried_into_evidence(self):
         data = _corpus(YUZU_ORIGINAL, "海外版确认", ["ライムライト・レモネードジャム"])
         result = pipeline.run(data, RULES)
         self.assertIn("発売が決定", result["records"][0]["source_text"])
         self.assertIn("source_text", result["sections"][0]["items"][0])
+
+
+class DailyContentWorkSplitTests(unittest.TestCase):
+    """2026-11-29：日报概括不得把两部作品压成一行。"""
+
+    def _people(self, issue: str) -> list[dict]:
+        path = ROOT / "data" / "daily" / issue / "report.json"
+        return json.loads(path.read_text(encoding="utf-8")).get("people") or []
+
+    def test_261128_mixed_work_rows_are_split(self):
+        for person in self._people("261128-g"):
+            summary = str(person.get("summary") or "")
+            self.assertFalse(
+                "虹彩都市" in summary
+                and ("Summer Pockets Sunnyside Stories" in summary
+                     or "夏日口袋新作" in summary or "サマポケ" in summary),
+                f"仍有跨作品概括：{person.get('handle')} / {summary}",
+            )
+
+    def test_261127_sunnyside_preorder_is_not_tied_to_anemoi_radio(self):
+        rows = [str(p.get("summary") or "") for p in self._people("261127-g")]
+        self.assertIn("公开『Summer Pockets Sunnyside Stories』下载版预约。", rows)
+        self.assertIn("预告 anemoi 官方Web电台直播。", rows)
+        self.assertFalse(any("下载版预约" in s and "anemoi" in s for s in rows))
 
 
 if __name__ == "__main__":
