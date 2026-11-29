@@ -18,10 +18,11 @@ from __future__ import annotations
 import html
 import json
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
-from .config import OUT, read_json, write_text
+from .config import OUT, load_rules, read_json, write_text
+from .image_preview import game_key
 
 # ---------- 纯文字正本 ----------
 
@@ -128,9 +129,17 @@ def _image_index() -> dict[str, list[dict]]:
     if not path.is_file():
         return {}
     data = read_json(path)
+    cfg = (load_rules().get("image_governance") or {})
+    rank = {name: i for i, name in enumerate(cfg.get("role_rank") or [])}
     idx: dict[str, list[dict]] = defaultdict(list)
-    for row in data.get("eligible") or []:
-        idx[str(row.get("game") or "")].append(row)
+    pool = list(data.get("eligible") or []) + list(data.get("reused") or [])
+    for row in pool:
+        key = str(row.get("game_key") or game_key(row.get("game") or ""))
+        if key:
+            idx[key].append(row)
+    for key in idx:
+        idx[key].sort(key=lambda r: (rank.get(r.get("image_role") or "gameplay", 99),
+                                     -len(str(r.get("sentence") or ""))))
     return idx
 
 
@@ -145,25 +154,29 @@ def _insert_images(text: str, idx: dict[str, list[dict]],
     out: list[str] = []
     game = ""
     used: set[str] = set()
+    per_game: Counter[str] = Counter()
+    cap = int((load_rules().get("image_governance") or {}).get("max_per_game") or 3)
     n = 0
     for line in text.splitlines():
         if line.startswith("#### "):
-            game = line[5:].strip()
+            game = game_key(line[5:].strip())
             out.append(line)
             continue
         if line.startswith("- ") and game:
             body = _SOURCE_TAIL.sub("", line[2:])
             best = None
-            for row in idx.get(game, []):
-                sentence = str(row.get("sentence") or "")
-                if not sentence or row["item_key"] in used:
-                    continue
-                if body.endswith(sentence):
-                    if best is None or len(sentence) > len(str(best.get("sentence") or "")):
-                        best = row
+            if per_game[game] < cap:
+                for row in idx.get(game, []):
+                    sentence = str(row.get("sentence") or "")
+                    if not sentence or row["item_key"] in used:
+                        continue
+                    if body.endswith(sentence):
+                        if best is None or len(sentence) > len(str(best.get("sentence") or "")):
+                            best = row
             out.append(line)
             if best is not None:
                 used.add(best["item_key"])
+                per_game[game] += 1
                 if prefer_local:
                     src = ((best.get("local_images") or [None])[0]
                            or (best.get("images") or [""])[0])

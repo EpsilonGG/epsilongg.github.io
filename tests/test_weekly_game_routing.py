@@ -191,7 +191,7 @@ class SectionOrderTests(unittest.TestCase):
     def _sec(column: str, label: str, rank: tuple) -> dict:
         return {"column": column, "label": label, "rank": rank}
 
-    def test_work_view_uses_the_same_rank_as_new_column(self):
+    def test_work_sections_precede_movement_in_work_view(self):
         sections = [
             self._sec(WORK, "Zzz", (3, 0, -1, "Zzz")),
             self._sec(MOVEMENT, "ぱれっと", (1, 8, -2, "ぱれっと")),
@@ -200,7 +200,8 @@ class SectionOrderTests(unittest.TestCase):
             self._sec(INDUSTRY, "业界号", (0, 0, -9, "业界号")),
         ]
         ordered = [s["label"] for s in sorted(sections, key=section_sort_key)]
-        self.assertEqual(ordered, ["Key", "ぱれっと", "ALICESOFT", "Zzz", "业界号"])
+        # 2026-11-29：作品大单元先于品牌大单元；各自内部仍按原 rank 排。
+        self.assertEqual(ordered, ["Key", "Zzz", "ぱれっと", "ALICESOFT", "业界号"])
 
     def test_relative_order_of_work_sections_is_unchanged(self):
         work = [

@@ -17,7 +17,7 @@ from datetime import date, datetime
 
 from .config import (COLUMNS, INDUSTRY, JST, MOVEMENT, NEW, WORK,
                      is_human_verdict, jst_today)
-from . import brackets, expiry
+from . import brackets, content, expiry
 from .corpus import TITLE_RE, norm_title
 from .identity import Identity
 from .source_grounding import primary_text, source_facts
@@ -224,6 +224,8 @@ def annotate(records: list[dict], rules: dict, today: date | None = None,
                   ((rules.get("no_subject") or {}).get("patterns") or [])]
     birthday_exempt = bool((rules.get("birthday") or {}).get("exempt_if_substantive"))
     expiry_cfg = rules.get("expiry") or {}
+    purity_cfg = rules.get("purity") or {}
+    temporal_cfg = rules.get("temporal") or {}
     formed_on = today or jst_today()
     evidence = []
     for rec in records:
@@ -268,6 +270,25 @@ def annotate(records: list[dict], rules: dict, today: date | None = None,
         # 无主体观后感：命中空话词且没有实质内容（栏目在 classify 之后才定）。
         rec["no_subject"] = (any(p.search(text) for p in no_subject)
                              and not rec["substantive"])
+        # 作品纯度：生日祝贺 + 作品事实时只剥句首生日前缀，作品事实与来源全留。
+        removed = ""
+        if rec["birthday"] and rec["substantive"] and purity_cfg.get("enabled", True):
+            rec["text"], removed = content.strip_mixed_birthday(rec["text"], purity_cfg)
+            if removed:
+                evidence.append({"rid": rec["rid"], "stage": "purity",
+                                 "removed_birthday_clause": removed,
+                                 "text": rec["text"][:160]})
+        # 时效性：周年历史回顾 / 已过预告改过去时；不改事实，不推断已举行。
+        temporal = content.temporal_check(rec["text"], refs or {}, list(keys),
+                                          formed_on, temporal_cfg)
+        if temporal:
+            rec["temporal_class"] = temporal.get("temporal_class") or ""
+            rec["editorial_action"] = temporal.get("editorial_action") or ""
+            if temporal.get("rewrite"):
+                rec["text"] = temporal["rewrite"]
+            if temporal.get("temporal_class") not in ("", "current"):
+                evidence.append({"rid": rec["rid"], "stage": "temporal",
+                                 "text": rec["text"][:160], **temporal})
         if hit_forced or rec["birthday"] or rec["expiry"] or rec.get("expired_sources"):
             evidence.append({"rid": rec["rid"], "forced_column": hit_forced,
                              "birthday": rec["birthday"],
@@ -305,6 +326,9 @@ def prefilter(records: list[dict], identity: Identity, rules: dict) -> list[dict
         stale = rec.get("expiry") or {}
         if stale.get("drop"):
             verdict, reason = "drop", "过期贩售：" + str(stale.get("why") or "")
+        elif (rec.get("expired_sources") and "未来发售" not in str(stale.get("why") or "")):
+            verdict, reason = ("review",
+                               "部分来源过期且其余没有未来发售信号，留人工确认（不自动删）")
         elif rec["forced_column"]:
             verdict, reason = ("admit",
                                f"栏目强制词 → {rec['forced_column']}：优先于筛除池"
@@ -810,6 +834,11 @@ def build_sections(records: list[dict], corpus: dict, identity: Identity,
             "origin": rec["origin"], "verdict": rec["verdict"],
             "human_locked": bool(rec.get("human_override")),
             "account_class": rec["account_class"], "classify_reason": rec["classify_reason"],
+            "event_signature": rec.get("event_signature") or {},
+            "merged_from": list(rec.get("merged_from") or []),
+            "temporal_class": rec.get("temporal_class") or "",
+            "editorial_action": rec.get("editorial_action") or "",
+            "purity_flags": rec.get("purity_flags") or {},
             "work": rec["work"], "work_canonical": canonical,
             "work_basis": rec["work_basis"],
             "source_text": rec.get("source_text") or "",
@@ -857,12 +886,18 @@ def section_sort_key(section: dict) -> tuple:
     栏里由品牌动向合并进来的大单元被整段压到末尾——梯队 1 的 Key / ぱれっと
     会排在一堆梯队 3 品牌之后，两栏看起来用了两套排序。
 
-    现在两栏共用同一份 rank：归栏三值不再参与比较，作品情报与品牌动向派生的
-    大单元按 (梯队 → 梯队内顺序 → 条目数降序 → 名称) 混排，业界动向单独垫底。
-    新作栏全由作品情报派生，相对顺序不变；改的只是作品情报栏的品牌顺序。
+    两栏共用同一份 rank：作品情报与品牌动向派生的大单元按
+    (梯队 → 梯队内顺序 → 条目数降序 → 名称) 排序，业界动向单独垫底。
+    2026-11-29 用户裁决反转了 11-12 的混排口径：作品大单元先于品牌大单元，
+    新作栏全由作品情报派生，相对顺序不变。
     `decisions.section_order` 直接取这份顺序，出稿 / 筛选页 JS 都不用另算。
     """
-    return (section["column"] == INDUSTRY, section["rank"], section["label"])
+    # 2026-11-29 用户裁决：游戏作品大单元排在品牌大单元之前。
+    # 展示栏仍沿用「新作 / 作品情报」两栏，品牌动向不另起第五栏；这里只改
+    # 作品情报栏内部的顺序，不动 display_columns 与编辑器位置映射。
+    return (section["column"] == INDUSTRY,
+            section["column"] == MOVEMENT,
+            section["rank"], section["label"])
 
 
 def apply_display_columns(sections: list[dict], rules: dict) -> set[str]:
@@ -902,9 +937,24 @@ def run(corpus: dict, rules: dict, decisions: dict | None = None) -> dict:
         rec["source_text"] = facts["text"]
         rec["source_titles"] = facts["titles"]
         rec["source_quoted_text"] = facts.get("quoted_text", "")
-    annotation = annotate(deduped, rules, refs=refs)
+    formed = jst_today()
+    annotation = annotate(deduped, rules, today=formed, refs=refs)
     filter_evidence = prefilter(deduped, identity, rules)
     classify(deduped, corpus, identity, rules, normalizer)
+    # 事件级合并必须在 classify 之后：此时才有 work_canonical 与归栏证据。
+    deduped, event_evidence, event_stats = content.merge_events(
+        deduped, refs, rules, formed)
+    # 合并把多条来源并进赢家，过期 / 生日 / 实质必须在并完的来源上重算一次；
+    # 否则被合并进来的过期来源会让成稿仍带失效贩售。
+    annotation = annotate(deduped, rules, today=formed, refs=refs)
+    filter_evidence = prefilter(deduped, identity, rules)
+    purity_evidence: list[dict] = []
+    titles = set(corpus.get("titles") or [])
+    for rec in deduped:
+        pinfo = content.purity_check(rec, titles, rules.get("purity") or {})
+        rec["purity_flags"] = pinfo
+        if pinfo.get("needs_review"):
+            purity_evidence.append(pinfo)
     rule_verdicts = {r["rid"]: r["verdict"] for r in deduped}
     # 人工裁决优先级高于规则：review/drop 可恢复，admit 也可改判或改栏目。
     overrides = (decisions or {}).get("record_verdicts") or {}
@@ -943,6 +993,8 @@ def run(corpus: dict, rules: dict, decisions: dict | None = None) -> dict:
         "sections": sections, "feeds": feeds,
         "evidence": {
             "dedupe": dedupe_evidence,
+            "event_merges": event_evidence,
+            "purity": purity_evidence,
             "prefilter": filter_evidence,
             "human_overrides": applied_overrides,
             "annotation": annotation,
@@ -976,6 +1028,10 @@ def run(corpus: dict, rules: dict, decisions: dict | None = None) -> dict:
         },
         "stats": {
             "raw_records": len(raw), "after_dedupe": len(deduped),
+            "event": event_stats,
+            "purity_review": len(purity_evidence),
+            "temporal_rewritten": sum(
+                1 for r in deduped if r.get("editorial_action") == "rewrite_keep"),
             "prose_only_rows": len(prose_only),
             "verdicts": {v: sum(1 for r in deduped if r["verdict"] == v)
                          for v in ("admit", "review", "drop")},

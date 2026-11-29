@@ -35,7 +35,9 @@ import html
 import json
 import os
 import re
+import unicodedata
 import urllib.request
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from . import media_backfill
@@ -46,6 +48,23 @@ XREADER = Path(__file__).resolve().parent.parent / "data" / "xreader" / "galgame
 PHOTO_TAIL = re.compile(r"\d+$")
 X_KEY = re.compile(r"^x:\d+$", re.I)
 X_STATUS = re.compile(r"(?:x|twitter)\.com/[^/\s]+/status/\d+", re.I)
+
+
+def game_key(name: str) -> str:
+    """作品归一键：只用于把标题变体（３/3、全半角、符号）聚到同一部游戏。"""
+    text = unicodedata.normalize("NFKC", str(name or ""))
+    text = re.sub(r"[『』《》〈〉「」*#\s　·・:：/\\\-—_.,，。！？!?]+", "", text)
+    return text.lower()
+
+
+def image_role(text: str, cfg: dict) -> str:
+    """按同推文本判断图片角色；不读图像内容，判不出就记 gameplay。"""
+    body = str(text or "")
+    for role in cfg.get("role_rank") or ["key_visual", "character", "logo", "gameplay", "promo"]:
+        patterns = (cfg.get("role_patterns") or {}).get(role) or []
+        if any(re.search(str(p), body, re.I) for p in patterns):
+            return role
+    return "gameplay"
 
 
 def is_x_source(key: str, ref: dict | None) -> bool:
@@ -114,6 +133,7 @@ def _photo_link(tweet_url: str, suffix: str, index: int) -> str:
 def build_preview(rules: dict, data: dict, corpus: dict) -> tuple[dict, dict]:
     """挑出「第一/第二档 + 有作品名 + 原推带图」的小条目，并保留全库诊断。"""
     cfg = rules.get("image_preview") or {}
+    image_cfg = rules.get("image_governance") or {}
     tiers = {int(t) for t in (cfg.get("tiers") or [1, 2])}
     suffix = str(cfg.get("photo_suffix") or "/photo/1")
     media, media_stats = load_media()
@@ -187,6 +207,18 @@ def build_preview(rules: dict, data: dict, corpus: dict) -> tuple[dict, dict]:
             "reason": reason,
         })
     used_keys: set[str] = set()
+    multi_language = [re.compile(str(p)) for p in
+                      (image_cfg.get("forced_multi_language") or [])]
+    forced: set[str] = set()
+    for section in data["sections"]:
+        for item in section["items"]:
+            gkey = game_key(item.get("group_label") or item.get("work_canonical") or "")
+            if not gkey:
+                continue
+            text = " ".join([str(item.get("sentence") or ""),
+                             str(item.get("source_text") or "")])
+            if item.get("new_work") or any(p.search(text) for p in multi_language):
+                forced.add(gkey)
 
     for section in data["sections"]:
         brand = section["label"]
@@ -211,10 +243,17 @@ def build_preview(rules: dict, data: dict, corpus: dict) -> tuple[dict, dict]:
                     reasons.append(f"第 {tier} 档（只放 {sorted(tiers)} 档）")
                 photo_links = [_photo_link(tweet_url, suffix, i)
                                for i in range(len(images))] if tweet_url else []
+                role_text = " ".join([str(item.get("sentence") or ""),
+                                      str((refs.get(key) or {}).get("origin_text")
+                                          or (refs.get(key) or {}).get("text") or "")])
+                role = image_role(role_text, image_cfg)
                 entry = {
                     "item_key": item["key"], "section_key": section["key"],
                     "column": section["column"], "brand": brand, "tier": tier,
                     "game": item.get("group_label") or "",
+                    "game_key": game_key(item.get("group_label")
+                                         or item.get("work_canonical") or ""),
+                    "image_role": role, "image_subject": role,
                     "sentence": str(item.get("sentence") or ""),
                     "in_default_draft": item["key"] not in deleted,
                     "tweet_key": key, "tweet_url": tweet_url,
@@ -244,14 +283,55 @@ def build_preview(rules: dict, data: dict, corpus: dict) -> tuple[dict, dict]:
             merged[row["key"]] = row
     diagnostics = sorted(merged.values(), key=lambda r: (not r["used_by_draft"], r["key"]))
 
+    # 补图（低耦合）：只在本期 X 图片池里找同一作品 origin_titles 命中的图，
+    # 不跨期读取构建产物、不联网补抓。命中后作为最低优先候选，仍要过 1-3 张上限。
+    with_images = {e.get("game_key") or "" for e in eligible}
+    reused: list[dict] = []
+    for key, images in sorted(media.items()):
+        ref = refs.get(key) or {}
+        titles = {game_key(t) for t in (ref.get("origin_titles") or [])}
+        for g in sorted((titles & forced) - with_images):
+            url = str(ref.get("url") or "")
+            reused.append({
+                "item_key": f"reuse:{key}:{g}", "section_key": "",
+                "column": WORK, "brand": "", "tier": 0,
+                "game": g, "game_key": g,
+                "image_role": "reused", "image_subject": "reused",
+                "sentence": "", "in_default_draft": True,
+                "tweet_key": key, "tweet_url": url,
+                "images": images,
+                "photo_links": [_photo_link(url, suffix, i) for i in range(len(images))] if url else [],
+                "raw_images": raw_by_key.get(key, len(images)),
+                "media_source": provenance.get(key, "crawl"),
+                "qualified": True, "skip_reasons": [],
+            })
+            with_images.add(g)
+
     game_items_t12 = sum(
         1 for s in data["sections"]
         if s["column"] == WORK and identity.tier_for(s["label"]) in tiers
         for i in s["items"]
         if i.get("group_label") not in ("", "未标注作品") and i.get("work_canonical")
     )
+    with_images = {e["game_key"] for e in (eligible + reused)
+                   if e.get("qualified") and e.get("game_key")}
+    coverage = {
+        "enabled": bool(image_cfg.get("enabled", True)),
+        "max_per_game": int(image_cfg.get("max_per_game") or 3),
+        "forced_games": sorted(forced),
+        "forced_with_image": sorted(forced & with_images),
+        "forced_missing": [
+            {"game": g, "reason": "当前 X 来源合格池无该作品图片；B站图片不进图片栏"}
+            for g in sorted(forced - with_images)],
+        "all_games_with_image": sorted(with_images),
+        "raw_game_variants": len({e.get("game") or "" for e in eligible}),
+        "canonical_games_with_image": len(with_images),
+        "role_counts": dict(Counter(e.get("image_role") or "gameplay" for e in eligible)),
+        "reused_count": len(reused),
+        "non_x_images_skipped": media_stats.get("non_x_images_skipped", 0),
+    }
     payload = {
-        "schema_version": 2,
+        "schema_version": 3,
         "generator": "weekly/image-preview/2",
         "experimental": True,
         "integrated_into_draft": False,
@@ -280,7 +360,9 @@ def build_preview(rules: dict, data: dict, corpus: dict) -> tuple[dict, dict]:
             "qualified_from_crawl": sum(1 for e in eligible if e["media_source"] == "crawl"),
             "qualified_from_backfill": sum(1 for e in eligible if e["media_source"] == "backfill"),
         },
+        "coverage": coverage,
         "eligible": eligible,
+        "reused": reused,
         "diagnostics": diagnostics,
     }
     return payload, {"tiers": sorted(tiers), "suffix": suffix}
@@ -671,5 +753,6 @@ def build(rules: dict | None = None) -> dict:
     if cfg.get("measure_storage", True):
         payload["storage"] = measure_storage(payload, rules)
     write_json(OUT / "image-preview-data.json", payload)
+    write_json(OUT / "image-coverage.json", payload.get("coverage") or {})
     render_html(payload, OUT / "image-preview.html")
     return payload

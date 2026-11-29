@@ -302,10 +302,16 @@ def cmd_check(_args) -> int:
     # 守恒：去重丢掉的记录 + 存活记录 = 原始记录；三种结论之和 = 存活记录。
     dedupe_ev = read_json(EVIDENCE / "dedupe.json")["dropped_records"]
     dropped = sum(len(x["dropped"]) for x in dedupe_ev)
+    event_path = EVIDENCE / "event-merges.json"
+    merged = 0
+    if event_path.is_file():
+        merged = sum(len(x.get("dropped") or [])
+                     for x in read_json(event_path)
+                     if x.get("stage") == "event_merge")
     raw = manifest["stats"]["raw_records"]
     after = manifest["stats"]["after_dedupe"]
-    if dropped + after != raw:
-        problems.append(f"去重守恒失败：{raw} ≠ {after} + {dropped}")
+    if dropped + merged + after != raw:
+        problems.append(f"去重守恒失败：{raw} ≠ {after} + {dropped} + {merged}（事件合并）")
     verdicts = manifest["stats"]["verdicts"]
     if sum(verdicts.values()) != after:
         problems.append(f"筛除池守恒失败：{verdicts} 之和 ≠ {after}")
@@ -592,6 +598,12 @@ def cmd_check(_args) -> int:
                 break
             if row.get("media_source") not in ("crawl", "backfill"):
                 problems.append(f"图片栏目条目缺图片来源标记：{row['item_key']}")
+                break
+        for row in ip.get("reused") or []:
+            img_key = str(row.get("tweet_key") or "")
+            if not row.get("game_key") or not row.get("images") \
+                    or not image_preview.is_x_source(img_key, img_refs.get(img_key) or {}):
+                problems.append(f"复用图片来源不合法：{img_key}")
                 break
     # 2026-11-10：有图推文不论几张只取第一张；sidecar 原始数据不裁剪。
     if (OUT / "image-preview-data.json").is_file():

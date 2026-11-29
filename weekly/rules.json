@@ -621,5 +621,72 @@
       "セール",
       "割引"
     ]
+  },
+  "event_merge": {
+    "enabled": true,
+    "apply_to": ["作品情报"],
+    "require_work": true,
+    "event_types": [
+      {"name": "sales_change", "patterns": ["销售中止|販売中止|延期|取消|变更|変更"]},
+      {"name": "production_complete", "patterns": ["制作完成|完成制作|完工"]},
+      {"name": "order_deadline", "patterns": ["受注|受理|締切|截止|预约.*截止|予約.*締切"]},
+      {"name": "reservation", "patterns": ["预约|予約"]},
+      {"name": "countdown", "patterns": ["倒数|倒计时|カウントダウン|あと\\d+日"]},
+      {"name": "store_event", "patterns": ["快闪|咖啡店|主题店|店舗|门店|イベント|线下活动"]},
+      {"name": "release", "patterns": ["发售|発売|正式上线|上线|登陆|Steam"]}
+    ],
+    "objects": [
+      {"name": "抱枕套", "patterns": ["抱枕套|抱き枕カバー"]},
+      {"name": "下载版", "patterns": ["下载版|ダウンロード版|FANZA"]},
+      {"name": "实体版", "patterns": ["实体版|パッケージ版|初回限定版"]},
+      {"name": "限定商品", "patterns": ["限定商品|グッズ|周边"]},
+      {"name": "活动", "patterns": ["活动|イベント|菜单|メニュー"]}
+    ],
+    "versions": [
+      {"name": "第四弹", "patterns": ["第四弹|第四弾"]},
+      {"name": "Steam", "patterns": ["Steam|steam"]},
+      {"name": "FANZA", "patterns": ["FANZA|fanza"]},
+      {"name": "门店", "patterns": ["门店|店舗|PC游戏门店"]}
+    ],
+    "fact_patterns": [
+      "\\d{1,2}月\\d{1,2}日",
+      "第四弹|第四弾",
+      "23时59分|23:59|23時59分",
+      "完全受注生产|完全受注生産",
+      "优惠券|クーポン",
+      "制作完成|完成制作|完工",
+      "实体版销售中止|初回限定版实体销售中止"
+    ],
+    "note": "2026-11-29 内容编排：同一作品 + 同一事件类型 + 同一对象 + 同一批次 + 同一归一日期才算同一事件；版本/时刻只作为补充事实，不进签名。选主条按信息完整度（日期/时刻/批次/条件/来源），不按最新或最长；所有来源与新增事实留证，裁决不一致进 review。"
+  },
+  "purity": {
+    "enabled": true,
+    "birthday_prefix": [
+      "^给.{1,12}过生日[，,](?:同时|并|还|又)?",
+      "^.{0,8}生日快乐[，,](?:同时|并|还|又)?"
+    ],
+    "note": "作品条目只收作品事实。生日祝贺与作品事实同句时，只剥掉句首生日前缀，事实留在来源证据里；发现其它作品名时只标记 review，不猜测拆分。"
+  },
+  "temporal": {
+    "enabled": true,
+    "anniversary": ["满\\d+年|\\d+周年|迎来.{0,12}周年"],
+    "notice": ["预告|予告|计划于|予定"],
+    "long_value": ["评论栏目|新一篇|更新|特辑|インタビュー|staff|スタッフ"],
+    "held_evidence": ["已举行|举办完毕|举行了|開催終了|開催済み"],
+    "note": "按 JST 成形日与来源发布日判断时态，不按推文发布时间直接删。周年保留历史语态；已过预告若有长期价值改「曾预告」，绝不写成已举行；无价值且不确定进 review。"
+  },
+  "image_governance": {
+    "enabled": true,
+    "max_per_game": 3,
+    "min_per_forced_game": 1,
+    "forced_multi_language": ["简体中文|繁体中文|中文版|官中|多语言|多言語|English|英语"],
+    "role_rank": ["key_visual", "character", "logo", "gameplay", "promo"],
+    "role_patterns": {
+      "key_visual": ["主视觉|キービジュアル|メインビジュアル|\\bKV\\b"],
+      "character": ["角色|キャラ|ヒロイン|抱き枕カバー|抱枕套"],
+      "logo": ["Logo|ロゴ|标志"],
+      "promo": ["折扣|优惠|クーポン|セール|倒计时|カウントダウン|締切|受注|预约|予約"]
+    },
+    "note": "图片按规范作品名汇总，每部游戏通常 1-3 张；按 主视觉 > 角色 > Logo > 游戏画面 > 纯促销 排序。分类依据是同推文本与已有字段，不读图像内容；无法确认归属的图片不自动挂载。"
   }
 }

@@ -152,6 +152,11 @@ def build_review_pool(result: dict) -> list[dict]:
             ],
             "day": rec.get("day") or "",
             "column": rec.get("column") or "",
+            "event_signature": rec.get("event_signature") or {},
+            "merged_from": list(rec.get("merged_from") or []),
+            "temporal_class": rec.get("temporal_class") or "",
+            "editorial_action": rec.get("editorial_action") or "",
+            "purity_flags": rec.get("purity_flags") or {},
             "account_class": rec.get("account_class") or "",
             "default_deleted": bool(rec.get("birthday") and not rec.get("birthday_exempt")),
             "human_override": bool(rec.get("human_override")),
@@ -489,10 +494,15 @@ def render_material(result: dict, data: dict) -> str:
     lines += ["", "## 九、栏目强制词 / 生日词标注（优先于筛除池）", ""]
     for a in result["evidence"]["annotation"]:
         flags = []
-        if a["forced_column"]:
+        if a.get("forced_column"):
             flags.append("强制归 " + a["forced_column"])
-        if a["birthday"]:
+        if a.get("birthday"):
             flags.append("生日默认不入初稿")
+        if a.get("stage") == "purity":
+            flags.append("剥离生日前缀：" + str(a.get("removed_birthday_clause") or ""))
+        if a.get("stage") == "temporal":
+            flags.append(f"时态 {a.get('temporal_class') or '-'} → "
+                         f"{a.get('editorial_action') or '-'}")
         lines.append(f"- **{a['rid']}** {' / '.join(flags)}：{a['text']}")
     if not result["evidence"]["annotation"]:
         lines.append("- （无）")
@@ -526,6 +536,27 @@ def render_all(result: dict, out_dir, decisions: dict | None = None) -> dict:
         rv = dict(base.get("record_verdicts") or {})
         rv.update(human_rv)
         merged["record_verdicts"] = rv
+        # 规则改写句子会换掉 item key（ digest 变了）。旧 decisions 里的陈旧 key
+        # 不能把新条目挡在正文外；只保留仍存在的 key，并补回本次新增的条目。
+        base_io = base.get("item_order") or {}
+        base_item_keys = {k for keys in base_io.values() for k in keys}
+        valid = {
+            "deleted_items": base_item_keys,
+            "deleted_sections": set(base.get("section_order") or []),
+            "deleted_highlights": set(base.get("highlight_order") or []),
+        }
+        for field, keys in valid.items():
+            merged[field] = [k for k in (merged.get(field) or []) if k in keys]
+        base_so = list(base.get("section_order") or [])
+        prior_so = [s for s in (merged.get("section_order") or []) if s in base_so]
+        merged["section_order"] = prior_so + [s for s in base_so if s not in prior_so]
+        prior_io = merged.get("item_order") or {}
+        io: dict[str, list[str]] = {}
+        for sec in merged["section_order"]:
+            keys = list(base_io.get(sec) or [])
+            ordered = [k for k in (prior_io.get(sec) or []) if k in keys]
+            io[sec] = ordered + [k for k in keys if k not in ordered]
+        merged["item_order"] = io
         decisions = merged
     else:
         decisions = base
@@ -552,6 +583,12 @@ def render_all(result: dict, out_dir, decisions: dict | None = None) -> dict:
         "dropped_records": result["evidence"]["dedupe"],
     })
     write_json(evidence_dir / "prefilter.json", result["evidence"]["prefilter"])
+    write_json(evidence_dir / "event-merges.json",
+               result["evidence"].get("event_merges") or [])
+    write_json(evidence_dir / "purity.json", result["evidence"].get("purity") or [])
+    write_json(evidence_dir / "temporal.json",
+               [e for e in (result["evidence"].get("annotation") or [])
+                if e.get("stage") == "temporal"])
     write_json(evidence_dir / "annotation.json", result["evidence"]["annotation"])
     write_json(evidence_dir / "title-groups.json", result["evidence"]["title_groups"])
     write_json(evidence_dir / "classification.json", result["evidence"]["classification"])
