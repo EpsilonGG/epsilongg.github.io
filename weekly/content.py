@@ -77,7 +77,8 @@ def event_signature(rec: dict, refs: dict, cfg: dict, today: date) -> dict | Non
     column = str(rec.get("column") or "")
     if cfg.get("apply_to") and column not in cfg["apply_to"]:
         return None
-    text = " ".join([str(rec.get("text") or ""), str(rec.get("source_text") or "")])
+    primary = str(rec.get("text") or "")
+    text = " ".join([primary, str(rec.get("source_text") or "")])
     etype = ""
     for entry in cfg.get("event_types") or []:
         if _first(_compile(entry.get("patterns") or []), text):
@@ -93,7 +94,10 @@ def event_signature(rec: dict, refs: dict, cfg: dict, today: date) -> dict | Non
         if _first(_compile(entry.get("patterns") or []), text):
             variant = str(entry.get("name") or "")
             break
-    day = event_date(text, source_days(refs, rec.get("source_index_all") or rec.get("sources") or [], today))
+    days = source_days(refs, rec.get("source_index_all") or rec.get("sources") or [], today)
+    # Steam 登陆公告的「发售日待定」是事件本身的属性；原文里常夹着旧作周年日，
+    # 只能看中文概括有没有写死日期，否则同一批公告会因背景日期被拆成多条。
+    day = event_date(primary if etype == "platform_launch" else text, days)
     # 没有事件类型或对象就绝不合并：只靠作品名会把同一作品的所有消息压成一条。
     if not etype or not obj:
         return None
@@ -153,7 +157,11 @@ def merge_events(records: list[dict], refs: dict, rules: dict, today: date) -> t
             continue
         consumed.update(r["rid"] for r in group)
         sig = signatures[group[0]["rid"]]
-        winner = max(group, key=lambda r: (fact_score(r, sig), len(r.get("sources") or []), r["rid"]))
+        # clause 行才进 sections；让 highlight 赢会把合并后的整组从正文带走。
+        # 来源与独有事实仍从所有行并入赢家，不会因改主条而丢证据。
+        winner = max(group, key=lambda r: (
+            1 if str(r.get("origin") or "") == "clause" else 0,
+            fact_score(r, sig), len(r.get("sources") or []), r["rid"]))
         base_text = str(winner.get("text") or "").rstrip("。")
         added: list[str] = []
         for rec in group:

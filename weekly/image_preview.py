@@ -742,11 +742,26 @@ def render_html(payload: dict, path: Path) -> str:
     return doc
 
 
-def build(rules: dict | None = None) -> dict:
-    """build 不联网：sidecar 已存在就复用；要刷新先跑 `backfill-media`。"""
-    rules = rules or load_rules()
-    data = read_json(OUT / "filter-data.json")
-    corpus = read_json(OUT / "corpus.json")
+def group_keys_with_images(payload: dict, data: dict) -> set[str]:
+    """把「哪些游戏小标题有合格图」映射到 group_key，供正文排序复用。"""
+    by_game: dict[str, set[str]] = defaultdict(set)
+    for section in data.get("sections") or []:
+        for item in section.get("items") or []:
+            gk = game_key(item.get("group_label") or item.get("work_canonical") or "")
+            if gk:
+                by_game[gk].add(str(item.get("group_key") or ""))
+    out: set[str] = set()
+    for row in list(payload.get("eligible") or []) + list(payload.get("reused") or []):
+        if not row.get("qualified", True):
+            continue
+        gk = str(row.get("game_key") or "")
+        if gk:
+            out.update(k for k in by_game.get(gk, set()) if k)
+    return out
+
+
+def build_with_data(rules: dict, data: dict, corpus: dict) -> dict:
+    """同 build()，但直接吃内存里的 filter-data，不重读磁盘。"""
     cfg = (rules.get("image_preview") or {}).get("media_backfill") or {}
     payload, _ = build_preview(rules, data, corpus)
     cache_images(payload, limit=int(cfg.get("cache_limit") or 0) or None)
@@ -756,3 +771,11 @@ def build(rules: dict | None = None) -> dict:
     write_json(OUT / "image-coverage.json", payload.get("coverage") or {})
     render_html(payload, OUT / "image-preview.html")
     return payload
+
+
+def build(rules: dict | None = None) -> dict:
+    """build 不联网：sidecar 已存在就复用；要刷新先跑 `backfill-media`。"""
+    rules = rules or load_rules()
+    data = read_json(OUT / "filter-data.json")
+    corpus = read_json(OUT / "corpus.json")
+    return build_with_data(rules, data, corpus)

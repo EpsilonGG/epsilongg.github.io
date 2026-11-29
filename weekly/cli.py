@@ -40,8 +40,13 @@ def cmd_build(args) -> int:
     prior_decisions = read_json(decisions_path) if decisions_path.is_file() else None
     result = pipeline.run(data_set, rules, decisions=prior_decisions)
     data = render.render_all(result, OUT, decisions=prior_decisions)
+    # 图片合格池按本期内存数据算（先出一版 filter-data 让 image_preview 有完整
+    # 条目视图），再让有图的游戏小标题排到同品牌无图组之前重出正文 / 筛选页。
+    preview = image_preview.build_with_data(rules, data, data_set)
+    image_groups = image_preview.group_keys_with_images(preview, data)
+    data = render.render_all(result, OUT, decisions=prior_decisions,
+                             image_groups=image_groups)
     editor.render_html(data, OUT / "filter.html")
-    preview = image_preview.build(rules)
     taxonomy = taxonomy_preview.build(rules)
     routing = game_routing.build(rules)
     s = result["stats"]
@@ -877,7 +882,8 @@ def cmd_check(_args) -> int:
 def cmd_apply(_args) -> int:
     data = read_json(OUT / "filter-data.json")
     decisions = read_json(OUT / "decisions.json")
-    text = render.render_markdown(data, decisions)
+    text = render.render_markdown(data, decisions,
+                                  set(data.get("image_groups") or []))
     write_text(OUT / "draft-selected.md", text)
     print(f"apply-decisions: 已写 {OUT / 'draft-selected.md'}（{len(text.splitlines())} 行）")
     return 0

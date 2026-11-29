@@ -206,7 +206,7 @@ def _ordered(lines: list[dict], column: str, fmt: dict) -> list[dict]:
     return [x for x in lines if x["official"]] + [x for x in lines if not x["official"]]
 
 
-def collect(data: dict, decisions: dict) -> dict:
+def collect(data: dict, decisions: dict, image_groups: set[str] | None = None) -> dict:
     """把决策折算成 栏目 → 品牌 → 游戏小标题 → 行 的四层桶。
 
     行是 `{"text": "- ...", "official": bool}`。版式规则（前缀 / 前置）全部在
@@ -287,6 +287,14 @@ def collect(data: dict, decisions: dict) -> dict:
         target.append({"text": str(row["text"]), "official": False, "key": key})
         counts[column]["items"] += 1
 
+    # 品牌内部作品排序（2026-11-29 用户裁决）：有图片的组排在无图片组之前，
+    # 组内相对次序不变；只在 image_groups 给出时生效，筛选页 JS 读同一份集合。
+    if image_groups:
+        for column in columns:
+            for brand, groups in list(brands[column].items()):
+                brands[column][brand] = dict(sorted(
+                    groups.items(), key=lambda kv: kv[0] not in image_groups))
+
     for column in columns:
         counts[column]["sections"] = len(brand_order[column])
     return {"format": fmt, "columns": columns, "brand_order": brand_order,
@@ -304,14 +312,15 @@ def brand_heading(brand: str, url: str = "") -> str:
     return "### " + brand
 
 
-def render_markdown(data: dict, decisions: dict) -> str:
+def render_markdown(data: dict, decisions: dict,
+                    image_groups: set[str] | None = None) -> str:
     """四层结构：`## 栏目` → `### 品牌` → `#### 游戏` → `- 小条目`。
 
     展示栏由 `DISPLAY_COLUMNS` 给（现为四栏）；全部走四层，没有铺平栏。
     空栏不输出：没有条目的栏目连 `## ` 标题都不写（2026-11-10 用户裁决）。
     必须与 `editor.py` 内联 JS 的 buildMarkdown 逐字节一致（check 会复核）。
     """
-    c = collect(data, decisions)
+    c = collect(data, decisions, image_groups)
     columns = c["columns"]
     brand_order, brands, counts = c["brand_order"], c["brands"], c["counts"]
     brand_urls = c["brand_urls"]
@@ -511,7 +520,8 @@ def render_material(result: dict, data: dict) -> str:
     return "\n".join(lines)
 
 
-def render_all(result: dict, out_dir, decisions: dict | None = None) -> dict:
+def render_all(result: dict, out_dir, decisions: dict | None = None,
+               image_groups: set[str] | None = None) -> dict:
     # 证据写进本次输出目录；生产里 out_dir == OUT，EVIDENCE == OUT/evidence，
     # 与旧行为逐字节一致。测试用临时目录时也不会污染共享的 weekly/out/evidence。
     out_dir = Path(out_dir)
@@ -560,7 +570,8 @@ def render_all(result: dict, out_dir, decisions: dict | None = None) -> dict:
         decisions = merged
     else:
         decisions = base
-    draft = render_markdown(data, decisions)
+    draft = render_markdown(data, decisions, image_groups)
+    data["image_groups"] = sorted(image_groups or [])
 
     data["record_verdicts"] = dict(decisions.get("record_verdicts") or {})
     write_json(out_dir / "filter-data.json", data)

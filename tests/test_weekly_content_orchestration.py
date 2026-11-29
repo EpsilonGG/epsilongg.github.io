@@ -28,6 +28,7 @@ content = importlib.import_module(ALIAS + ".content")
 config = importlib.import_module(ALIAS + ".config")
 draft_export = importlib.import_module(ALIAS + ".draft_export")
 image_preview = importlib.import_module(ALIAS + ".image_preview")
+render = importlib.import_module(ALIAS + ".render")
 
 RULES = config.load_rules()
 WORK = config.WORK
@@ -101,6 +102,45 @@ class EventMergeTests(unittest.TestCase):
         self.assertEqual(2, len(kept))
         self.assertEqual(0, stats["merged_groups"])
 
+    def test_steam_launch_announcements_merge_into_one_clause_row(self):
+        rows = []
+        for rid, key, text, source in [
+            ("r0001", "x:1", "宣布『虹彩都市』即将登陆Steam，支持日语、英语与简体中文。",
+             "《虹彩都市》将在近期登陆Steam平台，支持日英简中三种语言"),
+            ("r0002", "x:2", "公布『虹彩都市』Steam版发售决定，商店页已公开、发售日近期公布。",
+             "『虹彩都市』Steam版の発売が決定！本日よりSteamストアページを公開しました"),
+            ("r0003", "x:3", "公布『虹彩都市』官中页面上线，Steam商店页公开。",
+             "2025年11月28日发售的《虹彩都市》今天带官中的Steam页面已上线"),
+        ]:
+            row = rec(rid, text, "2026-11-28", key, source_text=source)
+            row["work_canonical"] = "虹彩都市"
+            rows.append(row)
+        highlight = rec("r0004", "Key宣布『虹彩都市』Steam版发售决定，支持多语言。",
+                        "2026-11-28", "x:1", source_text="Steam版発売決定")
+        highlight["origin"] = "highlight"
+        highlight["work_canonical"] = "虹彩都市"
+        rows.append(highlight)
+
+        kept, evidence, stats = content.merge_events(rows, self.refs, RULES, TODAY)
+        self.assertEqual(1, len(kept))
+        self.assertEqual("clause", kept[0]["origin"])
+        self.assertEqual(["x:1", "x:2", "x:3"], kept[0]["source_index_all"])
+        self.assertIn("支持日语、英语与简体中文", kept[0]["text"])
+        self.assertIn("官中页面上线", kept[0]["text"])
+        self.assertEqual(3, stats["merged_records"])
+        self.assertEqual(1, stats["merged_groups"])
+
+    def test_platform_launch_with_explicit_date_stays_separate(self):
+        a = rec("r0001", "宣布『虹彩都市』即将登陆Steam，支持日语、英语与简体中文。",
+                "2026-11-28", "x:1", source_text="Steam版の発売が決定")
+        a["work_canonical"] = "虹彩都市"
+        b = rec("r0002", "『虹彩都市』12月18日Steam版正式发售。",
+                "2026-11-28", "x:2", source_text="12月18日発売")
+        b["work_canonical"] = "虹彩都市"
+        kept, _, stats = content.merge_events([a, b], self.refs, RULES, TODAY)
+        self.assertEqual(2, len(kept))
+        self.assertEqual(0, stats["merged_groups"])
+
 
 class PurityTests(unittest.TestCase):
     def test_birthday_prefix_is_removed_without_touching_work_fact(self):
@@ -162,6 +202,33 @@ class ImageGovernanceTests(unittest.TestCase):
         with_images, n = draft_export._insert_images(text, {key: rows}, prefer_local=False)
         self.assertEqual(3, n)
         self.assertEqual(3, with_images.count("[![首图]"))
+
+    def test_group_keys_with_images_maps_eligible_rows(self):
+        data = {"sections": [{
+            "key": "s1", "label": "Brand", "column": WORK,
+            "items": [{"key": "i1", "group_key": "g1", "group_label": "『甲』"}],
+        }]}
+        payload = {"eligible": [{"item_key": "i1", "game_key": "甲", "qualified": True}],
+                   "reused": []}
+        self.assertEqual({"g1"}, image_preview.group_keys_with_images(payload, data))
+
+    def test_groups_with_images_sort_before_plain_groups_in_brand(self):
+        def item(key: str, group: str, label: str) -> dict:
+            return {"key": key, "sentence": f"{label}消息", "display_column": WORK,
+                    "group_key": group, "group_label": f"『{label}』",
+                    "sources": [], "is_official": False}
+        data = {
+            "format": {}, "bilibili_lines": [],
+            "sections": [{"key": "s1", "label": "Brand", "column": WORK,
+                          "brand_url": "",
+                          "items": [item("i1", "g1", "无图"),
+                                    item("i2", "g2", "有图")]}],
+        }
+        decisions = {"section_order": ["s1"], "item_order": {"s1": ["i1", "i2"]},
+                     "deleted_sections": [], "deleted_items": []}
+        result = render.collect(data, decisions, image_groups={"g2"})
+        self.assertEqual(["『有图』", "『无图』"],
+                         [g["label"] for g in result["brands"][WORK]["Brand"].values()])
 
 
 if __name__ == "__main__":

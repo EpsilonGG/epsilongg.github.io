@@ -46,7 +46,14 @@ class TitleNormalizer:
         self.display: dict[str, str] = {}
         for title in titles:
             n = normalize(title)
-            if n and (n not in self.display or len(title) > len(self.display[n])):
+            if not n:
+                continue
+            # 井号是 X 标签噪音：同一归一名下，不带井号的写法优先当展示名。
+            def _rank(value: str) -> tuple:
+                return (1 if str(value).lstrip().startswith(("#", "＃")) else 0,
+                        -len(str(value)))
+            prev = self.display.get(n)
+            if prev is None or _rank(title) < _rank(prev):
                 self.display[n] = title
         self.parent: dict[str, str] = {n: n for n in self.display}
         self.merge_reason: dict[str, str] = {}
@@ -76,6 +83,16 @@ class TitleNormalizer:
 
     def _build(self) -> None:
         norms = sorted(self.display)
+
+        # ⓪ 井号标签：同期若有不带井号的同名写法，以不带井号的为正规名。
+        # 只在「同期 corpus 里确实存在非井号写法」时改，绝不凭空剥标签。
+        for n in norms:
+            raw = self.display[n]
+            if not str(raw).lstrip().startswith(("#", "＃")):
+                continue
+            plain = normalize(str(raw).lstrip("#＃"))
+            if plain and plain != n and plain in self.display:
+                self._union(n, plain, "hash_prefix", prefer=plain)
 
         # ① 人工登记的跨文字缩写（前缀规则覆盖不到）
         for short, long in self.aliases.items():

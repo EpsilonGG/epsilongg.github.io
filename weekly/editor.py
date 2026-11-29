@@ -496,7 +496,8 @@ _JS = r"""
     lines.push('# '+DATA.title,'', '> '+DATA.stage);
     if(DATA.note) lines.push('> '+DATA.note);
     lines.push('', '**导语**：'+DATA.lead, '', '---', '');
-    var buckets={}, counts={}, order={}, brandUrl={};
+    var buckets={}, counts={}, order={}, brandUrl={}, imageGroups={};
+    (DATA.image_groups||[]).forEach(function(k){ imageGroups[k]=1; });
     cols.forEach(function(c){ buckets[c]={}; order[c]=[]; counts[c]={sections:0,items:0}; brandUrl[c]={}; });
     function register(column, brand, gkey, glabel){
       if(!buckets[column][brand]){ buckets[column][brand]={}; order[column].push(brand); }
@@ -547,6 +548,11 @@ _JS = r"""
       order[c].forEach(function(brand){
         body.push(heading(c,brand),''); counts[c].sections++;
         var groups=buckets[c][brand], gkeys=Object.keys(groups);
+        // 与 render.collect() 同口径：有图的游戏小标题先出，组内相对次序不变。
+        var gpos={}; gkeys.forEach(function(k,i){ gpos[k]=i; });
+        gkeys.sort(function(a,b){
+          return (imageGroups[a]?0:1)-(imageGroups[b]?0:1) || gpos[a]-gpos[b];
+        });
         gkeys.forEach(function(gk){
           body.push('#### '+groups[gk].label,'');
           ordered(groups[gk].lines,c).forEach(function(l){ body.push(l.text); });
