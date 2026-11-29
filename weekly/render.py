@@ -17,7 +17,8 @@ from collections import Counter
 from pathlib import Path
 
 from .config import (COLUMNS, DISPLAY_COLUMNS, INDUSTRY, MOVEMENT, NEW, WORK,
-                     GENERATOR, DEFAULT_FORMAT, display_format, write_json, write_text)
+                     GENERATOR, DEFAULT_FORMAT, display_format, is_human_verdict,
+                     write_json, write_text)
 from .pipeline import _norm_text
 
 
@@ -518,9 +519,12 @@ def render_all(result: dict, out_dir, decisions: dict | None = None) -> dict:
         for key, value in base.items():
             if key not in merged:
                 merged[key] = value
-        # 新增的记录要给默认裁决，旧裁决里没有的键不能变成「没裁决」。
+        # 新增的记录要给默认裁决；旧文件里的 `source="rule"` 快照随本次规则重算，
+        # 只把真实人工裁决叠回去，避免旧快照把裁决和新作分栏一起冻住。
+        prior_rv = decisions.get("record_verdicts") or {}
+        human_rv = {k: v for k, v in prior_rv.items() if is_human_verdict(v)}
         rv = dict(base.get("record_verdicts") or {})
-        rv.update(decisions.get("record_verdicts") or {})
+        rv.update(human_rv)
         merged["record_verdicts"] = rv
         decisions = merged
     else:

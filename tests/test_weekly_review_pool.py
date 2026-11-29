@@ -98,6 +98,25 @@ class ReviewPoolTests(unittest.TestCase):
         self.assertEqual("drop", dropped["records"][0]["verdict"])
         self.assertEqual([], dropped["sections"])
 
+    def test_rule_snapshot_does_not_lock_new_work(self):
+        """vol.003.1 分栏回归：source=rule 的默认快照不是人工裁决，不能关掉新作上提。"""
+        snapshot = {"record_verdicts": {
+            "r0001": {"action": "admit", "column": config.WORK, "source": "rule"}}}
+        result = pipeline.run(_corpus(), RULES, decisions=snapshot)
+        item = result["sections"][0]["items"][0]
+        self.assertEqual(0, result["stats"]["human_overrides"])
+        self.assertFalse(item["human_locked"])
+        self.assertEqual(config.NEW, item["display_column"])
+
+        # 旧版编辑器直接在规则快照上改裁决：source 仍是 rule，但带 by，仍按人工处理。
+        legacy_human = {"record_verdicts": {
+            "r0001": {"action": "admit", "column": config.WORK,
+                      "source": "rule", "by": "weekly-editor"}}}
+        locked = pipeline.run(_corpus(), RULES, decisions=legacy_human)
+        item2 = locked["sections"][0]["items"][0]
+        self.assertTrue(item2["human_locked"])
+        self.assertEqual(config.WORK, item2["display_column"])
+
     def test_render_all_keeps_existing_human_decisions(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)

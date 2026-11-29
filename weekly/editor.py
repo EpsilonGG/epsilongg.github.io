@@ -373,6 +373,7 @@ _JS = r"""
       recordVerdicts[key] = recordVerdicts[key] || {};
       recordVerdicts[key].action = b.getAttribute('data-rv-act');
       recordVerdicts[key].by = 'weekly-editor';
+      recordVerdicts[key].source = 'human';
       recordVerdicts[key].at = new Date().toISOString();
       renderReviewPool(); save();
       say('已裁决 '+key+' → '+recordVerdicts[key].action+'（导出 decisions.json 后生效）。');
@@ -384,6 +385,7 @@ _JS = r"""
       recordVerdicts[key] = recordVerdicts[key] || {};
       recordVerdicts[key].column = sel.value;
       recordVerdicts[key].by = 'weekly-editor';
+      recordVerdicts[key].source = 'human';
       recordVerdicts[key].at = new Date().toISOString();
       save();
       say('已改栏目 '+key+' → '+sel.value+'（导出 decisions.json 后生效）。');

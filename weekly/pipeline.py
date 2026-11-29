@@ -15,7 +15,8 @@ import re
 from collections import Counter, defaultdict
 from datetime import date, datetime
 
-from .config import COLUMNS, INDUSTRY, JST, MOVEMENT, NEW, WORK, jst_today
+from .config import (COLUMNS, INDUSTRY, JST, MOVEMENT, NEW, WORK,
+                     is_human_verdict, jst_today)
 from . import brackets, expiry
 from .corpus import TITLE_RE, norm_title
 from .identity import Identity
@@ -910,7 +911,7 @@ def run(corpus: dict, rules: dict, decisions: dict | None = None) -> dict:
     applied_overrides: list[dict] = []
     for rec in deduped:
         override = overrides.get(rec["rid"])
-        if not isinstance(override, dict):
+        if not is_human_verdict(override):
             continue
         action = str(override.get("action") or "")
         if action in {"restore", "admit", "review", "drop"}:

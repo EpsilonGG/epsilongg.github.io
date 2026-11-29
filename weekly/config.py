@@ -20,6 +20,21 @@ def jst_today() -> date:
     return datetime.now(JST).date()
 
 
+def is_human_verdict(override: object) -> bool:
+    """`record_verdicts` 里只有真实人工裁决才能覆盖规则。
+
+    `default_decisions()` 会为每条候选写一份 `source="rule"` 的快照，供筛选页
+    显示 admit/review/drop；它不是人工意志，不能触发 `human_locked`，否则新作
+    整组上提会被全量关掉（vol.003.1 事故）。旧版编辑器在快照上直接改动作/栏目
+    时不会改 source，但会写 `by`/`at`，这里一并兼容。
+    """
+    if not isinstance(override, dict):
+        return False
+    if str(override.get("source") or "") != "rule":
+        return True
+    return any(override.get(k) for k in ("by", "at", "reason"))
+
+
 PACKAGE = Path(__file__).resolve().parent
 ROOT = PACKAGE.parent
 OUT = PACKAGE / "out"
