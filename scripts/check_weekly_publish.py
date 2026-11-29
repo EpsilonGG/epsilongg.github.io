@@ -27,7 +27,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-# vol_003_1 是 vol_003 同窗口的保真优化重出版，两版并存供对比。
+# 修订期号 vol_XXX_N 备用；2026-11-29 的 vol_003_1 已并入 vol_003 并下线。
 ISSUE_RE = re.compile(r"^vol_(\d{3,})(?:_(\d+))?$")
 IMG_RE = re.compile(r"<img\b[^>]*>", re.I)
 

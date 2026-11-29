@@ -36,8 +36,8 @@ from .draft_export import (
 )
 
 PUBLISH_DIR = ROOT / "data" / "weekly"
-# 修订期号：vol_003_1 是 vol_003 同窗口的保真优化重出版，两版并存供对比。
-# 普通期号仍是 vol_XXX；后缀只影响标题显示，不参与续号计算（next_issue_id 只看主号）。
+# 修订期号 vol_XXX_N：用于同窗口重出版（2026-11-29 的 vol_003_1 试用后已并入
+# vol_003 并下线，能力保留备用）。后缀只影响标题显示，不参与续号计算。
 ISSUE_RE = re.compile(r"^vol_(\d{3,})(?:_(\d+))?$")
 GENERATOR = "weekly/publish/2"
 

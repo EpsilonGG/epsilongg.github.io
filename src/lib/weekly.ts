@@ -68,7 +68,8 @@ export interface WeeklyReport {
 
 /**
  * 期号是 `vol_XXX`，与日报的 `YYMMDD-g` 完全无关。
- * `vol_XXX_N` 是同窗口的修订重出版（如 vol_003_1 = vol.003.1），两版并存供对比。
+ * `vol_XXX_N` 是同窗口的修订重出版后缀，能力保留备用（2026-11-29 的 vol_003_1
+ * 已并入 vol_003 并下线）。
  */
 export const WEEKLY_ID_PATTERN = /^vol_\d{3,}(?:_\d+)?$/;
 
