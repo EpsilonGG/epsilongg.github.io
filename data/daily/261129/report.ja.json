@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "hook": "Ayumi.が歌手デビュー22周年、うみねこのなく頃に新作アニメ制作決定",
+  "description": "Ayumi.が歌手デビュー22周年を迎え、「うみねこのなく頃に」新作アニメ制作が決定",
+  "description_zh": "Ayumi.迎来歌手出道22周年，「うみねこのなく頃に」新作动画制作决定",
+  "highlights": [
+    "陽向葵ゅかがAyumi.の投稿をリポスト。歌手デビュー22周年を祝い、21時からの記念配信とコラボBAR最終日を伝えた。",
+    "胡桃ふゅが竜騎士07の投稿を引用。「うみねこのなく頃に」の新作アニメ制作決定を伝え、続報を待つよう促した。",
+    "伊ヶ崎綾香がotakuplanの投稿を引用。出演作『Kameko』がSteamで発売され、星野ミウを担当すると明かした。",
+    "伊ヶ崎綾香が11月30日に白熊の嫁の新作が発売されると発表し、コラボカフェの情報も共有した。",
+    "歩サラが天津飯大郎の投稿を引用。定期番組のクラウドファンディングが開始30分で54%、初日88万円に達した。",
+    "狼ノ宮ヒナギクがどすけべあにまるずPOPUPの日程を2027年2月13、14日に訂正して謝罪した。"
+  ],
+  "highlight_indexes": [
+    0,
+    1,
+    3,
+    4,
+    8,
+    9
+  ],
+  "works": [
+    "「うみねこのなく頃に」の新作アニメ制作が決定した。",
+    "『Kameko』がSteamで発売され、伊ヶ崎綾香が星野ミウを演じる。",
+    "ゆめぽとが発売され、餅梨あむがユメミを演じる。"
+  ],
+  "interactions": [
+    "柚木つばめが誕生日祭の衣装とイラストに感謝し、ファンレターに返信した。",
+    "乙倉ゆいがイベント参加者に感謝し、群馬のお土産を紹介した。"
+  ],
+  "people": [
+    {
+      "handle": "yukanyan2525",
+      "summary": "ガチャに当選したが身分証を忘れ、引き換えられなかったと残念がった。"
+    },
+    {
+      "handle": "re_re_tsubame",
+      "summary": "マヨタマの11月29日発売音声作品への出演を告知した。"
+    },
+    {
+      "handle": "suzuka_minase",
+      "summary": "20時から初のソロGTA V配信を予告し、ロスサントスを楽しむ予定だと語った。"
+    },
+    {
+      "handle": "narumiaisaka",
+      "summary": "11月23日の出演作品情報を公開し、複数サークルへの参加に感謝を伝えた。"
+    },
+    {
+      "handle": "asuparama40",
+      "summary": "ボイス依頼割引を継続し、音声作品のジャケットイラストも募集した。"
+    },
+    {
+      "handle": "mirai_chiroru",
+      "summary": "20分超のVRChat動画公開を伝え、YouTube動画を紹介した。"
+    },
+    {
+      "handle": "mochiri_0909",
+      "summary": "22時からのAPEX版ジオゲッサー対戦とランクマッチを予告した。"
+    },
+    {
+      "handle": "mimo_chorion",
+      "summary": "FANBOXとCi-enに音声を投稿し、MasterCard決済終了を案内した。"
+    },
+    {
+      "handle": "harurupanda0827",
+      "summary": "受付日程を更新し、4〜5月を締め切り、6月以降の依頼を受け付ける。"
+    },
+    {
+      "handle": "shiho_moai",
+      "summary": "宅録不可、スタジオ収録は2027年2月まで埋まっていると案内した。"
+    },
+    {
+      "handle": "322yui3",
+      "summary": "作品紹介を別アカウントに集約し、冬コミのブースも告知した。"
+    },
+    {
+      "handle": "ayakaigasaki",
+      "summary": "11月30日12時の新作動画公開と20時からの定期配信を案内した。"
+    },
+    {
+      "handle": "gemiko_voice",
+      "summary": "食べることが楽しいと投稿した。"
+    },
+    {
+      "handle": "mame_ruse",
+      "summary": "『つばきさんの誘惑』とおやしきの百合新作への出演を告知した。"
+    },
+    {
+      "handle": "asagishiki00",
+      "summary": "守望戦の動画を共有し、鼻づまりのことも話した。"
+    },
+    {
+      "handle": "suikauriko",
+      "summary": "深夜に料理をして体力を補い、1月23日のライブ詳細を案内した。"
+    },
+    {
+      "handle": "koyama9haru",
+      "summary": "収録と交流会で返信が遅れていると謝罪し、翌日以降に返すと伝えた。"
+    },
+    {
+      "handle": "fujimura_rio",
+      "summary": "12月最初の作品をチェック中で、約100円の企画にするつもりだと語った。"
+    },
+    {
+      "handle": "nashihanami",
+      "summary": "LingerieSのブラックフライデーセールと続作開発中を伝えた。"
+    },
+    {
+      "handle": "bee_ryo",
+      "summary": "新作出演や2027年の依頼募集、『ほの暮しの庭』配信を案内した。"
+    },
+    {
+      "handle": "1_rito",
+      "summary": "新刊が一般書籍売場に置かれたことに感謝し、書店の色紙も紹介した。"
+    },
+    {
+      "handle": "CV_kumoyahachi",
+      "summary": "コラボ商品の50%オフセールを2月15日14時まで告知した。"
+    },
+    {
+      "handle": "oOYuKiKoOo",
+      "summary": "朝の挨拶を投稿した。"
+    },
+    {
+      "handle": "jiaomidsu3187",
+      "summary": "日曜の学習予定とCi-en更新、動画やマシュマロ焼きを共有した。"
+    },
+    {
+      "handle": "Unicolony_uni",
+      "summary": "2027年の占い受付を始め、21時の会员限定配信を予告した。"
+    },
+    {
+      "handle": "sato_sioo",
+      "summary": "注目してほしいと甘えるように投稿した。"
+    },
+    {
+      "handle": "yuzukiakari",
+      "summary": "11月29日23時からのニコニコ生放送で12月の企画を話すと予告した。"
+    },
+    {
+      "handle": "namimimiobot",
+      "summary": "うさぎのポパイが懐くまで約1年11か月かかった話と料理を共有した。"
+    },
+    {
+      "handle": "mitakarin",
+      "summary": "猫カフェMAOMAOとのコラボグッズを12月4日22時に販売すると告知した。"
+    },
+    {
+      "handle": "hoshinora1212",
+      "summary": "寒さと肉の日について投稿し、Ci-enにR-18 ASMRを投稿した。"
+    },
+    {
+      "handle": "mugisawa727",
+      "summary": "新作発売を紹介し、橘 結菜役と鈴雨やつみのイラストを伝えた。"
+    },
+    {
+      "handle": "kotoritoko_1015",
+      "summary": "二次創作ボイス小説『inside...』第7話の共有を紹介した。"
+    },
+    {
+      "handle": "nemurinerima",
+      "summary": "会員限定ASMRで布団の中から眠らせる企画を予告した。"
+    },
+    {
+      "handle": "koyoring54",
+      "summary": "出演作品が3400本超え、6年ぶりの続作も出たことに感謝した。"
+    },
+    {
+      "handle": "mzn773",
+      "summary": "スク水野ちゃんの新グッズを注文し、クリスマス前の到着を目指すと語った。"
+    },
+    {
+      "handle": "ikuraeru",
+      "summary": "Vlogカメラが届き、11月最後の収録を終えたと報告した。"
+    },
+    {
+      "handle": "yukirinrin1191",
+      "summary": "新ビジュアル公開を感謝し、12月1日と3日のwithny配信を告知した。"
+    },
+    {
+      "handle": "Setsune_Soyogi",
+      "summary": "25時から26時のファンクラブ限定ささやき配信を予告した。"
+    },
+    {
+      "handle": "jtjitkub5r_uuka",
+      "summary": "最短4月の納品日程を案内し、音声投稿と演出指導の話もした。"
+    },
+    {
+      "handle": "haruno_tsukushi",
+      "summary": "前髪を切ったことと11月の収録を終えたことを報告し、12月のサンプルを予告した。"
+    },
+    {
+      "handle": "shimotsukiyuu",
+      "summary": "焼きたてパンが買える店の話と、昼食のパンについて投稿した。"
+    },
+    {
+      "handle": "mashiro_mayuki_",
+      "summary": "タピオカミルクティーを飲みたいと話し、抽選で演技音声を公開した。"
+    },
+    {
+      "handle": "ayumi_sarah",
+      "summary": "甘S先輩後輩の4割引セールを紹介し、12月2日までの特典を案内した。"
+    },
+    {
+      "handle": "aoitokio",
+      "summary": "買い逃したことを後悔し、また出会いたいと願った。"
+    },
+    {
+      "handle": "refle_ookami",
+      "summary": "どすけべあにまるずのPOPUP日を2月13、14日に訂正して謝罪した。"
+    },
+    {
+      "handle": "maihal_yuu",
+      "summary": "受付条件を更新し、2027年1月15日から通常納品すると案内した。"
+    },
+    {
+      "handle": "kanojo_nyui",
+      "summary": "出演作品が250本に近づき、発売記念半額セールを伝えた。"
+    },
+    {
+      "handle": "seiraakane",
+      "summary": "12月の空きと新サークルの文字単価2円の依頼受付を紹介した。"
+    },
+    {
+      "handle": "hotaoctenten",
+      "summary": "生肉と紙幣を持つ対戦動画を紹介し、前半の強さを尋ねた。"
+    },
+    {
+      "handle": "ogurayui1017",
+      "summary": "栗馒头、あさり汁、焼き魚の朝食を紹介した。"
+    },
+    {
+      "handle": "Noa_Hikami",
+      "summary": "セリフを何度も録り直し、作品のフリートークでりりあちゃんの話をした。"
+    },
+    {
+      "handle": "shindo_azusa",
+      "summary": "新作が160ダウンロードを突破し、DMは仕事関連のみと案内した。"
+    },
+    {
+      "handle": "kanzinowatashi",
+      "summary": "更新を一時的に減らすと発表し、関東煮とだんごの話もした。"
+    },
+    {
+      "handle": "hako_noah",
+      "summary": "ある作品にひっそり出演したと明かし、応援を頼んだ。"
+    },
+    {
+      "handle": "ao_subsubsub",
+      "summary": "リスナーに挨拶した。"
+    },
+    {
+      "handle": "miomio_okw",
+      "summary": "キズナリンクの話を引用し、『Summer Days』20周年POPUPを紹介した。"
+    },
+    {
+      "handle": "suzusanchi_",
+      "summary": "話題のおかゆを炊いていると話し、ごま油で生米を炒める作り方を紹介した。"
+    },
+    {
+      "handle": "kaname_shiori",
+      "summary": "配信が早く終わったことを謝罪し、頭痛から回復したと報告した。"
+    },
+    {
+      "handle": "shiro_kaname",
+      "summary": "美少女ゲーム声優歌手コラボBARグッズの通販を12月12日まで案内した。"
+    },
+    {
+      "handle": "tsukino_kiiro",
+      "summary": "休養後に忙しくなったと話し、夜食の弁当を紹介した。"
+    },
+    {
+      "handle": "matsuoka_yuuri",
+      "summary": "CRACK≡TRICK!の抱き枕カバー予約を案内した。"
+    },
+    {
+      "handle": "momoichi55",
+      "summary": "コラボBARグッズの通販を紹介し、アクリルと毛布を勧めた。"
+    },
+    {
+      "handle": "kurumihuyu963",
+      "summary": "八王子で3回のリスパイ大作戦を開催し、渡鹿野島の宿泊動画も出した。"
+    }
+  ],
+  "insights": []
+}
