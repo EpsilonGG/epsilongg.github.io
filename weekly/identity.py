@@ -63,10 +63,20 @@ class Identity:
         return "other"
 
     def origin_handle(self, ref: dict) -> str:
-        match = URL_HANDLE.search(str((ref or {}).get("url") or ""))
+        """原作者 handle 的唯一口径：原始 `author_username` → URL → 干净的显示名。
+
+        2026-11-29：不再从中文摘要判断作者；`author_username` 来自 X-Reader 的
+        `publisher`，是抓取时记录的原作者，不随下游改写变化。
+        """
+        ref = ref or {}
+        for value in (ref.get("author_username"),):
+            handle = str(value or "").lstrip("@").strip()
+            if CLEAN_HANDLE.match(handle):
+                return handle.lower()
+        match = URL_HANDLE.search(str(ref.get("url") or ""))
         if match:
             return match.group(1).lower()
-        author = str((ref or {}).get("author") or "").lstrip("@").strip()
+        author = str(ref.get("author") or "").lstrip("@").strip()
         return author.lower() if CLEAN_HANDLE.match(author) else ""
 
     def effective_handle(self, key: str, refs: dict) -> dict:
@@ -76,23 +86,36 @@ class Identity:
         if match:
             url_handle = match.group(1).lower()
         origin = self.origin_handle(ref)
-        by = str(ref.get("retweeted_by") or "").lstrip("@").strip().lower()
-        # nitter/rss 的转推：is_retweet 为 false，但正文以 `RT @原作者:` 开头，
-        # 而 URL 挂在转发者名下。这里按正文把原作者补回来，转发者取 URL 的 handle。
-        rt = (RT_PREFIX.match(str(ref.get("author") or ""))
-              or RT_PREFIX.match(str(ref.get("text") or "")))
-        if rt:
-            origin = rt.group(1).lower()
-            by = by or url_handle or origin
+        confidence = str(ref.get("identity_confidence") or "") or "raw"
+        raw_by = str(ref.get("retweeted_by") or "").lstrip("@").strip().lower()
+        is_retweet = bool(ref.get("is_retweet"))
+        # 旧索引才需要按 `RT @xxx:` 兜底；只看原始 author 字段，绝不再从
+        # 中文摘要或普通正文推断作者。兜底路径单独标 confidence，便于审计。
+        legacy = None
+        if not is_retweet and not raw_by:
+            legacy = RT_PREFIX.match(str(ref.get("author") or ""))
+        if legacy:
+            by = legacy.group(1).lower()
+            confidence = "legacy_rt_prefix"
+        elif is_retweet and raw_by:
+            by = raw_by
+        elif is_retweet:
+            by = url_handle
+            confidence = "unknown_retweeter"
+        else:
+            by = ""
+        if not origin:
+            confidence = "unknown"
         promoted = bool(
-            (ref.get("is_retweet") or bool(rt)) and by and by != origin
+            (is_retweet or legacy) and by and by != origin
             and self.class_of(by) in PROMOTION_CLASSES
         )
         handle = by if promoted else origin
         return {
             "key": key, "handle": handle, "origin": origin,
             "retweeted_by": by or None, "promoted": promoted,
-            "retweet": bool(ref.get("is_retweet") or rt),
+            "retweet": bool(is_retweet or legacy),
+            "identity_confidence": confidence,
             "class": self.class_of(handle),
             "in_roster": handle in self.accounts,
         }
@@ -116,6 +139,8 @@ class Identity:
             "brand": self.canonical_brand(brand),
             "display_name": display,
             "promoted": sum(1 for e in evidence if e["promoted"]),
+            "unknown_identity": sum(1 for e in evidence
+                                    if e["identity_confidence"] == "unknown"),
             "evidence": evidence,
         }
 

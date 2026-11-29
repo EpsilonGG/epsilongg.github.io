@@ -40,7 +40,7 @@ from datetime import date
 from pathlib import Path
 
 from . import brackets, expiry
-from .config import BILIBILI, BILI_VIEW, NEW, WORK
+from .config import BILIBILI, BILI_VIEW, NEW, WORK, jst_today
 from .corpus import day_of, norm_title
 from .game_routing import NO_GAME
 from .titles import normalize as titles_norm
@@ -145,7 +145,7 @@ def _anchor_day(day: str, published_at: str) -> date:
             return date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
         except ValueError:
             continue
-    return date.today()
+    return jst_today()
 
 
 def _expired_sale(content: str, today: date, cfg: dict | None = None,
@@ -399,7 +399,7 @@ def attach(corpus: dict, rules: dict) -> dict:
     rows: list[dict] = []
     refs: dict[str, dict] = {}
     expired = 0
-    today = date.today()
+    today = jst_today()
     if cfg.get("enabled", True):
         seen: set[str] = set()
         for day, path in source_files(corpus.get("issues") or []):

@@ -33,8 +33,8 @@ RULES = config.load_rules()
 YUZU_ORIGINAL = (
     "【お知らせ】ゆずソフト最新作『ライムライト・レモネードジャム』の"
     "海外版の発売が決定しました！英語・中国語・韓国語版を展開予定です。"
-    "\n\nDLsite (@DLsite_English)\n🎸 Yuzusoft is BACK! "
-    "https://nitter.cf/DLsite_English/status/2"
+    "\n\nDLsite (@DLsite_English)\n🎸 Yuzusoft is BACK!\n"
+    "— https://nitter.cf/DLsite_English/status/2"
 )
 
 
@@ -74,6 +74,24 @@ class PrimaryTextTests(unittest.TestCase):
         self.assertIn("海外版の発売が決定", text)
         self.assertNotIn("Yuzusoft is BACK", text)
         self.assertNotIn("http", text)
+        self.assertIn("Yuzusoft is BACK", sg.quoted_text({"text": YUZU_ORIGINAL}))
+
+    def test_handle_line_alone_does_not_truncate_original_text(self):
+        """普通正文里的 handle / 裸 URL 不是引用标记，不能再把后半段切掉。"""
+        text = "本作の発売日は11/27です。\nDLsite (@DLsite_English)\n詳細は https://example.test/p をご確認ください。"
+        got = sg.primary_text({"text": text})
+        self.assertIn("DLsite (@DLsite_English)", got)
+        self.assertIn("詳細は", got)
+        self.assertNotIn("https://", got)
+
+    def test_structured_quoted_text_is_kept_separately(self):
+        ref = {"text": "本人のコメントです。", "quoted_text": "明日パッケージ版が発売だよ🎉",
+               "quoted_author": "ringoxmatsuri", "quoted_tweet_id": "2125921188803461344"}
+        self.assertEqual(sg.primary_text(ref), "本人のコメントです。")
+        self.assertEqual(sg.quoted_text(ref), "明日パッケージ版が発売だよ🎉")
+        facts = sg.source_facts({"x:1": ref}, ["x:1"])
+        self.assertEqual(facts["text"], "本人のコメントです。")
+        self.assertEqual(facts["quoted_text"], "明日パッケージ版が発売だよ🎉")
 
     def test_rt_prefix_is_stripped(self):
         self.assertEqual(

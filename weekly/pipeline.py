@@ -15,11 +15,11 @@ import re
 from collections import Counter, defaultdict
 from datetime import date, datetime
 
-from .config import COLUMNS, INDUSTRY, MOVEMENT, NEW, WORK
+from .config import COLUMNS, INDUSTRY, JST, MOVEMENT, NEW, WORK, jst_today
 from . import brackets, expiry
 from .corpus import TITLE_RE, norm_title
 from .identity import Identity
-from .source_grounding import source_facts
+from .source_grounding import primary_text, source_facts
 from .titles import TitleNormalizer
 
 # 归栏 / 筛选用的事实文本 = 中文表述 + 本推正文（已剥掉引用推与 URL）。
@@ -114,6 +114,7 @@ def _records(corpus: dict) -> tuple[list[dict], list[dict]]:
         facts = source_facts(refs, rec["sources"])
         rec["source_text"] = facts["text"]
         rec["source_titles"] = facts["titles"]
+        rec["source_quoted_text"] = facts.get("quoted_text", "")
     for i, rec in enumerate(records, start=1):
         rec["rid"] = f"r{i:04d}"
         rec["sources"] = sorted(set(rec["sources"]))
@@ -169,7 +170,39 @@ def dedupe_records(records: list[dict], refs: dict, key_to_gid: dict) -> tuple[l
     return alive, evidence
 
 
-def annotate(records: list[dict], rules: dict, today: date | None = None) -> list[dict]:
+def _ref_day(ref: dict, fallback: date) -> date:
+    """来源自己的发布日期（JST）；缺失或坏格式退回记录日期，不猜。"""
+    raw = str((ref or {}).get("published_at") or "")
+    try:
+        parsed = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+    except ValueError:
+        return fallback
+    return parsed.astimezone(JST).date() if parsed.tzinfo else fallback
+
+
+def source_flags(refs: dict, keys: list[str], rules: dict, today: date) -> list[dict]:
+    """生日 / 实质 / 过期都在**来源粒度**判定，避免合并后误杀（2026-11-29）。"""
+    birthday = [re.compile(p) for p in
+                ((rules.get("birthday") or {}).get("patterns") or [])]
+    substantive = [re.compile(p) for p in
+                   ((rules.get("substantive") or {}).get("patterns") or [])]
+    cfg = rules.get("expiry") or {}
+    out: list[dict] = []
+    for key in keys or []:
+        ref = refs.get(key) or {}
+        text = str(ref.get("origin_text") or primary_text(ref) or ref.get("text") or "")
+        stale = expiry.find_expired(text, today, _ref_day(ref, today), cfg)
+        out.append({
+            "key": key,
+            "birthday": any(p.search(text) for p in birthday),
+            "substantive": any(p.search(text) for p in substantive),
+            "expiry": {k: stale.get(k) for k in ("drop", "why", "end", "raw")} if stale else None,
+        })
+    return out
+
+
+def annotate(records: list[dict], rules: dict, today: date | None = None,
+             refs: dict | None = None) -> list[dict]:
     """④ 在筛除池之前标注「栏目强制词」「生日词」与「过期贩售」。
 
     * 栏目强制词决定归栏，且保证该条不被 drop_if 里的「通販 / 特典 / 抽選」误杀；
@@ -190,32 +223,59 @@ def annotate(records: list[dict], rules: dict, today: date | None = None) -> lis
                   ((rules.get("no_subject") or {}).get("patterns") or [])]
     birthday_exempt = bool((rules.get("birthday") or {}).get("exempt_if_substantive"))
     expiry_cfg = rules.get("expiry") or {}
-    formed_on = today or date.today()
+    formed_on = today or jst_today()
     evidence = []
     for rec in records:
         text = _evidence_text(rec)
         anchor = _anchor(rec, formed_on)
-        rec["expiry"] = expiry.find_expired(text, formed_on, anchor, expiry_cfg)
+        keys = list(rec.get("source_index_all") or rec.get("sources") or [])
+        flags = source_flags(refs or {}, keys, rules, formed_on) if refs is not None else []
+        rec["source_flags"] = flags
+        text_substantive = any(p.search(text) for p in substantive)
+        text_birthday = any(p.search(text) for p in birthday)
+        if flags:
+            # 任一来源有实质新闻就豁免生日默认删除；不再因为合并句里没出现
+            # 发售词而把整条（含实质事实）一起删掉（2026-11-29 Key 事故）。
+            rec["substantive"] = text_substantive or any(f["substantive"] for f in flags)
+            rec["birthday"] = text_birthday or any(f["birthday"] for f in flags)
+            expired = [f for f in flags if (f.get("expiry") or {}).get("drop")]
+            rec["expired_sources"] = [f["key"] for f in expired]
+            if expired and len(expired) == len(flags):
+                rec["expiry"] = expired[0]["expiry"]
+            elif expired:
+                rec["expiry"] = {
+                    "drop": False,
+                    "why": f"部分来源过期（{len(expired)}/{len(flags)}），其余来源的事实保留",
+                    "end": expired[0]["expiry"].get("end"),
+                    "raw": expired[0]["expiry"].get("raw"),
+                }
+            else:
+                rec["expiry"] = expiry.find_expired(text, formed_on, anchor, expiry_cfg)
+        else:
+            rec["substantive"] = text_substantive
+            rec["birthday"] = text_birthday
+            rec["expired_sources"] = []
+            rec["expiry"] = expiry.find_expired(text, formed_on, anchor, expiry_cfg)
         hit_forced = ""
         for entry in forced:
             if any(p.search(text) for p in entry["patterns"]):
                 hit_forced = entry["column"]
                 break
         rec["forced_column"] = hit_forced
-        # 实质内容：一句话里只要有发售/更新/特典这类硬信息，就不算寒暄。
-        rec["substantive"] = any(p.search(text) for p in substantive)
-        rec["birthday"] = any(p.search(text) for p in birthday)
         rec["birthday_exempt"] = bool(
             rec["birthday"] and birthday_exempt and rec["substantive"])
         # 无主体观后感：命中空话词且没有实质内容（栏目在 classify 之后才定）。
         rec["no_subject"] = (any(p.search(text) for p in no_subject)
                              and not rec["substantive"])
-        if hit_forced or rec["birthday"] or rec["expiry"]:
+        if hit_forced or rec["birthday"] or rec["expiry"] or rec.get("expired_sources"):
             evidence.append({"rid": rec["rid"], "forced_column": hit_forced,
                              "birthday": rec["birthday"],
                              "birthday_exempt": rec["birthday_exempt"],
                              "no_subject": rec["no_subject"],
-                             "expiry": rec["expiry"], "text": text[:160]})
+                             "expiry": rec["expiry"],
+                             "expired_sources": rec.get("expired_sources") or [],
+                             "source_flags": flags,
+                             "text": text[:160]})
     return evidence
 
 
@@ -271,7 +331,10 @@ def prefilter(records: list[dict], identity: Identity, rules: dict) -> list[dict
                          "reason": reason, "sources": rec["sources"],
                          "forced_column": rec["forced_column"],
                          "birthday": rec["birthday"],
-                         "expiry": rec.get("expiry")})
+                         "expiry": rec.get("expiry"),
+                         "expired_sources": rec.get("expired_sources") or [],
+                         "source_substantive": [f["key"] for f in rec.get("source_flags", [])
+                                                if f["substantive"]]})
     return evidence
 
 
@@ -744,6 +807,7 @@ def build_sections(records: list[dict], corpus: dict, identity: Identity,
             "column_base": rec["column_base"],
             "draft": True, "day": rec["day"], "days": [rec["day"]],
             "origin": rec["origin"], "verdict": rec["verdict"],
+            "human_locked": bool(rec.get("human_override")),
             "account_class": rec["account_class"], "classify_reason": rec["classify_reason"],
             "work": rec["work"], "work_canonical": canonical,
             "work_basis": rec["work_basis"],
@@ -815,14 +879,14 @@ def apply_display_columns(sections: list[dict], rules: dict) -> set[str]:
         base = WORK if section["column"] == MOVEMENT else section["column"]
         for item in section["items"]:
             column = base
-            if base == WORK and item["group_label"] in labels:
+            if base == WORK and item["group_label"] in labels and not item.get("human_locked"):
                 column = NEW
             item["display_column"] = column
             item["new_work"] = column == NEW
     return labels
 
 
-def run(corpus: dict, rules: dict) -> dict:
+def run(corpus: dict, rules: dict, decisions: dict | None = None) -> dict:
     refs = corpus["source_refs"]
     rules = dict(rules)
     rules["_refs"] = refs
@@ -836,9 +900,34 @@ def run(corpus: dict, rules: dict) -> dict:
         facts = source_facts(refs, rec["sources"])
         rec["source_text"] = facts["text"]
         rec["source_titles"] = facts["titles"]
-    annotation = annotate(deduped, rules)
+        rec["source_quoted_text"] = facts.get("quoted_text", "")
+    annotation = annotate(deduped, rules, refs=refs)
     filter_evidence = prefilter(deduped, identity, rules)
     classify(deduped, corpus, identity, rules, normalizer)
+    rule_verdicts = {r["rid"]: r["verdict"] for r in deduped}
+    # 人工裁决优先级高于规则：review/drop 可恢复，admit 也可改判或改栏目。
+    overrides = (decisions or {}).get("record_verdicts") or {}
+    applied_overrides: list[dict] = []
+    for rec in deduped:
+        override = overrides.get(rec["rid"])
+        if not isinstance(override, dict):
+            continue
+        action = str(override.get("action") or "")
+        if action in {"restore", "admit", "review", "drop"}:
+            target = "admit" if action == "restore" else action
+            if target != rec["verdict"]:
+                applied_overrides.append({"rid": rec["rid"], "from": rec["verdict"],
+                                          "to": target, "by": override.get("by") or "",
+                                          "reason": override.get("reason") or ""})
+            rec["verdict"] = target
+            rec["human_override"] = override
+        column = str(override.get("column") or "")
+        if column in COLUMNS and column != rec.get("column"):
+            applied_overrides.append({"rid": rec["rid"], "column": column,
+                                      "by": override.get("by") or ""})
+            rec["column"] = column
+            rec["column_base"] = column
+            rec["classify_reason"] = "人工改栏（优先于规则）"
     admitted = [r for r in deduped if r["verdict"] == "admit"]
     # 逐字取自日报的看点 / 互动走筛选页的专用行块（按钮规格与旧稿一致），
     # 但仍按内容归到三组之一；分句索引派生的整行走品牌大单元。
@@ -854,6 +943,7 @@ def run(corpus: dict, rules: dict) -> dict:
         "evidence": {
             "dedupe": dedupe_evidence,
             "prefilter": filter_evidence,
+            "human_overrides": applied_overrides,
             "annotation": annotation,
             "expiry": [{"rid": r["rid"], "end": r["expiry"].get("end"),
                         "raw": r["expiry"].get("raw"),
@@ -888,6 +978,12 @@ def run(corpus: dict, rules: dict) -> dict:
             "prose_only_rows": len(prose_only),
             "verdicts": {v: sum(1 for r in deduped if r["verdict"] == v)
                          for v in ("admit", "review", "drop")},
+            "verdicts_before_override": {
+                v: sum(1 for rid, value in rule_verdicts.items() if value == v)
+                for v in ("admit", "review", "drop")},
+            # 按「被人工改判的记录数」计，和 verdicts / classes 一样是记录口径；
+            # 一次裁决可同时改 verdict + column，逐条操作仍全留在 evidence 里。
+            "human_overrides": len({o["rid"] for o in applied_overrides}),
             "classes": {c: sum(1 for r in deduped if r["account_class"] == c)
                         for c in ("manufacturer", "creator", "info", "other")},
             "columns": {c: sum(1 for r in admitted if r["column"] == c)
@@ -901,6 +997,17 @@ def run(corpus: dict, rules: dict) -> dict:
             "game_groups": sum(len(s["groups"]) for s in sections),
             "title_merges": len(normalizer.evidence()["merges"]),
             "source_grounded_records": sum(1 for r in deduped if r.get("source_text")),
+            # 分句级出处覆盖率（2026-11-29）：record 这一层仍按整行合并，
+            # 但候选分句带各自的 sources / precision，筛选页逐句可见。
+            "precision": {
+                p: sum(1 for r in deduped for c in (r.get("candidates") or [])
+                       if (c.get("precision") or "row") == p)
+                for p in ("clause", "row", "unresolved")
+            },
+            "clause_sourced_records": sum(
+                1 for r in deduped
+                if any((c.get("precision") or "row") == "clause"
+                       for c in (r.get("candidates") or []))),
             "source_titled_records": sum(1 for r in deduped if r.get("source_titles")),
             "source_title_overrides": sum(1 for r in deduped
                                           if r.get("work_basis") == "source+verbatim"),

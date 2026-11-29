@@ -9,7 +9,16 @@
 from __future__ import annotations
 
 import json
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+
+JST = timezone(timedelta(hours=9))
+
+
+def jst_today() -> date:
+    """周报唯一的「今天」口径：JST 自然日，避免窗口与过期判定跨日漂移。"""
+    return datetime.now(JST).date()
+
 
 PACKAGE = Path(__file__).resolve().parent
 ROOT = PACKAGE.parent

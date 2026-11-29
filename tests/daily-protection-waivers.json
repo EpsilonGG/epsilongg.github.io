@@ -3,7 +3,38 @@
   "note": "日报保护集的显式授权白名单。不是关掉闸门：未登记的保护路径仍逐字节比对、保护目录里出现新文件仍一律拦下。每条都要写清授权日与理由；改动一旦 commit，diff 归零、豁免自动失效，届时应把该条从这里删掉。batches 用于「一次用户裁决要改一批同构文件」的场景，仍然逐条列出完整文件路径，不接受目录或通配符。",
   "cleared_on": "2026-11-29",
   "cleared_reason": "melu_mechie 入册与 Ayumi. 人名订正已 commit（2594979），保护集 diff 归零，豁免按设计失效。空列表才是正常状态。",
-  "waivers": [],
+  "waivers": [
+    {
+      "path": "scripts/daily/prompt.py",
+      "authorized_on": "2026-11-29",
+      "authorized_by": "用户（2026-11-29 周报专项优化：事实保真与分句级出处）",
+      "reason": "题面新增事实保真规则（主体/动作/否定/条件/时间/数量/不确定/请求语气）与可选 people[].clauses 逐字分句出处。"
+    },
+    {
+      "path": "scripts/daily/validate.py",
+      "authorized_on": "2026-11-29",
+      "authorized_by": "用户（2026-11-29 周报专项优化：事实保真与第二轮复核）",
+      "reason": "新增第二轮原文对照：请求改事实、元描述代翻译、人名替换、否定丢失、日期漂移写复核队列；clauses 结构错误整份作废。"
+    },
+    {
+      "path": "scripts/daily/cache.py",
+      "authorized_on": "2026-11-29",
+      "authorized_by": "用户（题面规则变更必须递增版本）",
+      "reason": "PROMPT_VERSION 11 → 12，记录事实保真条款与分句级出处变更，触发题面重生成。"
+    },
+    {
+      "path": "scripts/daily/cli.py",
+      "authorized_on": "2026-11-29",
+      "authorized_by": "用户（2026-11-29 周报专项优化：校验失败进入人工复核）",
+      "reason": "apply 传入原文与第二轮复核队列；confirm 增加 --accept-fidelity-review 闸门，未复核不得定稿。"
+    },
+    {
+      "path": "scripts/daily/apply.py",
+      "authorized_on": "2026-11-29",
+      "authorized_by": "用户（2026-11-29 周报专项优化：版本与哈希追踪）",
+      "reason": "provenance.prompt_version 不再硬编码 1，改为读取真实题面版本；同时写入题面/输入/Schema/Rules 哈希。"
+    }
+  ],
   "batches": [
     {
       "id": "gplus-daily-entry-2026-11-22",

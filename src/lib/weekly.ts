@@ -66,8 +66,11 @@ export interface WeeklyReport {
   content_html: string;
 }
 
-/** 期号就是 `vol_XXX`，与日报的 `YYMMDD-g` 完全无关。 */
-export const WEEKLY_ID_PATTERN = /^vol_\d{3,}$/;
+/**
+ * 期号是 `vol_XXX`，与日报的 `YYMMDD-g` 完全无关。
+ * `vol_XXX_N` 是同窗口的修订重出版（如 vol_003_1 = vol.003.1），两版并存供对比。
+ */
+export const WEEKLY_ID_PATTERN = /^vol_\d{3,}(?:_\d+)?$/;
 
 /** `process.cwd()` 在 `npm run build` 时是仓库根（本机 scripts 也是这个口径）。 */
 const DATA_DIR = path.join(process.cwd(), 'data', 'weekly');

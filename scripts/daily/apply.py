@@ -9,12 +9,14 @@
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from datetime import datetime, timezone
 from pathlib import Path
 
 from . import paths
+from .cache import PROMPT_VERSION
 from .roster import Roster
 from .schema import SchemaError, load_schema, validate
 
@@ -133,6 +135,54 @@ def _merge_people(report: dict, people: list[dict], category: str, roster: Roste
     report["people"].sort(key=lambda p: roster.index_of(str(p.get("handle") or "")))
 
 
+def _sha256(path: Path) -> str:
+    if not path.is_file():
+        return ""
+    return "sha256:" + hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def _provenance(ws: Path, answers: list[dict]) -> dict:
+    """把真实题面版本与输入哈希写进正本，不再硬编码 1（2026-11-29）。"""
+    prompt_path = ws / "prompt" / "all.json"
+    prompt_md = ws / "prompt" / "all.md"
+    prompt_meta: dict = {}
+    if prompt_path.is_file():
+        try:
+            loaded = json.loads(prompt_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                prompt_meta = loaded
+        except (OSError, ValueError):
+            pass
+    cache_path = paths.cache(ws)
+    cache_meta: dict = {}
+    if cache_path.is_file():
+        try:
+            loaded = json.loads(cache_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                cache_meta = loaded
+        except (OSError, ValueError):
+            pass
+    version = prompt_meta.get("prompt_version") or cache_meta.get("prompt_version") or PROMPT_VERSION
+    root = Path(__file__).resolve().parents[2]
+    return {
+        "generator": "daily",
+        "prompt_version": int(version),
+        "cache_key": "answers:" + str(len(answers)),
+        "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        # Schema 允许 provenance 里有额外字段（没有 additionalProperties:false）。
+        "versions": {
+            "generator": "daily/apply/2",
+            "prompt_version": int(version),
+            "prompt_md_sha256": _sha256(prompt_md),
+            "prompt_json_sha256": _sha256(prompt_path),
+            "input_hash": str(prompt_meta.get("input_hash") or ""),
+            "generation_schema_sha256": _sha256(root / "schemas" / "generation.schema.json"),
+            "report_schema_sha256": _sha256(root / "schemas" / "report.schema.json"),
+            "weekly_rules_sha256": _sha256(root / "weekly" / "rules.json"),
+        },
+    }
+
+
 def apply(
     issue_id: str,
     answers: list[dict],
@@ -176,12 +226,7 @@ def apply(
             target["interactions"] = list(answer["interactions"])
         _merge_people(report, answer.get("people") or [], cid, roster)
 
-    report["provenance"] = {
-        "generator": "daily",
-        "prompt_version": 1,
-        "cache_key": "answers:" + str(len(answers)),
-        "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-    }
+    report["provenance"] = _provenance(ws, answers)
 
     try:
         validate(report, load_schema("report"))

@@ -21,8 +21,8 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from .config import (BILI_VIEW, COLUMNS, DISPLAY_COLUMNS, EVIDENCE, MOVEMENT,
-                     NEW, OUT, PACKAGE, WORK, read_json, write_json, write_text,
-                     load_rules)
+                     NEW, OUT, PACKAGE, WORK, jst_today, read_json, write_json,
+                     write_text, load_rules)
 from . import (corpus, pipeline, render, editor, image_preview,
                media_backfill, taxonomy_preview, game_routing, draft_export,
                brackets, bilibili, expiry, publish as weekly_publish)
@@ -36,8 +36,10 @@ def cmd_build(args) -> int:
     # 但绝不写进 X 侧 source_refs / candidates / daily_rows。
     data_set = bilibili.attach(data_set, rules)
     write_json(OUT / "corpus.json", data_set)
-    result = pipeline.run(data_set, rules)
-    data = render.render_all(result, OUT)
+    decisions_path = OUT / "decisions.json"
+    prior_decisions = read_json(decisions_path) if decisions_path.is_file() else None
+    result = pipeline.run(data_set, rules, decisions=prior_decisions)
+    data = render.render_all(result, OUT, decisions=prior_decisions)
     editor.render_html(data, OUT / "filter.html")
     preview = image_preview.build(rules)
     taxonomy = taxonomy_preview.build(rules)
@@ -47,7 +49,8 @@ def cmd_build(args) -> int:
     print(f"  窗口 {data_set['window']['start']} – {data_set['window']['end']} / "
           f"{len(data_set['issues'])} 期 / 源索引 {len(data_set['source_refs'])} 键")
     print(f"  记录 {s['raw_records']} → 去重 {s['after_dedupe']}；"
-          f"结论 {s['verdicts']}；四类 {s['classes']}")
+          f"结论 {s['verdicts']}（规则原始 {s.get('verdicts_before_override')}，"
+          f"人工裁决 {s.get('human_overrides', 0)} 处）；四类 {s['classes']}")
     print(f"  归栏 {s['columns']}；品牌中标题 {s['sections']} / 游戏小标题 {s['game_groups']} / "
           f"小条目 {s['items']} / 看点互动 {s['feed_items']}")
     print(f"  作品名合并 {s['title_merges']}；强制词 {s['forced_records']} 条"
@@ -446,7 +449,7 @@ def cmd_check(_args) -> int:
     # 所以按「成形日往回一周」逐日当锚试一遍——窗口内出现过的月份解释都算得上。
     expiry_cfg = rules_snapshot.get("expiry") or {}
     if expiry_cfg.get("enabled", True):
-        formed = date.today()
+        formed = jst_today()
         anchors = [formed - timedelta(days=i) for i in range(8)]
         for line in draft.splitlines():
             if not line.startswith("- "):

@@ -74,6 +74,14 @@ code{background:#f1f2f4;border-radius:4px;padding:1px 5px;font-size:12px}
 .ws-jp{color:#4b5563;font-size:12px;background:#f6f7f9;border-radius:4px;padding:4px 8px;margin-top:3px;word-break:break-word}
 .ws-deleted{opacity:.45}
 .ws-deleted .ws-body{text-decoration:line-through}
+.ws-review-row{border:1px solid var(--line,#e3e5e9);border-radius:6px;margin:8px 0;background:#fcfcfd;padding:8px 12px;display:flex;gap:10px;flex-wrap:wrap}
+.ws-review-row[data-verdict="drop"]{background:#fef2f2}
+.ws-review-row[data-verdict="review"]{background:#fffbeb}
+.ws-review-row[data-verdict="admit"]{background:#fff}
+.ws-review-actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.ws-review-actions button{font:inherit;font-size:12px;border:1px solid var(--line,#e3e5e9);background:var(--card,#fff);color:var(--ink,#16181d);border-radius:6px;padding:2px 8px;cursor:pointer}
+.ws-review-actions button.on{background:#111827;color:#fff;border-color:#111827}
+.ws-review-actions select{font:inherit;font-size:12px;border:1px solid var(--line,#e3e5e9);border-radius:6px;padding:2px 6px;background:#fff;color:var(--ink,#16181d)}
 .ws-dragover{outline:2px dashed #6b7280;outline-offset:2px}
 .ws-dragging{opacity:.35}
 .ws-hl{border-top:1px dashed var(--line,#e3e5e9);padding:6px 0;display:flex;gap:10px;align-items:flex-start}
@@ -104,7 +112,8 @@ _JS = r"""
   });
   var SWITCH = DATA.switch_columns || [];
   var SEC_COLS = DATA.section_columns || DATA.columns;
-  var groupColumn = {}, savedState = null;
+  var groupColumn = {}, savedState = null, recordVerdicts = {};
+  var reviewPool = document.getElementById('ws-review-pool');
   function loadSaved(){ try { return JSON.parse(localStorage.getItem(STORE)||'null'); } catch(e){ return null; } }
   function applyBase(){
     savedState = loadSaved();
@@ -112,6 +121,11 @@ _JS = r"""
     groupColumn = {};
     var src = (valid && savedState.group_column) ? savedState.group_column : (DATA.group_column || {});
     Object.keys(src || {}).forEach(function(k){ groupColumn[k] = src[k]; });
+    recordVerdicts = {};
+    var rvSrc = (valid && savedState.record_verdicts) ? savedState.record_verdicts : (DATA.record_verdicts || {});
+    Object.keys(rvSrc || {}).forEach(function(k){
+      recordVerdicts[k] = JSON.parse(JSON.stringify(rvSrc[k] || {}));
+    });
   }
   function itemRows(unit){ return Array.prototype.slice.call(unit.querySelectorAll('[data-row="item"]')); }
   function defaultDeleted(){
@@ -306,8 +320,74 @@ _JS = r"""
         }).join('') + '</ul>'
         : '<p class="ws-meta">未发现重复。</p>');
     restore();
+    renderReviewPool();
     say('已载入 '+DATA.sections.length+' 个大单元 / '+(DATA.highlights||[]).length+
         ' 条看点；按住把手拖动或点 ↑↓ 调序，点「删除」做筛选，点「源」看候选分句与出处。');
+  }
+
+  function renderReviewPool(){
+    if(!reviewPool) return;
+    var rows = DATA.review_pool || [];
+    var counts = {admit:0, review:0, drop:0};
+    rows.forEach(function(r){ if(counts[r.verdict] !== undefined) counts[r.verdict]++; });
+    var cols = DATA.section_columns || DATA.columns || [];
+    reviewPool.innerHTML = '<div class="ws-meta">共 '+rows.length+' 条：admit '+counts.admit+
+      ' / review '+counts.review+' / drop '+counts.drop+
+      '。规则裁决与人工裁决都在这里；人工裁决导出后由 build 读取，优先级高于规则。</div>' +
+      rows.map(function(r){
+        var v = (recordVerdicts[r.key] && recordVerdicts[r.key].action) || r.verdict;
+        var col = (recordVerdicts[r.key] && recordVerdicts[r.key].column) || r.column || '';
+        var src = (r.sources||[]).slice(0,3).map(function(s){
+          return '['+esc(s.key)+'] '+esc((s.text||'').slice(0,140));
+        }).join('<br>');
+        // 分句级出处：L0-b 明确给出 clause sources 时逐句显示，
+        // 否则按整行继承显示，不伪造更细的归属（2026-11-29）。
+        var clauseLines = (r.clauses||[]).filter(function(c){return c.precision==='clause';})
+          .map(function(c){
+            return '<li>'+esc(c.clause_id)+' <span class="ws-meta">['+
+              esc((c.sources||[]).join(', ')||'无出处')+']</span> '+esc(c.text||'')+'</li>';
+          }).join('');
+        var btns = ['admit','review','drop'].map(function(a){
+          var label = a==='admit' ? '恢复入稿' : (a==='review' ? '保留待审' : '删除');
+          return '<button type="button" data-rv-act="'+a+'" data-rv-key="'+esc(r.key)+
+            '" class="'+(v===a?'on':'')+'">'+label+'</button>';
+        }).join('');
+        var sel = '<select data-rv-col="'+esc(r.key)+'">'+cols.map(function(c){
+          return '<option value="'+esc(c)+'" '+(c===col?'selected':'')+'>'+esc(c)+'</option>';
+        }).join('')+'</select>';
+        return '<div class="ws-review-row" data-verdict="'+esc(v)+'" data-rv-key="'+esc(r.key)+'">'+
+          '<div class="ws-body"><b>'+esc(r.key)+' · '+esc(r.verdict)+'</b>'+
+          '<span class="ws-sentence">'+esc(r.text||'')+'</span>'+
+          '<div class="ws-meta">原因：'+esc(r.verdict_reason||'')+' · 栏目：'+esc(r.column||'')+
+          (r.human_override?' · 已人工裁决':'')+'</div>'+
+          '<div class="ws-lines"><li>原文：'+esc((r.source_text||'').slice(0,300))+'</li>'+
+          (src?'<li>'+src+'</li>':'')+clauseLines+'</div></div>'+
+          '<div class="ws-review-actions">'+btns+sel+'</div></div>';
+      }).join('');
+  }
+  if(reviewPool){
+    reviewPool.addEventListener('click', function(e){
+      var b = e.target.closest ? e.target.closest('button[data-rv-act]') : null;
+      if(!b) return;
+      var key = b.getAttribute('data-rv-key');
+      recordVerdicts[key] = recordVerdicts[key] || {};
+      recordVerdicts[key].action = b.getAttribute('data-rv-act');
+      recordVerdicts[key].by = 'weekly-editor';
+      recordVerdicts[key].at = new Date().toISOString();
+      renderReviewPool(); save();
+      say('已裁决 '+key+' → '+recordVerdicts[key].action+'（导出 decisions.json 后生效）。');
+    });
+    reviewPool.addEventListener('change', function(e){
+      var sel = e.target.closest ? e.target.closest('select[data-rv-col]') : null;
+      if(!sel) return;
+      var key = sel.getAttribute('data-rv-col');
+      recordVerdicts[key] = recordVerdicts[key] || {};
+      recordVerdicts[key].column = sel.value;
+      recordVerdicts[key].by = 'weekly-editor';
+      recordVerdicts[key].at = new Date().toISOString();
+      save();
+      say('已改栏目 '+key+' → '+sel.value+'（导出 decisions.json 后生效）。');
+    });
   }
 
   function decisions(){
@@ -326,10 +406,11 @@ _JS = r"""
     rowsIn(indBox,'interaction').forEach(function(r){
       if(r.classList.contains('ws-deleted')) dind.push(r.dataset.key); });
     Object.keys(groupColumn).forEach(function(k){ gc[k]=groupColumn[k]; });
-    return {schema_version:DATA.schema_version||7, generator:'weekly/selection/7',
-            source:DATA.id, deleted_sections:ds, deleted_items:di, deleted_highlights:dhl,
-            deleted_interactions:dind,
-            section_order:so, item_order:io, highlight_order:ho, group_column:gc};
+    return {schema_version:DATA.schema_version||7, generator:'weekly/selection/8',
+            source:DATA.id, window:DATA.window||{}, deleted_sections:ds, deleted_items:di,
+            deleted_highlights:dhl, deleted_interactions:dind,
+            section_order:so, item_order:io, highlight_order:ho, group_column:gc,
+            record_verdicts:recordVerdicts};
   }
   function save(){
     try { localStorage.setItem(STORE, JSON.stringify(decisions())); } catch(e) {}
@@ -685,6 +766,11 @@ def render_html(data: dict, path: Path) -> str:
         '<div id="ws-interactions"></div>'
         '<div class="ws-meta">这两块按 2026-11-10 裁决从周报里删除，数据保留在这里供查证；'
         '对它们点删除只影响 decisions.json，不再影响出稿。</div>'
+        '<h3 class="ws-h3">候选池（admit / review / drop · 人工裁决优先）</h3>'
+        '<div id="ws-review-pool"></div>'
+        '<div class="ws-meta">三种裁决都保留在这里：可看中文行、原文、来源 key 与命中规则。'
+        '点「恢复入稿 / 保留待审 / 删除」或改栏目，再导出 <code>decisions.json</code>；'
+        'build 会读取它，人工裁决覆盖规则裁决并写进 <code>evidence/human-overrides.json</code>。</div>'
         '<div class="ws-output" id="ws-output-panel" hidden><h3 class="ws-h3">新版周报（筛选稿）</h3>'
         '<div class="ws-toolbar"><button id="ws-copy" type="button">复制正文</button>'
         '<span class="ws-meta">正文不写出处键；名单外账号保留一条原推链接，官号条目不写账号名。</span></div>'

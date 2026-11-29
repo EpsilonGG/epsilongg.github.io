@@ -116,13 +116,15 @@ def build(since: str | None = None, until: str | None = None,
         if index:
             # 原推事实层（2026-11-21）：中文概括只作表述，作品名/信号以本推正文为准。
             # 延迟导入避免 corpus ↔ source_grounding 的模块环。
-            from .source_grounding import primary_text, title_values
+            from .source_grounding import primary_text, quoted_text as ref_quoted_text, title_values
             for key, rec in (index.get("source_refs") or {}).items():
                 # 同一 key 多期出现时留原文更全的一条（与 weekly_material 同口径）。
                 if key not in refs or len(rec.get("text") or "") > len(refs[key].get("text") or ""):
                     enriched = dict(rec)
                     enriched["origin_text"] = primary_text(rec)
                     enriched["origin_titles"] = title_values(enriched["origin_text"])
+                    # 引用正文独立成字段，不混进本推事实（2026-11-29）。
+                    enriched["origin_quoted_text"] = ref_quoted_text(rec)
                     refs[key] = enriched
             for person in index.get("people") or []:
                 handle = str(person.get("handle") or "")
@@ -212,6 +214,8 @@ def build(since: str | None = None, until: str | None = None,
             "titles_from_original": len(titles_original - titles_cn),
             "titles_from_chinese_only": len(titles_cn - titles_original),
             "source_grounding": True,
+            "quoted_sources": sum(1 for r in refs.values()
+                                  if r.get("origin_quoted_text") or r.get("quoted_text")),
             "unresolved_source_keys": sorted({k for r in daily_rows for k in r["sources"]
                                              if k not in refs}),
         },

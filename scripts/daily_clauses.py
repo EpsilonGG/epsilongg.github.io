@@ -44,6 +44,7 @@ import hashlib
 import json
 import re
 import sys
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterable
@@ -56,7 +57,45 @@ if str(SCRIPTS_DIR) not in sys.path:
 from daily.issue import is_issue_id, kind_of  # noqa: E402
 from daily.ja import _CLAUSE_SPLIT  # noqa: E402
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 1          # 历史回填链接台账 schema（保持不变）
+INDEX_SCHEMA_VERSION = 2    # out/clauses 索引：新增引用/身份字段
+
+# 2026-11-29 引用推保真：只有「行首破折号 + 完整 x.com/nitter 状态链接」才算
+#  flatten 引用标记；普通正文里的 handle 行或裸 URL 都不再当作截断点。
+FLATTENED_QUOTE = re.compile(
+    r"(?m)^[ \t]*[—–]{1,3}[ \t]*https?://[^\s]+/([A-Za-z0-9_]{1,15})/status/(\d+)[ \t]*$"
+)
+# Nitter 把引用块压成 `显示名 (@handle)` + 引用正文 + `— status 链接`。
+# handle 行只在这块**已经被显式状态标记锚定**时才作为引用块起点。
+QUOTE_AUTHOR_LINE = re.compile(r"(?m)^[^\n]{1,120}\(@[A-Za-z0-9_]{1,20}\)[ \t]*$")
+# 从原始记录带过来的身份 / 引用字段。下游一律读这些字段，不再从中文概括反推。
+IDENTITY_FIELDS = (
+    "account", "author_username", "author_name",
+    "retweeted_by", "quoted_text", "quoted_author", "quoted_tweet_id",
+    "quote_origin", "identity_confidence",
+)
+
+
+def split_flattened_quote(text: str) -> tuple[str, str, str, str | None]:
+    """拆 RSS 压平的引用推。没有**显式状态链接标记**就不拆，宁可多留正文。
+
+    返回 `(本推正文, 引用正文, 引用作者 handle, 引用 tweet id)`。
+    `quote_origin=flattened_marker` 由调用方记录，方便下游区分「原始结构化」
+    与「从原文显式标记拆出」，两者都不是猜测。
+    """
+    body = str(text or "")
+    markers = list(FLATTENED_QUOTE.finditer(body))
+    if not markers:
+        return body, "", "", None
+    match = markers[-1]
+    before = body[:match.start()]
+    authors = list(QUOTE_AUTHOR_LINE.finditer(before))
+    start = authors[-1].start() if authors else len(before)
+    quoted = (before[authors[-1].end():] if authors else before[start:]).strip()
+    primary = before[:start].strip()
+    if not quoted:
+        primary, quoted = before.strip(), ""
+    return primary, quoted, match.group(1), match.group(2)
 
 # 分句字符集只有一份来源：日报日语版 `_CLAUSE_SPLIT = [、。，,！？!?]`，
 # 与 `src/lib/cien.ts::splitClauses()` 同源。这里从它的 pattern 推「保留标点」的切法，
@@ -187,11 +226,19 @@ class SourceResolver:
 
     @staticmethod
     def empty(key: str) -> dict:
-        return {
+        rec = {
             "url": "", "author": "", "published_at": "",
-            "is_retweet": False, "retweeted_by": None, "quote_of": None,
-            "text": "", "origin": "none", "source_file": "",
+            "is_retweet": False, "is_quote": False, "is_reply": False,
+            "reply_to": "", "retweeted_by": None, "quote_of": None,
+            "quoted_tweet_id": None,
+            "text": "", "quoted_text": "", "quoted_author": "",
+            "origin": "none", "source_file": "", "identity_confidence": "unknown",
+            "quote_origin": "",
         }
+        rec.update({name: "" for name in IDENTITY_FIELDS
+                    if name not in ("retweeted_by", "quoted_tweet_id", "quote_of",
+                                    "identity_confidence", "quote_origin")})
+        return rec
 
     def _merge(self, key: str, cand: dict) -> None:
         cur = self.records.get(key)
@@ -199,11 +246,19 @@ class SourceResolver:
             self.records[key] = cand
             self._text_origin[key] = cand["origin"]
             return
-        for field in ("url", "author", "published_at", "retweeted_by", "quote_of", "source_file"):
+        for field in ("url", "author", "published_at", "retweeted_by", "quote_of",
+                      "source_file", *IDENTITY_FIELDS):
             if not cur.get(field) and cand.get(field):
                 cur[field] = cand[field]
-        if not cur.get("is_retweet") and cand.get("is_retweet"):
-            cur["is_retweet"] = True
+        for field in ("is_retweet", "is_quote", "is_reply"):
+            if not cur.get(field) and cand.get(field):
+                cur[field] = True
+        # 结构化引用优先于压平标记拆出的引用；同一 key 跨日切片只保留更全的引用正文。
+        if len(cand.get("quoted_text") or "") > len(cur.get("quoted_text") or ""):
+            cur["quoted_text"] = cand["quoted_text"]
+            cur["quoted_author"] = cand.get("quoted_author") or cur.get("quoted_author") or ""
+            cur["quoted_tweet_id"] = cand.get("quoted_tweet_id") or cur.get("quoted_tweet_id")
+            cur["quote_origin"] = cand.get("quote_origin") or cur.get("quote_origin") or ""
         # 原文全文只在「同为 xreader 的记录」之间比长短（同一条推可能落在多个日切片里）。
         # generate 的 `text` 只用来填空，绝不能因为它更长就盖掉切片的权威原文。
         if cand["origin"] == "xreader":
@@ -236,15 +291,49 @@ class SourceResolver:
                     if key not in self.needed:
                         continue
                     md = rec.get("metadata") or {}
+                    text = str(rec.get("content") or "")
+                    is_retweet = bool(md.get("is_retweet"))
+                    is_reply = bool(md.get("is_reply"))
+                    quoted_text = str(md.get("quoted_text") or "")
+                    quoted_author = str(md.get("quoted_author") or "")
+                    quoted_tweet_id = md.get("quoted_tweet_id") or None
+                    quote_origin = ""
+                    # 只有显式 `— https://…/status/<id>` 标记才拆；正文里的 handle
+                    # 行与裸 URL 一律保留为本推正文（2026-11-29 用户裁决）。
+                    primary, flattened, flat_author, flat_id = split_flattened_quote(text)
+                    if flattened or flat_id:
+                        text = primary
+                        if not quoted_text:
+                            quoted_text = flattened
+                            quoted_author = flat_author
+                            quoted_tweet_id = flat_id
+                            quote_origin = "flattened_marker"
+                        else:
+                            quote_origin = "raw_metadata+flattened_marker"
+                    elif quoted_text or quoted_tweet_id:
+                        quote_origin = "raw_metadata"
+                    is_quote = bool(md.get("is_quote")) or bool(quoted_tweet_id)
                     self._merge(key, {
                         "url": rec.get("canonical_url") or "",
                         "author": (md.get("author_name") or md.get("account")
                                    or rec.get("publisher") or ""),
+                        "account": str(md.get("account") or ""),
+                        "author_username": str(rec.get("publisher") or md.get("author_username") or ""),
+                        "author_name": str(md.get("author_name") or ""),
                         "published_at": rec.get("published_at") or "",
-                        "is_retweet": bool(md.get("is_retweet")),
-                        "retweeted_by": md.get("retweeted_by") or None,
-                        "quote_of": md.get("quoted_tweet_id") or None,
-                        "text": rec.get("content") or "",
+                        "is_retweet": is_retweet,
+                        "is_quote": is_quote,
+                        "is_reply": is_reply,
+                        "reply_to": str(md.get("reply_to") or ""),
+                        "retweeted_by": (str(md.get("retweeted_by") or "")
+                                         if is_retweet else None),
+                        "quote_of": quoted_tweet_id,
+                        "quoted_tweet_id": quoted_tweet_id,
+                        "quoted_text": quoted_text,
+                        "quoted_author": quoted_author,
+                        "quote_origin": quote_origin,
+                        "identity_confidence": "raw" if (rec.get("publisher") or md.get("account")) else "unknown",
+                        "text": text,
                         "origin": "xreader",
                         "source_file": str(path.relative_to(xreader.parent.parent)).replace("\\", "/"),
                     })
@@ -267,13 +356,27 @@ class SourceResolver:
                     # generate 的 item 已带 kind/repost_of（model.from_xreader 已兜底
                     # 识别 inline RT），别再写死 False——否则周报把转发又当原创。
                     is_repost = item.get("kind") == "repost" or bool(item.get("repost_of"))
+                    quote_of = item.get("quote_of") or None
+                    quoted_text = str(item.get("quoted_text") or "")
                     self._merge(key, {
                         "url": item.get("url") or "",
                         "author": item.get("account") or "",
+                        "account": str(item.get("account") or ""),
+                        "author_username": str(item.get("author_username") or ""),
+                        "author_name": str(item.get("author_name") or ""),
                         "published_at": item.get("published_at") or "",
                         "is_retweet": is_repost,
-                        "retweeted_by": item.get("account") if is_repost else None,
-                        "quote_of": item.get("quote_of") or None,
+                        "is_quote": bool(item.get("is_quote")) or bool(quote_of),
+                        "is_reply": bool(item.get("is_reply")),
+                        "reply_to": str(item.get("reply_to") or ""),
+                        "retweeted_by": (str(item.get("retweeted_by") or item.get("account") or "")
+                                         if is_repost else None),
+                        "quote_of": quote_of,
+                        "quoted_tweet_id": quote_of,
+                        "quoted_text": quoted_text,
+                        "quoted_author": str(item.get("quoted_author") or ""),
+                        "quote_origin": "generate" if (quoted_text or quote_of) else "",
+                        "identity_confidence": "generate" if item.get("account") else "unknown",
                         "text": item.get("text") or "",
                         "origin": "generate",
                         "source_file": str(path.relative_to(out.parent)).replace("\\", "/"),
@@ -425,7 +528,7 @@ def build_index(
 
     resolved = sum(1 for rec in refs.values() if rec.get("url"))
     return {
-        "schema_version": SCHEMA_VERSION,
+        "schema_version": INDEX_SCHEMA_VERSION,
         "issue": issue,
         "kind": kind_of(issue),
         "built_at": built_at or now_iso(),
@@ -443,6 +546,13 @@ def build_index(
             "lossless": lossless,
             "explicit_rows": explicit_rows,
             "rejected_explicit_rows": rejected_rows,
+            # 2026-11-29：引用与身份字段的可核对统计，便于发现「字段全空」的静默断链。
+            "quoted_records": sum(1 for r in refs.values()
+                                  if r.get("quoted_text") or r.get("quoted_tweet_id")),
+            "quote_origin": dict(Counter(r.get("quote_origin") or "none"
+                                         for r in refs.values())),
+            "unknown_identity": sum(1 for r in refs.values()
+                                    if r.get("identity_confidence") == "unknown"),
         },
     }
 

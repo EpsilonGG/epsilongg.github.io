@@ -8,9 +8,9 @@
 里（M1 L0-a），不需要重新抓、也不需要再叫一次模型。
 
 本模块只做三件事：
-1. `primary_text()`：把一条 source_ref 的**本推正文**取出来，去掉转推前缀、
-   被引用的推文（引用块、`— https://…` 分隔线）与裸 URL。引用内容不是这条
-   账号发布的事实，混进来会把信号与作品名错挂到别人身上。
+1. `primary_text()` / `quoted_text()`：把一条 source_ref 拆成**本推正文**与
+   **引用正文**两份独立字段。只有显式 `— https://…/status/<id>` 标记才算引用；
+   正文里的 handle 行与裸 URL 不再被误当截断点（2026-11-29 修订）。
 2. `title_values()`：从本推正文的 `『』` / `《》` 取作品名，做最小去噪。
    不猜、不翻译、不相似度匹配。
 3. `source_facts()`：把若干 source key 的本推正文与作品名合成一条事实文本，
@@ -27,10 +27,13 @@ import re
 from .corpus import norm_title
 
 TITLE_RE = re.compile(r"[『《]([^』》]{1,60})[』》]")
-# 引用推文的分隔行：`— https://nitter.cf/...` / `—— https://...`
-_QUOTE_SEP = re.compile(r"(?m)^\s*[—–]{1,3}\s*https?://")
-# 引用推文的作者行：`DLsite (@DLsite_English)` / `【公式】ヴィレッジ (@vv__official)`
-_QUOTE_AUTHOR = re.compile(r"(?m)^[^\n]{1,100}\(@[A-Za-z0-9_]{1,20}\)")
+# 2026-11-29：只有行首破折号 + 完整 status 链接才算 flatten 引用标记。
+# 普通正文里的 handle 行（如 `DLsite (@DLsite_English)`）与裸 URL 都不是引用，
+# 不能再当截断点——那会把本推事实整段切掉。
+_FLATTENED_QUOTE = re.compile(
+    r"(?m)^[ \t]*[—–]{1,3}[ \t]*https?://[^\s]+/([A-Za-z0-9_]{1,15})/status/(\d+)[ \t]*$"
+)
+_QUOTE_AUTHOR_LINE = re.compile(r"(?m)^[^\n]{1,120}\(@[A-Za-z0-9_]{1,20}\)[ \t]*$")
 _RT_PREFIX = re.compile(r"^\s*RT\s+@[A-Za-z0-9_]{1,20}\s*:\s*")
 _URL = re.compile(r"https?://\S+")
 _NOT_TITLE = re.compile(r"[\d\s/月日時:：\-]+")
@@ -47,15 +50,46 @@ _EMOJI = re.compile(r"[\U0001F000-\U0001FAFF\u2600-\u27BF]")
 
 
 def primary_text(ref: dict | None) -> str:
-    """只留这条来源自己的正文；引用推文、URL、RT 前缀都不算它发布的事实。"""
-    text = str((ref or {}).get("text") or "")
-    for pattern in (_QUOTE_SEP, _QUOTE_AUTHOR):
-        match = pattern.search(text)
-        if match:
-            text = text[:match.start()]
+    """只留这条来源自己的正文。
+
+    2026-11-29 起优先读索引阶段已经拆好的 `origin_text` / `text`（本推正文）；
+    旧索引没有这些字段时才按**显式** `— https://…/status/<id>` 标记拆一次。
+    不再因正文里出现 handle 或裸 URL 就截断。引用正文请用 `quoted_text()` 单取。
+    """
+    ref = ref or {}
+    if isinstance(ref.get("origin_text"), str):
+        return ref["origin_text"]
+    text = str(ref.get("text") or "")
+    # 与 scripts/daily_clauses.py::split_flattened_quote 同口径：
+    # 必须先有显式 status 标记，handle 行才可能是引用块起点。
+    markers = list(_FLATTENED_QUOTE.finditer(text))
+    if markers:
+        before = text[:markers[-1].start()]
+        authors = list(_QUOTE_AUTHOR_LINE.finditer(before))
+        if authors:
+            text = before[:authors[-1].start()]
+        else:
+            text = before
     text = _RT_PREFIX.sub("", text)
     text = _URL.sub(" ", text)
     return " ".join(text.split())
+
+
+def quoted_text(ref: dict | None) -> str:
+    """引用推正文：结构化字段优先，旧数据仅在有显式标记时拆出。"""
+    ref = ref or {}
+    value = str(ref.get("quoted_text") or "")
+    if value:
+        return " ".join(value.split())
+    body = str(ref.get("text") or "")
+    markers = list(_FLATTENED_QUOTE.finditer(body))
+    if not markers:
+        return ""
+    before = body[:markers[-1].start()]
+    authors = list(_QUOTE_AUTHOR_LINE.finditer(before))
+    if authors:
+        before = before[authors[-1].end():]
+    return " ".join(before.split())
 
 
 def _valid_title(title: str) -> bool:
@@ -95,6 +129,7 @@ def source_facts(refs: dict, keys: list[str] | tuple[str, ...] | set[str]) -> di
     """
     texts: list[str] = []
     titles: list[str] = []
+    quotes: list[str] = []
     for key in keys or ():
         ref = refs.get(key) or {}
         body = str(ref.get("origin_text") if "origin_text" in ref
@@ -104,4 +139,9 @@ def source_facts(refs: dict, keys: list[str] | tuple[str, ...] | set[str]) -> di
         for title in (ref.get("origin_titles") or title_values(body)):
             if title not in titles:
                 titles.append(title)
-    return {"text": "\n".join(texts), "titles": titles}
+        # 引用正文与本推正文**分开保存**：既不混进事实判定，也不静默丢失。
+        quote = quoted_text(ref)
+        if quote and quote not in quotes:
+            quotes.append(quote)
+    return {"text": "\n".join(texts), "titles": titles,
+            "quoted_text": "\n".join(quotes)}

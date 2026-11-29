@@ -376,5 +376,81 @@ class RealDataTests(unittest.TestCase):
         self.assertNotIn("period-sources", config, "台账目录绝不能被 Astro loader 读到")
 
 
+class QuoteTransferTests(unittest.TestCase):
+    """2026-11-29 引用推保真：结构化字段优先，显式标记才拆，身份不猜。"""
+
+    @staticmethod
+    def _slice(key: str, *, content: str, metadata: dict) -> str:
+        return json.dumps({
+            "identity_key": key, "content": content,
+            "publisher": metadata.get("author_username") or "unknown_user",
+            "canonical_url": f"https://x.com/{metadata.get('account') or 'unknown_user'}/status/{key.split(':')[-1]}",
+            "published_at": "2026-11-26T03:16:58+00:00",
+            "metadata": metadata,
+        }, ensure_ascii=False)
+
+    def test_structured_quote_fields_survive_into_index(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            daily = root / "data" / "daily" / "261126-g"
+            slices = root / "data" / "xreader" / "galgame"
+            daily.mkdir(parents=True)
+            slices.mkdir(parents=True)
+            report = _report("261126-g", people=[{
+                "handle": "ringoxmatsuri", "category": "creator",
+                "summary": "发售前 voice comment。", "sources": ["x:2125926674336481527"],
+            }])
+            (daily / "report.json").write_text(json.dumps(report, ensure_ascii=False), encoding="utf-8")
+            (slices / "2026-11-26.jsonl").write_text(
+                self._slice("x:2125926674336481527", content="林檎まつりさんの発売前ボイスコメントは、こちらです!!",
+                            metadata={
+                                "account": "Moepedia_net", "author_username": "ringoxmatsuri",
+                                "author_name": "林檎まつり", "is_quote": True,
+                                "quoted_author": "ringoxmatsuri",
+                                "quoted_tweet_id": "2125921188803461344",
+                                "quoted_text": "明日、11/27パッケージ版が発売だよ🎉\n\n要チェックですよーーー！🫵☺️❤️",
+                            }) + "\n", encoding="utf-8")
+            idx = dc.build_index("261126-g", report,
+                                 dc.SourceResolver(dc.issue_keys(report), root=root))
+            ref = idx["source_refs"]["x:2125926674336481527"]
+            self.assertEqual("林檎まつりさんの発売前ボイスコメントは、こちらです!!", ref["text"])
+            self.assertIn("11/27パッケージ版が発売", ref["quoted_text"])
+            self.assertEqual("2125921188803461344", ref["quoted_tweet_id"])
+            self.assertEqual("ringoxmatsuri", ref["quoted_author"])
+            self.assertEqual("raw_metadata", ref["quote_origin"])
+            self.assertEqual(1, idx["stats"]["quoted_records"])
+
+    def test_flattened_marker_splits_but_handle_line_does_not(self):
+        body = ("発売おめでとうございます。\n\n声優 (@k_a_n_a_u)\n"
+                "【発売公告】Switch版・PS4版本日発売！\n"
+                "— https://nitter.cf/AirVelo2026/status/2125605678874243438")
+        primary, quote, author, tid = dc.split_flattened_quote(body)
+        self.assertIn("発売おめでとうございます", primary)
+        self.assertNotIn("Switch版・PS4版本日発売", primary)
+        self.assertEqual("AirVelo2026", author)
+        self.assertEqual("2125605678874243438", tid)
+        self.assertIn("Switch版・PS4版本日発売", quote)
+        self.assertNotIn("声優 (@k_a_n_a_u)", quote, "作者行单独存 quoted_author，不混进引用正文")
+        plain = "いつものお知らせです。\nDLsite (@DLsite_English)\n詳細は https://example.test/p"
+        self.assertEqual(plain, dc.split_flattened_quote(plain)[0])
+
+    def test_unknown_identity_is_marked_not_guessed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            slices = root / "data" / "xreader" / "galgame"
+            slices.mkdir(parents=True)
+            (slices / "2026-11-26.jsonl").write_text(
+                json.dumps({
+                    "identity_key": "x:999", "content": "本文",
+                    "publisher": "", "canonical_url": "",
+                    "published_at": "2026-11-26T00:00:00+00:00",
+                    "metadata": {"account": "", "author_name": " someone display "},
+                }, ensure_ascii=False) + "\n", encoding="utf-8")
+            ref = dc.SourceResolver({"x:999"}, root=root).get("x:999")
+            self.assertEqual("unknown", ref["identity_confidence"])
+            self.assertIsNone(ref["retweeted_by"])
+            self.assertFalse(ref["is_retweet"])
+
+
 if __name__ == "__main__":
     unittest.main()

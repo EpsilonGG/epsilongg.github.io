@@ -32,7 +32,7 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
-from .config import OUT, WORK, read_json, write_json, write_text
+from .config import OUT, WORK, jst_today, read_json, write_json, write_text
 
 GENERATOR = "weekly/game-routing/1"
 NO_GAME = "未标注作品"
@@ -44,7 +44,7 @@ FULL_DATE = re.compile(r"(20\d{2})\s*[年/．.\-]\s*(\d{1,2})\s*[月/．.\-]\s*(
 
 def has_past_release_date(text: str, today: date | None = None) -> bool:
     """这段文本里是否写了「已经过去」的显式年月日（判据见模块 docstring）。"""
-    base = today or date.today()
+    base = today or jst_today()
     for m in FULL_DATE.finditer(str(text or "")):
         try:
             when = date(int(m.group(1)), int(m.group(2)), int(m.group(3)))

@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import hashlib
 from collections import Counter
+from pathlib import Path
 
 from .config import (COLUMNS, DISPLAY_COLUMNS, INDUSTRY, MOVEMENT, NEW, WORK,
                      GENERATOR, DEFAULT_FORMAT, display_format, write_json, write_text)
@@ -50,6 +51,15 @@ def default_decisions(data: dict) -> dict:
         "schema_version": version,
         "generator": f"weekly/selection/{version}",
         "source": data["id"],
+        "window": dict(data.get("window") or {}),
+        "record_verdicts": {
+            r["key"]: {
+                "action": "admit" if r["verdict"] == "admit" else r["verdict"],
+                "column": r.get("column") or "",
+                "source": "rule",
+            }
+            for r in (data.get("review_pool") or [])
+        },
         "deleted_sections": [],
         "deleted_items": [i["key"] for s in data["sections"] for i in s["items"]
                           if i.get("default_deleted")],
@@ -100,6 +110,60 @@ def build_feeds(result: dict) -> tuple[list[dict], list[dict]]:
         }
         (highlights if rec["origin"] == "highlight" else interactions).append(entry)
     return highlights, interactions
+
+
+def build_review_pool(result: dict) -> list[dict]:
+    """admit / review / drop **全部**进筛选数据；原文、来源、规则、裁决原因都要可见。"""
+    refs = result["corpus"]["source_refs"]
+    identity = result["identity"]
+    rule_evidence = {e.get("rid"): e for e in result["evidence"].get("prefilter") or []}
+    out: list[dict] = []
+    for rec in result["records"]:
+        evidence = rule_evidence.get(rec.get("rid")) or {}
+        sources = []
+        for key in rec.get("source_index_all") or rec.get("sources") or []:
+            ref = refs.get(key) or {}
+            eff = identity.effective_handle(key, refs)
+            sources.append({
+                "key": key, "url": ref.get("url") or "",
+                "text": ref.get("origin_text") or ref.get("text") or "",
+                "quoted_text": ref.get("origin_quoted_text") or ref.get("quoted_text") or "",
+                "author": ref.get("author") or "", "handle": eff["handle"],
+                "class": eff["class"], "promoted": eff["promoted"],
+                "identity_confidence": eff.get("identity_confidence", ""),
+            })
+        item = {
+            "key": rec.get("rid") or "",
+            "verdict": rec.get("verdict") or "",
+            "verdict_reason": rec.get("verdict_reason") or "",
+            "text": rec.get("text") or "",
+            "source_text": rec.get("source_text") or "",
+            "source_quoted_text": rec.get("source_quoted_text") or "",
+            "sources": sources,
+            # 分句级出处：候选分句各自带 sources / precision，
+            # 让「这一句到底来自哪条推」在筛选页可逐句核对（2026-11-29）。
+            "clauses": [
+                {"clause_id": c.get("clause_id") or "",
+                 "text": c.get("text") or "",
+                 "precision": c.get("precision") or "row",
+                 "sources": list(c.get("sources") or [])}
+                for c in (rec.get("candidates") or [])
+            ],
+            "day": rec.get("day") or "",
+            "column": rec.get("column") or "",
+            "account_class": rec.get("account_class") or "",
+            "default_deleted": bool(rec.get("birthday") and not rec.get("birthday_exempt")),
+            "human_override": bool(rec.get("human_override")),
+            "rule_evidence": {
+                "forced_column": evidence.get("forced_column") or "",
+                "birthday": bool(evidence.get("birthday")),
+                "expiry": evidence.get("expiry"),
+                "expired_sources": evidence.get("expired_sources") or [],
+                "source_substantive": evidence.get("source_substantive") or [],
+            },
+        }
+        out.append(item)
+    return out
 
 
 def _format_of(data: dict) -> dict:
@@ -302,6 +366,7 @@ def build_editor_data(result: dict, title: str, lead: str) -> dict:
         "title_groups": result["evidence"]["title_groups"],
         "account_names": result["identity"].names,
         "sections": result["sections"],
+        "review_pool": build_review_pool(result),
         "highlights": highlights,
         "interactions": interactions,
         "repeats": [
@@ -435,22 +500,41 @@ def render_material(result: dict, data: dict) -> str:
     return "\n".join(lines)
 
 
-def render_all(result: dict, out_dir) -> dict:
-    from .config import EVIDENCE
-
+def render_all(result: dict, out_dir, decisions: dict | None = None) -> dict:
+    # 证据写进本次输出目录；生产里 out_dir == OUT，EVIDENCE == OUT/evidence，
+    # 与旧行为逐字节一致。测试用临时目录时也不会污染共享的 weekly/out/evidence。
+    out_dir = Path(out_dir)
+    evidence_dir = out_dir / "evidence"
     title = "Galgame 周报"
     lead = build_lead(result)
     data = build_editor_data(result, title, lead)
-    decisions = default_decisions(data)
+    base = default_decisions(data)
+    if decisions and decisions.get("window") and decisions["window"] != data.get("window"):
+        # 换了窗口的旧裁决不能套到新一期，避免误恢复另一周的记录。
+        decisions = None
+    if decisions:
+        merged = dict(base)
+        merged.update(decisions)
+        for key, value in base.items():
+            if key not in merged:
+                merged[key] = value
+        # 新增的记录要给默认裁决，旧裁决里没有的键不能变成「没裁决」。
+        rv = dict(base.get("record_verdicts") or {})
+        rv.update(decisions.get("record_verdicts") or {})
+        merged["record_verdicts"] = rv
+        decisions = merged
+    else:
+        decisions = base
     draft = render_markdown(data, decisions)
 
+    data["record_verdicts"] = dict(decisions.get("record_verdicts") or {})
     write_json(out_dir / "filter-data.json", data)
     write_json(out_dir / "decisions.json", decisions)
     write_text(out_dir / "draft.md", draft)
     write_text(out_dir / "draft-selected.md", draft)
     write_text(out_dir / "material.md", render_material(result, data))
 
-    write_json(EVIDENCE / "identity.json", {
+    write_json(evidence_dir / "identity.json", {
         "class_priority": list(result["rules_snapshot"]["class_priority"]),
         "promotion_classes": list(result["rules_snapshot"]["promotion_classes"]),
         "overrides": result["rules_snapshot"]["account_class_overrides"],
@@ -459,15 +543,28 @@ def render_all(result: dict, out_dir) -> dict:
         "account_names_size": len(result["identity"].names),
         "promotions": result["evidence"]["promotions"],
     })
-    write_json(EVIDENCE / "dedupe.json", {
+    write_json(evidence_dir / "dedupe.json", {
         "content_groups": result["content_groups"],
         "dropped_records": result["evidence"]["dedupe"],
     })
-    write_json(EVIDENCE / "prefilter.json", result["evidence"]["prefilter"])
-    write_json(EVIDENCE / "annotation.json", result["evidence"]["annotation"])
-    write_json(EVIDENCE / "title-groups.json", result["evidence"]["title_groups"])
-    write_json(EVIDENCE / "classification.json", result["evidence"]["classification"])
-    write_json(EVIDENCE / "rules-snapshot.json", result["rules_snapshot"])
+    write_json(evidence_dir / "prefilter.json", result["evidence"]["prefilter"])
+    write_json(evidence_dir / "annotation.json", result["evidence"]["annotation"])
+    write_json(evidence_dir / "title-groups.json", result["evidence"]["title_groups"])
+    write_json(evidence_dir / "classification.json", result["evidence"]["classification"])
+    # 过期删除必须留证据（2026-11-29）：pipeline 算了但以前没落盘。
+    write_json(evidence_dir / "expiry.json", {
+        "basis": result["rules_snapshot"].get("expiry") or {},
+        "records": result["evidence"].get("expiry") or [],
+        "source_level": [
+            {"rid": r["rid"], "key": f["key"], "birthday": f["birthday"],
+             "substantive": f["substantive"], "expiry": f.get("expiry")}
+            for r in result["records"] for f in (r.get("source_flags") or [])
+            if f.get("expiry") or f["birthday"] or f["substantive"]
+        ],
+    })
+    write_json(evidence_dir / "rules-snapshot.json", result["rules_snapshot"])
+    write_json(evidence_dir / "human-overrides.json",
+               result["evidence"].get("human_overrides") or [])
     write_json(out_dir / "records.json", [
         {k: v for k, v in r.items() if k != "identity"} | {"identity": r["identity"]}
         for r in result["records"]

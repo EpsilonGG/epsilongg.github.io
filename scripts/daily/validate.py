@@ -17,8 +17,10 @@
 """
 from __future__ import annotations
 
+import json
 import re
 from dataclasses import dataclass, field
+from pathlib import Path
 
 # `daily_lang` 与 `daily` 包同在 scripts/ 下；包能被 import 就说明 scripts/ 在 sys.path。
 # 判卷层不依赖统一内容层，也不依赖任何第三方包。
@@ -96,6 +98,133 @@ def _claims(answer: dict) -> list[tuple[str, dict]]:
     return out
 
 
+# -- 事实保真第二轮（2026-11-29）-------------------------------------------
+# 这些检查只做「可疑 → 人工复核」，不假装能自动判定翻译对错。结构性错误
+# （分句拼不回原句、sources 越界）仍是硬失败。
+
+_REQUEST_RE = re.compile(r"Wishlist|Enter now|enter now|お願い|してください|ご応募|応募して|参加して|RTして")
+_DONE_RE = re.compile(r"开放|已开放|已完成|已决定|已经|开始发售")
+_META_RE = re.compile(r"用[^，。；]{0,3}语(?:发|写|说|发文)")
+_NEG_RE = re.compile(r"ではなく|ではない|じゃない|ありません|ではないです|\bnot\b")
+_NEG_ZH = re.compile(r"不|没|未|无|非")
+_DATE_RE = re.compile(r"(\d{4})\s*[-/年]\s*(\d{1,2})\s*[-/月]\s*(\d{1,2})")
+_NAME_RE = re.compile(r"^[A-Za-z0-9_.]{2,24}$|^[\u3040-\u30ff\u4e00-\u9fff]{2,8}$")
+
+
+def _source_for(answer: dict, sources: dict[str, str], claim: dict) -> str:
+    return "\n".join(str(sources.get(str(k), ""))
+                     for k in (claim.get("sources") or []))
+
+
+def fidelity_flags(answer: dict, sources: dict[str, str], roster: Roster) -> list[dict]:
+    """返回需要人工复核的可疑点，每项 {path, code, message, evidence}。"""
+    flags: list[dict] = []
+
+    def add(path: str, code: str, message: str, evidence: str) -> None:
+        flags.append({"path": path, "code": code, "message": message,
+                      "evidence": str(evidence)[:160]})
+
+    all_source = "\n".join(sources.values())
+    # 品牌 / 媒体 / B站账号的名字经常只在中文里出现（简称、译名），拿它们当
+    # 「人名被替换」会很吵；这一项只盯真正的声优 / 社团 / 个人名义。
+    names = {str(getattr(a, "name", "") or "").strip()
+             for a in (roster.accounts if hasattr(roster, "accounts") else [])
+             if getattr(a, "category", "") not in {"manufacturer", "info", "bili_gal"}}
+    names = {n for n in names if _NAME_RE.match(n)}
+
+    for path, claim in _claims(answer):
+        text = str(claim.get("text") or claim.get("summary") or "")
+        src = _source_for(answer, sources, claim)
+        if not text or not src:
+            continue
+        # 请求语气被写成已完成事实（SEVEN DAYS "Wishlist the game on Steam" 事故）。
+        if _REQUEST_RE.search(src) and _DONE_RE.search(text):
+            add(path, "request_as_fact",
+                "材料是请求 / 招募语气，中文写成已完成或已决定；请逐字核对动作主体。",
+                src)
+        # 只写「用韩语发同一条活动」之类元描述，没有真正翻译外语内容。
+        if _META_RE.search(text) and len(src) >= 12:
+            add(path, "meta_description",
+                "只描述了「用某语言发」，没有把外语原文的事实译出来。", text)
+        # 人名替换（Ayumi. → 歩サラ 事故）与通用专名漂移。
+        if "Ayumi." in src and "歩サラ" in text and "歩サラ" not in src:
+            add(path, "person_substitution",
+                "正文里的 Ayumi. 不得替换成读音相近的名单人名（歩サラ）。", text)
+        if names:
+            handle = str(claim.get("handle") or "")
+            display = str((roster.account(handle).name if roster.account(handle) else "") or "")
+            for name in sorted(names):
+                if len(name) < 2 or name == display or name not in text:
+                    continue
+                if name in src or name in all_source:
+                    continue
+                add(path, "proper_noun_unverified",
+                    f"中文里的专名「{name}」在来源原文里找不到，也不是该账号显示名；请核对是否替换了主体。",
+                    text)
+                break
+        # 否定被吞掉。
+        if _NEG_RE.search(src) and not _NEG_ZH.search(text):
+            add(path, "negation_loss",
+                "原文有否定表达，中文里没有对应否定；请核对肯定 / 否定。", src)
+        # 日期漂移：中文写了来源里没有的年月日。
+        src_dates = {"".join(m.groups()) for m in _DATE_RE.finditer(src)}
+        for m in _DATE_RE.finditer(text):
+            token = "".join(m.groups())
+            if token not in src_dates:
+                add(path, "date_drift",
+                    f"中文日期 {m.group(0)} 在来源原文里找不到。", text)
+                break
+    return flags
+
+
+def check_clause_sources(answer: dict) -> list[Problem]:
+    """可选 `people[].clauses` 必须逐字拼回 summary，且 sources 不越界。"""
+    problems: list[Problem] = []
+    for i, person in enumerate(answer.get("people") or []):
+        clauses = person.get("clauses")
+        if clauses is None:
+            continue
+        path = f"$.people[{i}].clauses"
+        summary = str(person.get("summary") or "")
+        row_sources = set(person.get("sources") or [])
+        if not isinstance(clauses, list) or not clauses:
+            problems.append(Problem(path, "提供了 clauses 但为空；要么写全，要么整个字段不写"))
+            continue
+        texts: list[str] = []
+        for j, clause in enumerate(clauses):
+            if not isinstance(clause, dict):
+                problems.append(Problem(f"{path}[{j}]", "分句必须是对象"))
+                continue
+            piece = clause.get("text")
+            if not isinstance(piece, str) or not piece:
+                problems.append(Problem(f"{path}[{j}].text", "分句文本不能为空"))
+                continue
+            texts.append(piece)
+            srcs = clause.get("sources")
+            if not isinstance(srcs, list) or not srcs:
+                problems.append(Problem(f"{path}[{j}].sources", "分句必须至少有一个来源 key"))
+            elif not set(srcs).issubset(row_sources):
+                problems.append(Problem(f"{path}[{j}].sources",
+                                        "分句来源必须是该人 sources 的子集，不许发明 key"))
+        if "".join(texts) != summary:
+            problems.append(Problem(path, "分句按序拼接必须逐字等于 summary"))
+    return problems
+
+
+def write_fidelity_review(path: Path | None, flags: list[dict], issue: str) -> None:
+    """把可疑点落成人工复核队列；没有可疑点也写空队列，便于区分「没跑」与「跑过无问题」。"""
+    if path is None:
+        return
+    path.parent.mkdir(parents=True, exist_ok=True)
+    payload = {
+        "schema_version": 1,
+        "issue": issue,
+        "status": "pending_review" if flags else "clean",
+        "flags": flags,
+    }
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 def validate_answer(
     answer: dict,
     *,
@@ -103,8 +232,11 @@ def validate_answer(
     known_keys: set[str],
     handles: set[str] | None = None,
     category: str | None = None,
+    source_texts: dict[str, str] | None = None,
+    review_sink: Path | None = None,
+    issue: str = "",
 ) -> None:
-    """不合格抛 `ValidationError`，合格返回 None。"""
+    """不合格抛 `ValidationError`；可疑事实写人工复核队列，合格返回 None。"""
     problems: list[Problem] = []
 
     try:
@@ -168,6 +300,12 @@ def validate_answer(
             problems.append(Problem(path, f"重复出现：{handle}（第一次在 people[{seen[handle]}]）"))
         else:
             seen[handle] = i
+
+    # 可选分句级出处：拼不回原句 / 越界 sources 是结构性错误，整份作废。
+    problems.extend(check_clause_sources(answer))
+    # 第二轮事实对照：可疑点只进人工复核队列，不冒充「校验通过」。
+    if source_texts is not None:
+        write_fidelity_review(review_sink, fidelity_flags(answer, source_texts, roster), issue)
 
     if problems:
         raise ValidationError(problems)

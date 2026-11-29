@@ -27,7 +27,8 @@ from datetime import date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ISSUE_RE = re.compile(r"^vol_(\d{3,})$")
+# vol_003_1 是 vol_003 同窗口的保真优化重出版，两版并存供对比。
+ISSUE_RE = re.compile(r"^vol_(\d{3,})(?:_(\d+))?$")
 IMG_RE = re.compile(r"<img\b[^>]*>", re.I)
 
 # 发布目录里除正本外一律不许有东西（证据 / 决策 / 快照都在 weekly/out/）。
@@ -74,7 +75,7 @@ def _check_report(path: Path, root: Path) -> str:
     rel = path.relative_to(root).as_posix()
     iid = path.parent.name
     if not ISSUE_RE.match(iid):
-        raise Failure(f"{rel}: 目录名不是合法期号 vol_XXX：{iid}")
+        raise Failure(f"{rel}: 目录名不是合法期号 vol_XXX 或 vol_XXX_N：{iid}")
     try:
         report = json.loads(path.read_text(encoding="utf-8"))
     except json.JSONDecodeError as exc:

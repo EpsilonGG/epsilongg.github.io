@@ -20,12 +20,13 @@
 """
 from __future__ import annotations
 
+import hashlib
 import re
 from datetime import datetime, timezone
 from pathlib import Path
 
 from . import highlight as highlight_mod
-from .config import OUT, ROOT, read_json, write_json
+from .config import OUT, PACKAGE, ROOT, read_json, write_json
 from .draft_export import (
     _image_index,
     _insert_images,
@@ -35,8 +36,25 @@ from .draft_export import (
 )
 
 PUBLISH_DIR = ROOT / "data" / "weekly"
-ISSUE_RE = re.compile(r"^vol_(\d{3,})$")
+# 修订期号：vol_003_1 是 vol_003 同窗口的保真优化重出版，两版并存供对比。
+# 普通期号仍是 vol_XXX；后缀只影响标题显示，不参与续号计算（next_issue_id 只看主号）。
+ISSUE_RE = re.compile(r"^vol_(\d{3,})(?:_(\d+))?$")
 GENERATOR = "weekly/publish/2"
+
+
+def issue_title(issue_id: str) -> str:
+    """目录名保持 vol_003_1（站点校验用），页面上显示 vol.003.1。"""
+    match = ISSUE_RE.match(issue_id)
+    if not match:
+        return issue_id
+    main, revision = match.group(1), match.group(2)
+    return f"vol.{main}.{revision}" if revision else f"vol_{main}"
+
+
+def _sha256(path: Path) -> str:
+    if not path.is_file():
+        return ""
+    return "sha256:" + hashlib.sha256(path.read_bytes()).hexdigest()
 
 # 工作台内部语言：出现在线上就是事故，publish 与 check-site 双重拦。
 INTERNAL_MARKERS = (
@@ -143,6 +161,15 @@ def build_report(rules: dict, manifest: dict, corpus: dict, decisions: dict,
         "expired_sales_dropped": int(
             (manifest.get("stats") or {}).get("expired_sales") or 0),
         "expiry_basis": str(expiry_cfg.get("basis") or ""),
+        # 2026-11-29：发布物自带输入与规则指纹，方便事后重编译与对账。
+        "versions": {
+            "generator": GENERATOR,
+            "rules_sha256": _sha256(PACKAGE / "rules.json"),
+            "corpus_sha256": _sha256(OUT / "corpus.json"),
+            "decisions_sha256": _sha256(OUT / "decisions.json"),
+            "draft_sha256": _sha256(OUT / "weekly.md"),
+            "generation_schema_sha256": _sha256(ROOT / "schemas" / "generation.schema.json"),
+        },
     }
 
     return {
@@ -150,7 +177,7 @@ def build_report(rules: dict, manifest: dict, corpus: dict, decisions: dict,
         "generator": GENERATOR,
         "issue": {
             "id": issue_id,
-            "title": f"Galgame 周报 · {issue_id}",
+            "title": f"Galgame 周报 · {issue_title(issue_id)}",
             "published_at": published_at,
             "window": {"start": str(win["start"]), "end": str(win["end"])},
             "window_label": win_label,
@@ -208,7 +235,7 @@ def publish(rules: dict, *, published_at: str | None = None,
     stamp = published_at or datetime.now(timezone.utc).isoformat(timespec="seconds")
     iid = issue_id or next_issue_id(cfg)
     if not ISSUE_RE.match(iid):
-        raise RuntimeError(f"期号必须是 vol_XXX（三位以上数字）：{iid}")
+        raise RuntimeError(f"期号必须是 vol_XXX 或 vol_XXX_N（修订版）：{iid}")
     target = PUBLISH_DIR / iid / "report.json"
     if target.is_file():
         raise RuntimeError(f"{target} 已存在；一期只发一次，别覆盖已发布正本")

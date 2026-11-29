@@ -368,6 +368,15 @@ def _cmd_apply(args: argparse.Namespace) -> int:
     generate = _load_generate(args.out, args.issue)
     roster = Roster.load(args.roster, kind=kind_of(args.issue))
     keys, handles = _known(generate)
+    # 第二轮事实对照用： generate 里的 item.text 就是本题喂给模型的原文，
+    # 不再联网、不重新猜引用关系。
+    source_texts: dict[str, str] = {}
+    for category in generate.get("categories") or []:
+        for item in category.get("items") or []:
+            key = str(item.get("key") or "")
+            if key:
+                source_texts[key] = str(item.get("text") or "")
+    review_sink = path_mod.workspace(args.out, args.issue) / "fidelity-review.json"
 
     if args.answer:
         files = [Path(p) for p in args.answer]
@@ -395,6 +404,7 @@ def _cmd_apply(args: argparse.Namespace) -> int:
                 # 以前这里传 None（只查名单），等于允许把「名单里有但今天没说话的人」写进 people。
                 handles=_all_handles(handles) if cid == "all" else handles.get(cid),
                 category=None if cid == "all" else cid,
+                source_texts=source_texts, review_sink=review_sink, issue=args.issue,
             )
         except ValidationError as exc:
             print(f"{path.name} 判卷失败\n{exc}", file=sys.stderr)
@@ -491,6 +501,25 @@ def _cmd_confirm(args: argparse.Namespace) -> int:
             return 1
         if not had_material:
             print("注意：没有 generate.json，定稿只核了归属，没核来源。", file=sys.stderr)
+
+    # 事实保真第二轮：有可疑点就必须先看、显式确认，不能静默定稿。
+    review_path = path_mod.workspace(args.out, args.issue) / "fidelity-review.json"
+    if not args.reopen and review_path.is_file():
+        try:
+            review = json.loads(review_path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            review = {}
+        flags = list(review.get("flags") or [])
+        if flags and not args.accept_fidelity_review:
+            print(f"事实复核队列还有 {len(flags)} 条未处理，拒绝定稿：{review_path}", file=sys.stderr)
+            for flag in flags[:5]:
+                print(f"  - {flag.get('path')}: {flag.get('message')}", file=sys.stderr)
+            return 1
+        if flags and args.accept_fidelity_review:
+            review["status"] = "reviewed"
+            review["reviewed_at"] = datetime.now().isoformat(timespec="seconds")
+            review_path.write_text(
+                json.dumps(review, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     try:
         if args.reopen:
@@ -690,6 +719,10 @@ def main(argv: list[str] | None = None) -> int:
     confirm_cmd.add_argument("--roster", default=None, help="名单文件，默认按期号类型自动选")
     confirm_cmd.add_argument(
         "--no-audit", action="store_true", help="跳过定稿前的判卷（只在明知正本缺来源时用）"
+    )
+    confirm_cmd.add_argument(
+        "--accept-fidelity-review", action="store_true",
+        help="确认已逐条看过事实复核队列；未确认时定稿会被拦下",
     )
     confirm_cmd.set_defaults(func=_cmd_confirm)
 
