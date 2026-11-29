@@ -230,8 +230,8 @@
    没有跨设备同步与发布审批流（属第四阶段，本轮未做）。
 4. **`weekly check` 只校验最终稿件一致性**，不会重新判定被人工恢复的条目是否
    违反规则；人工恢复需要 reviewer 自己负责。
-5. **未运行 publish**：本轮只验证 build/check，避免改动已上线正本。
-   若要把 r0150 / r0100 等恢复结果上线，需另行执行 publish 与推送。
+5. **优化阶段本身未运行 publish**：修改期只验证 build/check，避免改动已上线正本。
+   用户随后单独要求上线，见第七节的 `vol_003_1` 发布记录。
 
 ---
 
@@ -257,3 +257,24 @@
 **文档（2）**
 `docs/weekly-pipeline-audit-2026-11-29.md`（审计）、
 `docs/weekly-pipeline-optimization-2026-11-29.md`（本报告）
+
+---
+
+## 七、后续：vol.003.1 修订版上线（同日）
+
+用户要求在个人主页上把优化后的结果与 vol.003 并排对比，期号定为 `vol_003_1`
+（页面显示 **vol.003.1**）。`vol_003` 正本**原样保留**，发布前后 SHA-256 均为
+`596c0636f893598480f36cc3d030ba223415305ab830cbbc33075ed0eaef156e`。
+
+- 期号规则：现有 `vol_XXX` 正则不接受点号，故在
+  `weekly/publish.py`、`scripts/check_weekly_publish.py`、`src/lib/weekly.ts`
+  三处同步放宽为 `vol_XXX_N`；`issue_title()` 把目录名 `vol_003_1` 显示为
+  `vol.003.1`。修订号不占主号，下一期仍是 `vol_004`；`previous` 指向 `vol_003`。
+  回归测试 `tests/test_weekly_revision_issue.py`。
+- 发布：`python -m weekly.cli build --since 2026-11-21 --until 2026-11-28`
+  → `publish --issue vol_003_1` → `check-site` 全过（4 期正本、HTML/JSON 出口齐备）。
+- 正本：`data/weekly/vol_003_1/report.json`，同窗口 8 期、857 源键、
+  **120 品牌 / 393 条 / 64 张首图**（vol_003 为 144 品牌 / 395 条 / 64 张）；
+  关键差异即第四节的生日豁免与过期保留。
+- 对比入口：归档页 `/weekly/` 按期号倒序列出 `vol_003_1` 与 `vol_003`；
+  详情页 `/weekly/vol_003_1/` 与 `/weekly/vol_003/`。
