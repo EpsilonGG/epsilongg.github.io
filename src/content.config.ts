@@ -204,6 +204,20 @@ const dailyReports = defineCollection({
         prompt_version: z.number().int().default(1),
         cache_key: z.string().default(''),
         generated_at: z.string().default(''),
+        // `daily/apply/2` 起正本会带版本追踪哈希；JSON 出口必须与正本逐字节相同，
+        // 所以这里要显式收下，不能让 Zod 当未知字段剥掉（`check:daily` 会红）。
+        versions: z
+          .object({
+            generator: z.string().optional(),
+            prompt_version: z.number().int().optional(),
+            prompt_md_sha256: z.string().optional(),
+            prompt_json_sha256: z.string().optional(),
+            input_hash: z.string().optional(),
+            generation_schema_sha256: z.string().optional(),
+            report_schema_sha256: z.string().optional(),
+            weekly_rules_sha256: z.string().optional(),
+          })
+          .optional(),
       })
       .default({ generator: 'daily', prompt_version: 1, cache_key: '', generated_at: '' }),
   }),
