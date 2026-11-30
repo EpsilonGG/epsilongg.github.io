@@ -231,6 +231,13 @@ data/daily/state.json       已见键（进 git）
 2. **默认不覆盖**。已发布期号再发要显式 `--force`，否则「补一条摘要」会悄悄改掉可能已被引用的 JSON。
 3. **落盘前先过 schema**。字段写错不该等到 `npm run build` 才炸。
 
+**声优版红线（2026-11-30 事故）**：`ja` 是声优版出稿的必经步骤，不是可选彩蛋。正确顺序是
+`apply` → `ja --answer` → `confirm` → `publish`，`out/<期号>/report.ja.json` 必须在 `publish` 前存在。
+`publish` 只是「有就一起搬」，没有日文版**不报错**（`check_daily_site.py` 也只提醒、不拦 CI），
+漏掉这一步的后果是 `/daily/<期号>.ja.txt` 与详情页里的 Ci-en 链接一起消失，而页面本身看起来完全正常。
+补发已上线期号：先补 `ja --answer`，再 `publish --issue <期号> --force`（正本内容没变时安全，只重写换行符），
+然后重新推送触发 Actions。Galgame / Gplus 没有这条出口，别给它们补 `report.ja.json`。
+
 ### 3.5 日报的站点出口
 
 | 文件 | 角色 |
