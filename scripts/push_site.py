@@ -2,15 +2,18 @@
 """提交并推送站点仓库，专治本机 `git push` 被 SIGTERM 掉的问题。
 
 背景：这台机器上直接 `git push`（连 `--dry-run`）都会在走到
-`git-credential-manager.exe` 时被进程树杀掉，报不出任何错。可行的路径是：
+`git-credential-manager.exe` 时被进程树杀掉；GCM 有时既没缓存凭据、又不能交互
+登录（沙箱会拦）。可行的路径是：
 
-    1. `GCM_INTERACTIVE=never git-credential-manager get` 拿到账号与 token
+    1. 从 workspace 内的 .workbuddy-ai/secrets/github_pat.txt 读到 PAT
+       （也接受 GH_TOKEN / GITHUB_TOKEN / GITHUB_TOKEN_FILE 环境变量覆盖）
     2. 把 token 写进一个临时 askpass 脚本
     3. `GIT_ASKPASS=<临时脚本> git -c credential.helper= push`
     4. 立刻删掉临时脚本
 
 第 2 步的临时文件是本脚本唯一的风险面：它写在系统临时目录、只用于一次 push、
-无论成功失败都在 finally 里删除。token 本身不落仓库、不写日志。
+无论成功失败都在 finally 里删除。token 本身不写日志；PAT 文件在 .gitignore
+已忽略的 .workbuddy-ai/ 下，永不进仓库。
 
 直连 HTTPS 在这台机器上会 schannel 握手失败，所以走本地代理；
 `--proxy` 不给就试 127.0.0.1:7897（Clash 默认端口），连不上再退回直连。
@@ -41,6 +44,8 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_PROXY = "http://127.0.0.1:7897"
+# 本仓库推送用的 PAT；.workbuddy-ai/ 已在 .gitignore 中，不会被提交。
+DEFAULT_TOKEN_FILE = REPO_ROOT / ".workbuddy-ai" / "secrets" / "github_pat.txt"
 
 
 def run(cmd: list[str], *, env: dict[str, str] | None = None, check: bool = True) -> subprocess.CompletedProcess:
@@ -52,7 +57,19 @@ def run(cmd: list[str], *, env: dict[str, str] | None = None, check: bool = True
 
 
 def git_credentials() -> tuple[str, str]:
-    """向 GCM 要 GitHub 的账号与 token（不落盘）。"""
+    """向 GCM 要 GitHub 的账号与 token（不落盘）。
+
+    本机 GCM 有时既没有缓存凭据、又不能交互登录（沙箱会拦），此时改用
+    GH_TOKEN / GITHUB_TOKEN / GITHUB_TOKEN_FILE 指定的 token，同样不落盘。
+    """
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    token_file = os.environ.get("GITHUB_TOKEN_FILE")
+    if token_file:
+        token = Path(token_file).read_text(encoding="utf-8").strip()
+    elif not token and DEFAULT_TOKEN_FILE.is_file():
+        token = DEFAULT_TOKEN_FILE.read_text(encoding="utf-8").strip()
+    if token:
+        return "x-access-token", token
     result = subprocess.run(
         ["git-credential-manager", "get"],
         input="protocol=https\nhost=github.com\n\n",

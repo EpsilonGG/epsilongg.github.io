@@ -185,6 +185,11 @@ python scripts/push_site.py -m "blog: <一句话说清改了什么>" \
 - **三类文件必须同一批**：只提交 md，线上就是 18 个 404。
 - **必须带 `--path`**：工作区常备几十处 README / reports 的未提交改动，不带就会全卷进同一个 commit。
 - 本机 push 走 `push_site.py` 的 askpass 流程；直接 `git push` 会被 `git-credential-manager` 卡住。
+- **凭据来源**：脚本默认从 `.workbuddy-ai/secrets/github_pat.txt` 读取站点仓库的 PAT
+  （该文件在 `.gitignore` 的 `.workbuddy-ai/` 下，永不进版本库）。GCM 在本机既无缓存、
+  又不能交互登录（沙箱拦），不要指望它；也别用 X-Reader 的 token，它没有本仓库写权限
+  （实测 API 写操作 403）。PAT 失效时只需更新这个文件，脚本与其它流程都不用改。
+  需要临时覆盖时用环境变量 `GITHUB_TOKEN_FILE` / `GH_TOKEN` / `GITHUB_TOKEN`。
 
 > 本机默认 `node` 版本可能低于 astro 7.4 要求的 22.23.4，构建前先
 > `export PATH="/c/Program Files/nodejs:$PATH"`（系统 node 24）。构建末尾 astro 清
