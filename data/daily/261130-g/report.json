@@ -1,0 +1,996 @@
+{
+  "schema_version": 1,
+  "issue": {
+    "id": "261130-g",
+    "published_at": "2026-12-01T01:02:21.068751+09:00",
+    "window": {
+      "start": "2026-11-30T00:00:00+09:00",
+      "end": "2026-12-01T00:00:00+09:00"
+    },
+    "status": "confirmed",
+    "confirmed_at": "2026-11-30T16:35:39+00:00"
+  },
+  "counts": {
+    "items": 323,
+    "accounts": 67,
+    "late": 89,
+    "skipped_duplicate": 2
+  },
+  "description": "ROOT新作延期至2027年1月；Key冬祭网站待公开且不设现场活动，中文版促销与多款作品延期消息集中。",
+  "highlights": [
+    {
+      "text": "あざらしそふと公开「アマカノ３～Perfect Edition～」店铺特典页面，注明全是复刻特典、没有全新内容",
+      "sources": [
+        "x:2127296570303672766"
+      ]
+    },
+    {
+      "text": "HOOKSOFT提醒『HOOKSOFT 1st LIVE』最速先行抽选报名截至11月30日23:59",
+      "sources": [
+        "x:2127238907599421585"
+      ]
+    },
+    {
+      "text": "Triangle为抱き枕订购者抽选赠送藤邑鈴香、成瀬未亜、天野うた签名色稿各2名",
+      "sources": [
+        "x:2127325602659303478",
+        "x:2127329542549504504"
+      ]
+    },
+    {
+      "text": "Front Wing／フロントウイング黑五促销：『COCORO』八折、『KANADE』七五折，至12月2日凌晨3点",
+      "sources": [
+        "x:2127319219490734295"
+      ]
+    },
+    {
+      "text": "SMEE／スミー的「ワンナイトアフターくじ」抽奖中，はなまる先生签名复制色纸「久保寺月子１」截至11月30日23:59",
+      "sources": [
+        "x:2127380876107317710"
+      ]
+    },
+    {
+      "text": "Key预告VA冬フェス网站近期公开，今年参加Comic Market但不设现场活动，新周边信息稍后公布",
+      "sources": [
+        "x:2127341107738820743"
+      ]
+    },
+    {
+      "text": "Moepedia转述Key消息，「Luster piece」全曲决定上线流媒体",
+      "sources": [
+        "x:2127395975496896841"
+      ]
+    },
+    {
+      "text": "Lump of Sugar／ランプオブシュガー的FANBOX支援者限定【白き獣】周边11月30日截止接单",
+      "sources": [
+        "x:2127341873446650250"
+      ]
+    },
+    {
+      "text": "ROOT 宣布『鈴菜ルートしか存在しない世界に迷い込みました』延期至2027年1月28日，因延长制作期以呈现各世界鈴菜魅力",
+      "sources": [
+        "x:2127360026310484345"
+      ]
+    },
+    {
+      "text": "ゆずソフト 提醒『ライムライト・レモネードジャム』抱き枕カバー第四弹「二見原莉々子抱き枕カバー」当晚23时59分截止受理",
+      "sources": [
+        "x:2127326785218257286"
+      ]
+    },
+    {
+      "text": "sprite 发布『小金井荘MAP』，参加sprite Piano Concert 2027者可获纸质版",
+      "sources": [
+        "x:2127284225040892253"
+      ]
+    },
+    {
+      "text": "sprite 引用了まほろ的消息，内容是『小金井荘と金色の揚羽蝶』在秋叶原多家店最前排陈列，销量向好",
+      "sources": [
+        "x:2127217811865182560"
+      ]
+    },
+    {
+      "text": "rootnuko＋H 开放『てにおはっ！feat.真美＆育美Ｗセット』预约，真美由手塚りょうこ、育美由今谷皆美配音",
+      "sources": [
+        "x:2127308116115206319"
+      ]
+    },
+    {
+      "text": "F&C／エフアンドシー 引用了まっぷ的消息，内容是11月30日为『Piaキャロットへようこそ!!3』发售25周年，并有全彩纪念本",
+      "sources": [
+        "x:2127054989516210642"
+      ]
+    },
+    {
+      "text": "U・Me SOFT 转发了アリスNET的消息，内容是1月29日发售的『逆転支配～傀儡の女教師～』原创特典定为塑料卡，插画由吉成 響希负责",
+      "sources": [
+        "x:2127352991674233234"
+      ]
+    },
+    {
+      "text": "aNTIQ 转发了他人的消息，内容是小说版『マブラヴ：ディメンションズ』网络连载进入第三章3-16的游戏未收录新剧情",
+      "sources": [
+        "x:2127319309521400165"
+      ]
+    },
+    {
+      "text": "ニトロオリジン宣布『楽園追放 心のレゾナンス』舞台问候12月5日在立川シネマシティ举行，编剧虚淵玄登台",
+      "sources": [
+        "x:2127236424688709633"
+      ]
+    },
+    {
+      "text": "萌えゲーアワード提醒2026年10月期月间奖投票11月30日截止，参选作品须在10月1日至31日发售",
+      "sources": [
+        "x:2127295137403568459"
+      ]
+    },
+    {
+      "text": "トレーダーＲ１８ Trader R18开放新作预约，预定2027年2月26日发售，并赠全新绘制B2挂画",
+      "sources": [
+        "x:2127281476945551771"
+      ]
+    },
+    {
+      "text": "4Gamer报道米澤穂信原作「本と鍵の季節」将于2027年1月28日发售，第一章体验版已公开",
+      "sources": [
+        "x:2127341954837213423"
+      ]
+    },
+    {
+      "text": "アキバBlog报道『シノビNEXUS –閃乱カグラ–』因商店审核未完成宣布延期上线",
+      "sources": [
+        "x:2127317554284945475"
+      ]
+    },
+    {
+      "text": "まさん masanlive宣布视觉小说月报会今晚最终回，计划升级后明年复活",
+      "sources": [
+        "x:2127354835133661190"
+      ]
+    },
+    {
+      "text": "Muv-Luv官方称《Muv-Luv 少女庭园》海外版通知已发布，Steam促销正在进行",
+      "sources": [
+        "bilibili:1276453667539517456",
+        "bilibili:1276471154515640339"
+      ]
+    },
+    {
+      "text": "33祖传上色转发了小王子枫昊的消息，内容是武汉首届视觉小说only展定于2027年1月1日举办",
+      "sources": [
+        "bilibili:1276494650138427398"
+      ]
+    },
+    {
+      "text": "HIKARI FIELD 多款官方中文版Steam促销，《爱上火车-Last Run!!-》售价45元，套装另享叠加折扣。",
+      "sources": [
+        "bilibili:1276161916882911239",
+        "bilibili:1276301073812815873",
+        "bilibili:1276347459418718214",
+        "bilibili:1276393845113749505",
+        "bilibili:1276440230759497728",
+        "bilibili:1276486616398954505"
+      ]
+    },
+    {
+      "text": "JAST Store黑五特卖将于次日早上7点结束，部分游戏折扣低至2折起，官方催玩家尽快购买。",
+      "sources": [
+        "bilibili:1276479115253252102"
+      ]
+    },
+    {
+      "text": "Galgame批评发布Gal周报271期视频，梳理十一月新作发售等本周美少女游戏新闻。",
+      "sources": [
+        "bilibili:1276440301584515169"
+      ]
+    },
+    {
+      "text": "StuartRiki_鍵視引用了魁的消息，内容是魁迎来50岁生日，并表示将继续创作、每天有所成长。",
+      "sources": [
+        "bilibili:1276285611893850162"
+      ]
+    },
+    {
+      "text": "StuartRiki_鍵視报道animate 中国香港店2026年12月5日至27日举办《anemoi》半周年周边特卖，每满50港币赠明信片。",
+      "sources": [
+        "bilibili:1276385351780270082"
+      ]
+    },
+    {
+      "text": "StuartRiki_鍵視公布C109消息：Key·VA今年末将出摊发售新周边，现场活动为「没有活动」。",
+      "sources": [
+        "bilibili:1276443462687784979"
+      ]
+    },
+    {
+      "text": "被炒的炒饭转发了小王子枫昊的消息，内容是武汉首届视觉小说only展定于2027年1月1日举办。",
+      "sources": [
+        "bilibili:1276432081016061960"
+      ]
+    },
+    {
+      "text": "DLsite发布weplay2026出展日记，回顾展位活动并感谢四位演出者的两天演出。",
+      "sources": [
+        "bilibili:1276409326309736565"
+      ]
+    }
+  ],
+  "insights": [],
+  "interactions": [
+    {
+      "text": "HOOKSOFT转发了SMEE／スミー的消息，内容是为新作「ワンナイトアフター」发售举办的联动决定于12月4日至20日举办",
+      "sources": [
+        "x:2127284585792962952"
+      ]
+    },
+    {
+      "text": "エロゲ情報収集愛好家引用了ユウ＝ヤマナミ的消息，称大悪司的土岐遥很难招募，希望重制版让她担任女主角",
+      "sources": [
+        "x:2127386030349402302"
+      ]
+    }
+  ],
+  "works": [
+    "『鈴菜ルートしか存在しない世界に迷い込みました』延期至2027年1月28日，制作期将延长。",
+    "「本と鍵の季節」预定2027年1月28日发售，第一章体验版已公开。",
+    "『シノビNEXUS –閃乱カグラ–』因商店审核未完成宣布延期上线。",
+    "「Luster piece」全曲决定上线流媒体。",
+    "『楽園追放 心のレゾナンス』舞台问候12月5日举行，编剧虚淵玄登台。",
+    "『ライムライト・レモネードジャム』抱き枕カバー第四弹受理至11月30日23时59分。",
+    "『小金井荘と金色の揚羽蝶』在秋叶原多家店最前排陈列，销量向好。",
+    "『逆転支配～傀儡の女教師～』预定1月29日发售，原创特典为塑料卡。",
+    "小说版『マブラヴ：ディメンションズ』网络连载进入第三章3-16的游戏未收录新剧情。"
+  ],
+  "categories": [],
+  "accounts": [
+    "Moepedia_net",
+    "TRYSET",
+    "silkysplus",
+    "kiss_staff",
+    "zion_staff",
+    "AzarashiSoft",
+    "HOOKSOFT",
+    "girls_software",
+    "Route2_tri",
+    "cocoro_fw",
+    "escude1998",
+    "circus_info",
+    "purple_NewWork",
+    "Guilty_WillPlus",
+    "smee_official",
+    "Amuse_kenzen",
+    "key_official",
+    "POISON_NEW1992",
+    "dessertsoft_tw",
+    "lumpofsuger",
+    "u_me_soft",
+    "hamham_soft",
+    "FANDC_Staff",
+    "Amuse_sub",
+    "stealcatAC",
+    "fgremake",
+    "SAGAPLANETS",
+    "sprite_fairys",
+    "cabbage_soft",
+    "project_navel",
+    "rootnuko_tw",
+    "yuzusoft",
+    "jitaku_st",
+    "project_citrus",
+    "nsm_reborn",
+    "Muvluv_Official",
+    "unisonshift",
+    "BEEP_SHOP",
+    "Liaison__info",
+    "adahemas",
+    "Overflow_staff",
+    "SYRUP_KOUHOU",
+    "nitroplus_staff",
+    "akaerocore",
+    "akaeroCore_kr",
+    "youtan0309",
+    "aikouka23",
+    "getchucom",
+    "AKOUtw",
+    "trader_R18",
+    "masanlive",
+    "moeaward",
+    "4GamerNews",
+    "akibablog",
+    "douzinr18",
+    "erogeAreAlive",
+    "bili_3706923618666922",
+    "bili_3546900143802616",
+    "bili_415482785",
+    "bili_138256",
+    "bili_41883712",
+    "bili_1436152920",
+    "bili_2072586344",
+    "bili_1296113267",
+    "bili_39471072",
+    "bili_16302815",
+    "bili_373471"
+  ],
+  "people": [
+    {
+      "handle": "Moepedia_net",
+      "category": "",
+      "summary": "Moepedia报道『マブラヴ ガールズガーデン』首本官方画集发售中，并转述Key主题曲将上线流媒体等消息",
+      "via": [],
+      "sources": [
+        "x:2127392200275423233",
+        "x:2127395975496896841",
+        "x:2127411075465261327",
+        "x:2127412333014286580",
+        "x:2127413592404193628"
+      ]
+    },
+    {
+      "handle": "TRYSET",
+      "category": "",
+      "summary": "引用了TRYSETしゃちょー的消息，内容是去内科取血压药、每天需测血压两次，丧事结束前都忙，请年底拼命工作",
+      "via": [],
+      "sources": [
+        "x:2127298582407741578"
+      ]
+    },
+    {
+      "handle": "silkysplus",
+      "category": "",
+      "summary": "シルキーズプラス连续发文称正通过Android进行直播",
+      "via": [],
+      "sources": [
+        "x:2127244106439307448",
+        "x:2127244566944489833"
+      ]
+    },
+    {
+      "handle": "kiss_staff",
+      "category": "",
+      "summary": "KISS发布CRC3D3 ver.1.2.1更新程序，说明众筹回报延迟致歉，公告赞助者开场活动4人份下载已开放",
+      "via": [],
+      "sources": [
+        "x:2127378187823071437",
+        "x:2127379534798553597",
+        "x:2127388532461494678",
+        "x:2127388827211977014",
+        "x:2127397070663475348"
+      ]
+    },
+    {
+      "handle": "zion_staff",
+      "category": "",
+      "summary": "ZION的秋季转发抽奖今日结束，提醒想要聖光天使マリア挂毯的人尽快应募",
+      "via": [],
+      "sources": [
+        "x:2127325161053728810"
+      ]
+    },
+    {
+      "handle": "AzarashiSoft",
+      "category": "",
+      "summary": "あざらしそふと公开「アマカノ３～Perfect Edition～」店铺特典页，注明全是复刻特典、无全新内容",
+      "via": [],
+      "sources": [
+        "x:2127296570303672766"
+      ]
+    },
+    {
+      "handle": "HOOKSOFT",
+      "category": "",
+      "summary": "HOOKSOFT提醒『HOOKSOFT 1st LIVE』最速先行抽选报名截至11月30日23:59",
+      "via": [],
+      "sources": [
+        "x:2127238907599421585"
+      ]
+    },
+    {
+      "handle": "girls_software",
+      "category": "",
+      "summary": "GIRL’S SOFTWARE／ガールズソフトウェア公开「くりくりクリニック〜恵体女医の躾け方〜」下载页",
+      "via": [],
+      "sources": [
+        "x:2127130737921159285"
+      ]
+    },
+    {
+      "handle": "Route2_tri",
+      "category": "",
+      "summary": "Triangle为抱き枕订购者抽选赠送藤邑鈴香、成瀬未亜、天野うた签名色稿各2名",
+      "via": [],
+      "sources": [
+        "x:2127325602659303478",
+        "x:2127329542549504504"
+      ]
+    },
+    {
+      "handle": "cocoro_fw",
+      "category": "",
+      "summary": "Front Wing／フロントウイング『COCORO』八折、『KANADE』七五折，促销到12月2日凌晨3点",
+      "via": [],
+      "sources": [
+        "x:2127319219490734295"
+      ]
+    },
+    {
+      "handle": "escude1998",
+      "category": "",
+      "summary": "エスクード更新【廃村少女［弐］外伝】官网，公布「WEBアンケート」礼品中奖名单",
+      "via": [],
+      "sources": [
+        "x:2127231924389441736"
+      ]
+    },
+    {
+      "handle": "circus_info",
+      "category": "",
+      "summary": "CIRCUS／サーカス转发「ウィステリア-I live my own life-」预定2027年2月26日发售",
+      "via": [],
+      "sources": [
+        "x:2127341873077387650"
+      ]
+    },
+    {
+      "handle": "purple_NewWork",
+      "category": "",
+      "summary": "Purple software／パープルソフトウェア公开官方Discord并邀请玩家交流作品与剧透感想",
+      "via": [],
+      "sources": [
+        "x:2127341882300919815"
+      ]
+    },
+    {
+      "handle": "Guilty_WillPlus",
+      "category": "",
+      "summary": "Guilty dash提醒『虜ノ桜』与『Nightmare×』抱枕套预约11月30日截止，官方店中午截止",
+      "via": [],
+      "sources": [
+        "x:2127055063415980344"
+      ]
+    },
+    {
+      "handle": "smee_official",
+      "category": "",
+      "summary": "SMEE／スミー宣布『ワンナイトアフター』发售中，FANZA在线抽奖11月30日23:59截止",
+      "via": [],
+      "sources": [
+        "x:2127364519798141138",
+        "x:2127380876107317710"
+      ]
+    },
+    {
+      "handle": "Amuse_kenzen",
+      "category": "",
+      "summary": "AMUSE CRAFT EROTICA考虑恢复网络打印服务，并复刻『養花師の背徳愛』活动插图供打印",
+      "via": [],
+      "sources": [
+        "x:2127232397267919283",
+        "x:2127344671244587352"
+      ]
+    },
+    {
+      "handle": "key_official",
+      "category": "",
+      "summary": "Key公布anemoi ～I❤真澄町ラジオ～嘉宾留言，并预告VA冬フェス网站将在近期公开",
+      "via": [],
+      "sources": [
+        "x:2127221181027860615",
+        "x:2127341107738820743"
+      ]
+    },
+    {
+      "handle": "POISON_NEW1992",
+      "category": "",
+      "summary": "POISON介绍『もっと！最高に都合のいいパイズリ上手のソフィーさん』在FANZA同人发售中并开启纪念促销",
+      "via": [],
+      "sources": [
+        "x:2127387176707227980"
+      ]
+    },
+    {
+      "handle": "dessertsoft_tw",
+      "category": "",
+      "summary": "DESSERT Soft更新官网，公开『どいなかガールズゆーとぴあ』的倒计时语音合集",
+      "via": [],
+      "sources": [
+        "x:2127326783162740793"
+      ]
+    },
+    {
+      "handle": "lumpofsuger",
+      "category": "",
+      "summary": "Lump of Sugar／ランプオブシュガー提醒FANBOX支援者限定【白き獣】周边11月30日截止",
+      "via": [],
+      "sources": [
+        "x:2127236174234399147",
+        "x:2127341873446650250"
+      ]
+    },
+    {
+      "handle": "u_me_soft",
+      "category": "",
+      "summary": "U・Me SOFT 贴出アイドルマスター シンデレラガールズ官网中財前時子的资料页",
+      "via": [],
+      "sources": [
+        "x:2127279772241920392"
+      ]
+    },
+    {
+      "handle": "hamham_soft",
+      "category": "",
+      "summary": "はむはむソフト 转发了はむはむソフト二代目的消息，内容是主号与旧账号被冻结、启用新号并征集关注",
+      "via": [],
+      "sources": [
+        "x:2127083884613599734",
+        "x:2127121067424813400",
+        "x:2127135476276699556",
+        "x:2127355865779089796"
+      ]
+    },
+    {
+      "handle": "FANDC_Staff",
+      "category": "",
+      "summary": "F&amp;C／エフアンドシー 发售『３Ｄアニメハイブリッド⑩●万引きした妹に鬼畜お仕置き!!前編』下载版",
+      "via": [],
+      "sources": [
+        "x:2127265540758790168",
+        "x:2127269510118085094",
+        "x:2127335461362577623"
+      ]
+    },
+    {
+      "handle": "Amuse_sub",
+      "category": "",
+      "summary": "エレクトリップ：『カノジョの妹のあざと誘惑～純愛なんてゴミですよ先輩♡』好评发售中，葉月 文乃由蒼乃むすび配音",
+      "via": [],
+      "sources": [
+        "x:2127314941166104779"
+      ]
+    },
+    {
+      "handle": "stealcatAC",
+      "category": "",
+      "summary": "スティールキャット 连续发帖聊严寒与冬日，称想看雪、被窝里起不来，敏感标记似乎两周仍未解除",
+      "via": [],
+      "sources": [
+        "x:2127217202327900213",
+        "x:2127221786786123935",
+        "x:2127242841885982810",
+        "x:2127341726729986138"
+      ]
+    },
+    {
+      "handle": "fgremake",
+      "category": "",
+      "summary": "FG Remake 转发了BugBug的消息，内容是elf名作『遺作リメイク』重制，12月号有主创访谈",
+      "via": [],
+      "sources": [
+        "x:2127236187345854968",
+        "x:2127297073691132062"
+      ]
+    },
+    {
+      "handle": "SAGAPLANETS",
+      "category": "",
+      "summary": "SAGA PLANETS 转发了他人的消息，内容是有人赴台北快闪店购入角色亚克力，并顺路参观三上ミカ展",
+      "via": [],
+      "sources": [
+        "x:2127329146888220991"
+      ]
+    },
+    {
+      "handle": "sprite_fairys",
+      "category": "",
+      "summary": "sprite 发布『小金井荘MAP』，推荐通关后重读『小金井荘と金色の揚羽蝶』，纸质版2027钢琴音乐会发放",
+      "via": [],
+      "sources": [
+        "x:2127221475224801539",
+        "x:2127284225040892253",
+        "x:2127347568552370668"
+      ]
+    },
+    {
+      "handle": "cabbage_soft",
+      "category": "",
+      "summary": "きゃべつそふと：「アメイジング・グレイス-What color is your attribute?-」8周年",
+      "via": [],
+      "sources": [
+        "x:2127055230353408142"
+      ]
+    },
+    {
+      "handle": "project_navel",
+      "category": "",
+      "summary": "Navel 更新ねぶチューブ第367回（2026年11月30日），请听众收听11月最后一期",
+      "via": [],
+      "sources": [
+        "x:2127304814325576075"
+      ]
+    },
+    {
+      "handle": "rootnuko_tw",
+      "category": "",
+      "summary": "rootnuko＋H 开放『てにおはっ！feat.真美＆育美Ｗセット』预约，真美由手塚りょうこ、育美由今谷皆美",
+      "via": [],
+      "sources": [
+        "x:2127308116115206319"
+      ]
+    },
+    {
+      "handle": "yuzusoft",
+      "category": "",
+      "summary": "ゆずソフト 提醒『ライムライト・レモネードジャム』「二見原莉々子抱き枕カバー」23时59分截止，完全受注生产",
+      "via": [],
+      "sources": [
+        "x:2127326785218257286",
+        "x:2127372091536118171"
+      ]
+    },
+    {
+      "handle": "jitaku_st",
+      "category": "",
+      "summary": "自宅すたじお 转发了アニソン日本酒バー 燗これ的消息，内容是呼吁支持该店，并转发神志那葵生日祝贺",
+      "via": [],
+      "sources": [
+        "x:2127069934190780789",
+        "x:2127269899836015046",
+        "x:2127275842997047506",
+        "x:2127288577302442492"
+      ]
+    },
+    {
+      "handle": "project_citrus",
+      "category": "",
+      "summary": "Citrus 转发了他人的消息，内容是西又家猫咪ねねちゃん、かりん等晨间视频，并转发多部旧作标题列表",
+      "via": [],
+      "sources": [
+        "x:2127176532909293711",
+        "x:2127217576660910170"
+      ]
+    },
+    {
+      "handle": "nsm_reborn",
+      "category": "",
+      "summary": "ROOT：『鈴菜ルートしか存在しない世界に迷い込みました』从2026年12月24日延期至2027年1月28日",
+      "via": [],
+      "sources": [
+        "x:2127360026310484345",
+        "x:2127360253117485562"
+      ]
+    },
+    {
+      "handle": "Muvluv_Official",
+      "category": "",
+      "summary": "aNTIQ 宣布Steam上的Muv-Luv Starter Sale自11月29日起开启",
+      "via": [],
+      "sources": [
+        "x:2127341884242829556"
+      ]
+    },
+    {
+      "handle": "unisonshift",
+      "category": "",
+      "summary": "ユニゾンシフト 介绍『小日向柚月も初夜したいっ！』角色万緒，守护旅馆的开朗猫神，由そらまめ。配音",
+      "via": [],
+      "sources": [
+        "x:2127323749213167977"
+      ]
+    },
+    {
+      "handle": "BEEP_SHOP",
+      "category": "",
+      "summary": "BEEP 修理アイワ「CSD-GM1」并更换百余个电容，预告测试后出售；黑色星期五中古品九折优惠当晚结束",
+      "via": [],
+      "sources": [
+        "x:2127308998982746288",
+        "x:2127353845844185425",
+        "x:2127356975205830717"
+      ]
+    },
+    {
+      "handle": "Liaison__info",
+      "category": "",
+      "summary": "Liaison 表示将新设Ci-en页面，准备好后再通知",
+      "via": [],
+      "sources": [
+        "x:2127408402221629591"
+      ]
+    },
+    {
+      "handle": "adahemas",
+      "category": "",
+      "summary": "Sonora 宣布「けもみみメイドが家にいる総集編1冊目/ドットエイト」半价促销至2月15日14时",
+      "via": [],
+      "sources": [
+        "x:2127279541668430016",
+        "x:2127284439097147700",
+        "x:2127326833284943948",
+        "x:2127398403160293484"
+      ]
+    },
+    {
+      "handle": "Overflow_staff",
+      "category": "",
+      "summary": "转发了オーバーフロー公式的消息，称『Summer Days』20周年POP UP SHOP于12月18日开幕",
+      "via": [],
+      "sources": [
+        "x:2127079338160058762"
+      ]
+    },
+    {
+      "handle": "SYRUP_KOUHOU",
+      "category": "",
+      "summary": "シロップ预告今日重大发表，粉丝隐约察觉的那款商品即将登场",
+      "via": [],
+      "sources": [
+        "x:2127326780835103043"
+      ]
+    },
+    {
+      "handle": "nitroplus_staff",
+      "category": "",
+      "summary": "ニトロオリジン宣布『楽園追放 心のレゾナンス』主创舞台问候12月5日在立川シネマシティ举行，编剧虚淵玄登台",
+      "via": [],
+      "sources": [
+        "x:2127236424688709633"
+      ]
+    },
+    {
+      "handle": "akaerocore",
+      "category": "",
+      "summary": "akaeroCore韩语账号发同款视频，讲做欧姆蛋后被美少女挖角当厨师，并抽奖送游戏序号与DLsite点数",
+      "via": [
+        "akaeroCore_kr"
+      ],
+      "sources": [
+        "x:2127347378474848588"
+      ]
+    },
+    {
+      "handle": "youtan0309",
+      "category": "",
+      "summary": "ユウ＝ヤマナミ发文纪念19年前发售的明日の君と逢うために等旧作，称粉丝突破14000人",
+      "via": [],
+      "sources": [
+        "x:2127058753602142292",
+        "x:2127060011323167011",
+        "x:2127061269601788213",
+        "x:2127313249758835026"
+      ]
+    },
+    {
+      "handle": "aikouka23",
+      "category": "",
+      "summary": "引用了ユウ＝ヤマナミ的消息，称大悪司的土岐遥很难招募，希望重制版让她担任女主角",
+      "via": [],
+      "sources": [
+        "x:2127386030349402302"
+      ]
+    },
+    {
+      "handle": "getchucom",
+      "category": "",
+      "summary": "Getchu.com（げっちゅ屋）更新多部作品的店铺特典与体验版信息，并公布抽选特典",
+      "via": [],
+      "sources": [
+        "x:2127333919037252006",
+        "x:2127348400664289310",
+        "x:2127348785819025707",
+        "x:2127349058788631025",
+        "x:2127351543318171652",
+        "x:2127352075856310392"
+      ]
+    },
+    {
+      "handle": "AKOUtw",
+      "category": "",
+      "summary": "AKOU（アミューズクラフト）发帖感叹事情竟走到这一步",
+      "via": [],
+      "sources": [
+        "x:2127397982425547258"
+      ]
+    },
+    {
+      "handle": "trader_R18",
+      "category": "",
+      "summary": "トレーダーＲ１８ Trader R18开放新作预约，预定2027年2月26日发售，并公布特典与店内补货",
+      "via": [],
+      "sources": [
+        "x:2127281476945551771",
+        "x:2127296689144987828"
+      ]
+    },
+    {
+      "handle": "masanlive",
+      "category": "",
+      "summary": "まさん masanlive宣布视觉小说月报会今晚播出最终回，计划升级后明年复活",
+      "via": [],
+      "sources": [
+        "x:2127354835133661190"
+      ]
+    },
+    {
+      "handle": "moeaward",
+      "category": "",
+      "summary": "萌えゲーアワード／萌えゲー.net提醒2026年10月期月间奖投票11月30日截止",
+      "via": [],
+      "sources": [
+        "x:2127295137403568459"
+      ]
+    },
+    {
+      "handle": "4GamerNews",
+      "category": "",
+      "summary": "4Gamer报道「オリオン・ブルー」等多款视觉小说上线与发售消息",
+      "via": [],
+      "sources": [
+        "x:2127254970131189773",
+        "x:2127314939304083879",
+        "x:2127341954837213423"
+      ]
+    },
+    {
+      "handle": "akibablog",
+      "category": "",
+      "summary": "アキバBlog报道Game Boy卡带音箱众筹与『シノビNEXUS –閃乱カグラ–』延期上线",
+      "via": [],
+      "sources": [
+        "x:2127317228060352648",
+        "x:2127317554284945475"
+      ]
+    },
+    {
+      "handle": "douzinr18",
+      "category": "",
+      "summary": "FANZA同人公式推出冬日同人祭10日元优惠第一弹与多部先行专卖作品的折扣活动",
+      "via": [],
+      "sources": [
+        "x:2127311845174530522",
+        "x:2127341984323170614",
+        "x:2127357112309407849",
+        "x:2127372104588992881",
+        "x:2127387208508473380"
+      ]
+    },
+    {
+      "handle": "erogeAreAlive",
+      "category": "",
+      "summary": "ErogeAreAlive报道Daiakuji发售25周年、百合游戏捆绑包回归与多部视觉小说新作消息",
+      "via": [],
+      "sources": [
+        "x:2127054989776523489",
+        "x:2127153940953526524",
+        "x:2127157103077028207",
+        "x:2127220549038354746"
+      ]
+    },
+    {
+      "handle": "bili_3706923618666922",
+      "category": "",
+      "summary": "sprite公式发布新作感想视频",
+      "via": [],
+      "sources": [
+        "bilibili:1276515850080223282"
+      ]
+    },
+    {
+      "handle": "bili_3546900143802616",
+      "category": "",
+      "summary": "Muv-Luv官方发布《Muv-Luv 少女庭园》海外版通知，并介绍Steam促销",
+      "via": [],
+      "sources": [
+        "bilibili:1276453667539517456",
+        "bilibili:1276471154515640339"
+      ]
+    },
+    {
+      "handle": "bili_415482785",
+      "category": "",
+      "summary": "Whisp公式发布旗下音声社团Raro新作『与最爱的你一起约会』试听视频",
+      "via": [],
+      "sources": [
+        "bilibili:1276430131142852614"
+      ]
+    },
+    {
+      "handle": "bili_138256",
+      "category": "",
+      "summary": "33祖传上色转发了小王子枫昊的消息，内容是武汉首届视觉小说only展定于2027年1月1日举办",
+      "via": [],
+      "sources": [
+        "bilibili:1276494650138427398"
+      ]
+    },
+    {
+      "handle": "bili_41883712",
+      "category": "",
+      "summary": "HIKARI FIELD 集中发布多款官方中文版Steam特卖、游戏套装折扣及火车周边抱枕热卖消息。",
+      "via": [],
+      "sources": [
+        "bilibili:1276161916882911239",
+        "bilibili:1276301073812815873",
+        "bilibili:1276347459418718214",
+        "bilibili:1276393845113749505",
+        "bilibili:1276440230759497728",
+        "bilibili:1276475374322057218",
+        "bilibili:1276486616398954505"
+      ]
+    },
+    {
+      "handle": "bili_1436152920",
+      "category": "",
+      "summary": "提醒JAST Store黑五特卖将于次日早上7点结束，折扣低至2折起，催玩家尽快购买。",
+      "via": [],
+      "sources": [
+        "bilibili:1276479115253252102"
+      ]
+    },
+    {
+      "handle": "bili_2072586344",
+      "category": "",
+      "summary": "发布Gal周报271期视频，梳理十一月新作发售与《候鸟的梦》官中登陆Steam等消息。",
+      "via": [],
+      "sources": [
+        "bilibili:1276440301584515169"
+      ]
+    },
+    {
+      "handle": "bili_1296113267",
+      "category": "",
+      "summary": "发布两条仅有动物表情的简短动态。",
+      "via": [],
+      "sources": [
+        "bilibili:1276301073763532807",
+        "bilibili:1276304939259265028"
+      ]
+    },
+    {
+      "handle": "bili_39471072",
+      "category": "",
+      "summary": "报道animate香港店《anemoi》半周年周边特卖、A3魔法使主题周边及Key·VA的C109出摊。",
+      "via": [],
+      "sources": [
+        "bilibili:1276385351780270082",
+        "bilibili:1276425187594600453",
+        "bilibili:1276443462687784979"
+      ]
+    },
+    {
+      "handle": "bili_16302815",
+      "category": "",
+      "summary": "转发了小王子枫昊的消息，内容是武汉首届视觉小说only展2027年1月1日举办，有同人摊位与嘉宾互动。",
+      "via": [],
+      "sources": [
+        "bilibili:1276432081016061960"
+      ]
+    },
+    {
+      "handle": "bili_373471",
+      "category": "",
+      "summary": "发布DLsite的weplay2026出展日记，回顾两天活动并感谢四位演出者。",
+      "via": [],
+      "sources": [
+        "bilibili:1276409326309736565"
+      ]
+    }
+  ],
+  "provenance": {
+    "generator": "daily",
+    "prompt_version": 12,
+    "cache_key": "answers:1",
+    "generated_at": "2026-11-30T16:35:29+00:00",
+    "versions": {
+      "generator": "daily/apply/2",
+      "prompt_version": 12,
+      "prompt_md_sha256": "sha256:44aaed386727e632f2cd83d26ee6d9d14af7c01d39b43df21cd437ac5cbad5c8",
+      "prompt_json_sha256": "sha256:3d9a749d35888a48627edf4f9bef800e0d87f803db68cb82dc933336f7c26229",
+      "input_hash": "sha256:7799c3f86e52cbcedbf92af6f2bdfc7941ad398a9091f1502b57f091ba5629de",
+      "generation_schema_sha256": "sha256:961d70753b0a6a97261a85fa087d74dd1db5a35a2a441ad95efcec80300bef3c",
+      "report_schema_sha256": "sha256:55242c94cb0aef78c5b8e45145c3eb77f6cab79ec128d3cab4e6253e968a2f5f",
+      "weekly_rules_sha256": "sha256:cee5737bde1ebb47d1103daae27f8ae69fa6d2b2f13625fee24d4efdb2405bcd"
+    }
+  }
+}

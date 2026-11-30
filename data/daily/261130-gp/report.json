@@ -1,0 +1,1627 @@
+{
+  "schema_version": 1,
+  "issue": {
+    "id": "261130-gp",
+    "published_at": "2026-12-01T01:46:16+09:00",
+    "window": {
+      "start": "2026-11-30T00:00:00+09:00",
+      "end": "2026-12-01T00:00:00+09:00"
+    },
+    "status": "confirmed",
+    "confirmed_at": "2026-11-30T16:46:16Z"
+  },
+  "counts": {
+    "items": 545,
+    "accounts": 274,
+    "late": 0,
+    "skipped_duplicate": 0
+  },
+  "description": "11月30日Gplus日报：新作动画、游戏发售延期、周边企划与业界动态。",
+  "highlights": [
+    {
+      "text": "竜騎士07 转发了オリコンニュース的消息：《うみねこのなく頃に》新作动画制作决定，时隔17年公开特报映像。",
+      "sources": [
+        "x:2127326783154581575"
+      ]
+    },
+    {
+      "text": "浅生 詠 转发了集英社ゲームズ的消息：《本と鍵の季節》确定2027年1月28日在Nintendo Switch与Steam发售。",
+      "sources": [
+        "x:2127236182933479445"
+      ]
+    },
+    {
+      "text": "CARNELIAN 引用了ROOT的公告：《鈴菜ルートしか存在しない世界に迷い込みました》发售日由2026年12月24日延期至2027年1月28日。",
+      "sources": [
+        "x:2127361805395882132"
+      ]
+    },
+    {
+      "text": "ろど 转发了ライブドアニュース的消息：开明株式会社将于2026年12月31日结束事业，128年历史落幕，墨汁产品由株式会社アストラム承接。",
+      "sources": [
+        "x:2127353193667715095"
+      ]
+    },
+    {
+      "text": "kana_nogi0911 引用了ウマ娘プロジェクト公式アカウント的消息：プリティーダービーガチャ与サポートカードガチャ举办，新育成ウマ娘★3デュランダル与★3エアメサイア登场。",
+      "sources": [
+        "x:2127353937267499134"
+      ]
+    },
+    {
+      "text": "hozakura 转发了電ファミニコゲーマー的消息：TVアニメ《ゲゲゲの鬼太郎》第5期新作短編《帰ってきたゲゲゲの鬼太郎 百壱物語》确定2027年秋公开。",
+      "sources": [
+        "x:2127400555870081301"
+      ]
+    },
+    {
+      "text": "hozakura 转发了SQUARE ENIX Official Goods的消息：《クロノ・トリガーくじ》预定2027年3月发售。",
+      "sources": [
+        "x:2127236190491562257"
+      ]
+    },
+    {
+      "text": "浅生 詠 转发了Mayuuri art的消息：《Naishitai: The parts I'm missing.》在Steam发售并提供15%折扣。",
+      "sources": [
+        "x:2127236351301194029"
+      ]
+    },
+    {
+      "text": "ろど 转发了CNET Japan的消息：Google Play将向全世界公开个人开发者的住址与电话，日本也在适用范围。",
+      "sources": [
+        "x:2127179452597575876"
+      ]
+    },
+    {
+      "text": "morisakiryout 转发了オリコンニュース的消息：荒木飛呂彦66岁出席活动，THE★JOJO WORLD大阪常设店12月4日开业。",
+      "sources": [
+        "x:2127284382784483598"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "text": "竜騎士07 一天内转发了フィギュアタイムズ、グッドスマイルカンパニー、【公式】ラウンドワンライブ&コラボ与株式会社A3 IKEBUKUROイベント情報的消息，围绕《うみねこのなく頃に》形成手办、玩偶、联名与快闪店的周边热潮。",
+      "sources": [
+        "x:2127243558411526587",
+        "x:2127243744713851032",
+        "x:2127311684863656186",
+        "x:2127221080762798238"
+      ]
+    },
+    {
+      "text": "浅生 詠 连续转发了集英社ゲームズ、米澤穂信与電ファミニコゲーマー的消息，三方共同确认《本と鍵の季節》2027年1月28日发售，并公开全篇全程配音与新增篇章「ユーズド奇譚」。",
+      "sources": [
+        "x:2127236182933479445",
+        "x:2127376243712758222",
+        "x:2127230383964180523"
+      ]
+    },
+    {
+      "text": "hozakura 转发了catnose的观点：只做软件的工作会快速减少，软件本身不再是优势，营收更依赖营业、支持、营销、法规应对与既有内容网络。",
+      "sources": [
+        "x:2127255081825501274"
+      ]
+    },
+    {
+      "text": "sprite 引用了まほろ的观察：《小金井荘と金色の揚羽蝶》在秋葉原的トレーダー、ソフマップ与メロンブックス都被陈列在入口最前排。",
+      "sources": [
+        "x:2127217811865182560"
+      ]
+    },
+    {
+      "text": "CARNELIAN 与 ROOT 先后引用了ROOT的公告并修正文案，《鈴菜ルートしか存在しない世界に迷い込みました》发售日由2026年12月24日改为2027年1月28日。",
+      "sources": [
+        "x:2127361805395882132",
+        "x:2127360253117485562"
+      ]
+    },
+    {
+      "text": "シン 与 種おじ 分别引用了オーバーフロー与キズナリンク的消息：《Summer Days》20周年纪念POP UP SHOP将于2026年12月18日开幕，持续至2027年1月24日。",
+      "sources": [
+        "x:2127350087265464704",
+        "x:2127182379076944263"
+      ]
+    },
+    {
+      "text": "ろど 与 アキバBlog 分别转发了CNET Japan与うみゆき的消息，前者报道Google Play将公开个人开发者住址电话，后者讲述Ed氏Google账号被封一事。",
+      "sources": [
+        "x:2127179452597575876",
+        "x:2127170527399981307"
+      ]
+    },
+    {
+      "text": "エロゲ情報収集愛好家 引用了ユウ＝ヤマナミ的回顾：《大悪司》与《明日の君と逢うために》分别在11月30日迎来发售25周年与19周年。",
+      "sources": [
+        "x:2127386030349402302",
+        "x:2127058753602142292"
+      ]
+    },
+    {
+      "text": "京極 しん 转发了『あそびのかんけい』公式的消息：《あそびのかんけい》获得「このラノ2027」综合部门与文库部门第2位，深崎暮人送来贺图。",
+      "sources": [
+        "x:2127326780503867455"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "text": "morisakiryout 与 竜騎士07 都转发了オリコンニュース的消息，分别报道荒木飛呂彦出席活动与《うみねこのなく頃に》新作动画制作决定。",
+      "sources": [
+        "x:2127284382784483598",
+        "x:2127326783154581575"
+      ]
+    },
+    {
+      "text": "浅生 詠 转发了米澤穂信的消息：《本と鍵の季節》将推出游戏版并配备游戏插画双封面。",
+      "sources": [
+        "x:2127376243712758222"
+      ]
+    },
+    {
+      "text": "K.バッジョ 转发了オールナイトニッポン的消息：《ウマ娘のオールナイトニッポンGOLD》番组周边受注在当日截止。",
+      "sources": [
+        "x:2127237453664891069"
+      ]
+    },
+    {
+      "text": "kana_nogi0911 引用了ウマ娘プロジェクト公式アカウント的公告并表示已迎来★3デュランダル。",
+      "sources": [
+        "x:2127353937267499134"
+      ]
+    },
+    {
+      "text": "自宅すたじお 转发了ギャルズフィクション的消息：神志那葵在11月30日迎来生日，角色设定中生日即「コスプレの日」。",
+      "sources": [
+        "x:2127288577302442492"
+      ]
+    },
+    {
+      "text": "sukerasparo 转发了Wario64与Studio Élan的消息：Humble Games Encore Bundle以12美元重新上架，包含《Please Be Happy》等百合游戏。",
+      "sources": [
+        "x:2127091828952322443",
+        "x:2127163073882661326"
+      ]
+    },
+    {
+      "text": "FG Remake 转发了BugBug 編集部的消息：《遺作リメイク》将在BugBug 12月号刊登制作人员访谈。",
+      "sources": [
+        "x:2127297073691132062"
+      ]
+    },
+    {
+      "text": "hooksoft 转发了AKIHABARA BENTO的消息：为纪念SMEE新作《ワンナイトアフター》发售，联名活动将于12月4日至12月20日举办。",
+      "sources": [
+        "x:2127284585792962952"
+      ]
+    },
+    {
+      "text": "nt_aka8 转发了Kizuna AI / キズナアイ的消息：「始祖降臨祭」第一夜于23:00开启10周年倒计时凸待配信，并预告24时有重大发表。",
+      "sources": [
+        "x:2127337718913118214"
+      ]
+    }
+  ],
+  "works": [],
+  "categories": [],
+  "accounts": [
+    "07th_official",
+    "4gamernews",
+    "_asanoha",
+    "_coq",
+    "_morry",
+    "_swav_",
+    "adahemas",
+    "aikouka23",
+    "airukurose",
+    "akaerocore",
+    "akaerocore_kr",
+    "akibablog",
+    "akoutw",
+    "alice_net_pc",
+    "amuse_kenzen",
+    "amuse_sub",
+    "aoi_nishimata",
+    "aokyunsan",
+    "asou_ei",
+    "automatonjapan",
+    "banya_izumi",
+    "beep_shop",
+    "beni_carnelian",
+    "bugbug_info",
+    "butch_gen",
+    "chupamuryu",
+    "cocoro_fw",
+    "dengekionline",
+    "dessertsoft_tw",
+    "dlsite",
+    "douzinr18",
+    "ebi_curry_earl",
+    "erogearealive",
+    "escude1998",
+    "f_maruto_staff",
+    "famitsu",
+    "fandc_staff",
+    "fgremake",
+    "getchucom",
+    "girls_software",
+    "go_1tk",
+    "guilty_willplus",
+    "hasuroot",
+    "himawariamami",
+    "hinanakase",
+    "hooksoft",
+    "hozakura",
+    "hozumik",
+    "hujisakiusa",
+    "inagaki_miko",
+    "itolife",
+    "jitaku_st",
+    "ka_fumifumi",
+    "key_official",
+    "kidukirey",
+    "kionachi",
+    "kisaragiyu",
+    "kiss_staff",
+    "kobaggio",
+    "koumeren0205",
+    "kunaiuri",
+    "liaison__info",
+    "lumpofsuger",
+    "masanlive",
+    "matsuisansan",
+    "melu_mechie",
+    "minikleminikle",
+    "minori_chigusa",
+    "mitsumi_m",
+    "miyu_miyasaka",
+    "moeaward",
+    "moepedia_net",
+    "mokowata",
+    "morisakiryout",
+    "muvluv_official",
+    "nakahiro_sw",
+    "nao_sakura_s",
+    "natsume3611",
+    "nitroplus_staff",
+    "nooksite",
+    "nsm_reborn",
+    "nt_aka8",
+    "odawarahakone",
+    "onowasabi",
+    "overflow_staff",
+    "poison_new1992",
+    "project_citrus",
+    "project_navel",
+    "purple_ishikawa",
+    "purple_newwork",
+    "radish2951",
+    "randall_kznr",
+    "riko0202",
+    "rodorin",
+    "rootnuko_tw",
+    "route2_tri",
+    "ryunoon",
+    "sagaplanets",
+    "saigakai",
+    "sainexxx",
+    "sca_di",
+    "shin_kyogoku",
+    "shirabii",
+    "shiro_youduki",
+    "shona_m",
+    "silkysplus",
+    "sin_kou_hyou",
+    "smee_official",
+    "sora_hajime",
+    "sprite_fairys",
+    "stealcatac",
+    "sukerasparo",
+    "syrup_kouhou",
+    "taiga_scenario",
+    "tatami10jyo",
+    "tatsuki_shiraya",
+    "trader_r18",
+    "tryset",
+    "tsumaranai",
+    "u_me_soft",
+    "unisonshift",
+    "urusibara_yuki",
+    "watanaberyoichi",
+    "youtan0309",
+    "yuuki_sw",
+    "yuzusoft",
+    "zion_staff",
+    "zn_cien"
+  ],
+  "people": [
+    {
+      "handle": "youtan0309",
+      "category": "info",
+      "summary": "ユウ＝ヤマナミ复盘了11月通关的10款游戏，推荐冬季促销的大恶司，并庆祝粉丝破14000。",
+      "via": [],
+      "sources": [
+        "x:2127334321170337805",
+        "x:2127356971888341255",
+        "x:2127319221499756711",
+        "x:2127313249758835026",
+        "x:2127069962913423443",
+        "x:2127068257110860067"
+      ]
+    },
+    {
+      "handle": "automatonjapan",
+      "category": "info",
+      "summary": "AUTOMATON发布多条游戏业界资讯，包括《残影》介绍、新作发表、PS年末促销和11月招聘汇总。",
+      "via": [],
+      "sources": [
+        "x:2127370874072502402",
+        "x:2127359491687768267",
+        "x:2127358429576749168",
+        "x:2127263953319592389",
+        "x:2127263701216772592",
+        "x:2127276210669699446",
+        "x:2127259058558370099",
+        "x:2127305113295614378"
+      ]
+    },
+    {
+      "handle": "moepedia_net",
+      "category": "info",
+      "summary": "Moepedia 当天汇总了多条游戏业界动态，包括新作试玩、特典与活动开启、限时促销及招募信息等。",
+      "via": [],
+      "sources": [
+        "x:2127413592404193628",
+        "x:2127412333014286580",
+        "x:2127411075465261327",
+        "x:2127409822526259566",
+        "x:2127408558174261461",
+        "x:2127407300348366995",
+        "x:2127406042531410190",
+        "x:2127404783669584180"
+      ]
+    },
+    {
+      "handle": "4gamernews",
+      "category": "info",
+      "summary": "4Gamer 当天报道了多款游戏新作与更新动态，包括新作上架、联动上线、赛事结果及免费更新档期。",
+      "via": [],
+      "sources": [
+        "x:2127377351801786487",
+        "x:2127364433458716726",
+        "x:2127362675508494631",
+        "x:2127357010991800528",
+        "x:2127345018159640813",
+        "x:2127341954837213423",
+        "x:2127334360533856623",
+        "x:2127314939304083879"
+      ]
+    },
+    {
+      "handle": "akoutw",
+      "category": "info",
+      "summary": "AKOU（アミューズクラフト）当天聊了漫画观感与X的AI审核，并向玩家推荐了自家打折游戏。",
+      "via": [],
+      "sources": [
+        "x:2127397982425547258",
+        "x:2127384334319648957",
+        "x:2127360410760462669",
+        "x:2127359182274015492",
+        "x:2127356323159564558",
+        "x:2127354833095238122",
+        "x:2127353855784751242",
+        "x:2127342891689501015"
+      ]
+    },
+    {
+      "handle": "famitsu",
+      "category": "info",
+      "summary": "ファミ通.com发布《最后的食事》愿望单破5万、《幻水》×《沙加》联动、EVA全4部上线Netflix等游戏资讯",
+      "via": [],
+      "sources": [
+        "x:2127372214840537593",
+        "x:2127364875110461693",
+        "x:2127357099575484867",
+        "x:2127311830716727597",
+        "x:2127289147920732247",
+        "x:2127295920287203700",
+        "x:2127357083431604243",
+        "x:2127311809287975141"
+      ]
+    },
+    {
+      "handle": "dengekionline",
+      "category": "info",
+      "summary": "電撃オンライン发布《幻水SP》联动更新、ちいかわ更新、鬼太郎新作定档2027年秋、NIKKE预告及高达投票结果等资讯",
+      "via": [],
+      "sources": [
+        "x:2127417230132703426",
+        "x:2127407405197828217",
+        "x:2127372173686018120",
+        "x:2127340463787233482",
+        "x:2127331923739783341",
+        "x:2127379725236806119",
+        "x:2127352286146068577",
+        "x:2127367034488979489"
+      ]
+    },
+    {
+      "handle": "douzinr18",
+      "category": "info",
+      "summary": "douzinr18发布多条FANZA同人先行专售与人气作品推荐，附折扣期限与链接",
+      "via": [],
+      "sources": [
+        "x:2127387208508473380",
+        "x:2127372104588992881",
+        "x:2127357112309407849",
+        "x:2127341984323170614",
+        "x:2127281525100265882",
+        "x:2127264536445223405"
+      ]
+    },
+    {
+      "handle": "sprite_fairys",
+      "category": "brand",
+      "summary": "sprite公开「小金井荘MAP」，推荐通关玩家重读《小金井荘と金色の揚羽蝶》。",
+      "via": [],
+      "sources": [
+        "x:2127347568552370668",
+        "x:2127284225040892253",
+        "x:2127221475224801539"
+      ]
+    },
+    {
+      "handle": "randall_kznr",
+      "category": "info",
+      "summary": "Randall吐槽洛杉矶高速路名，感慨游戏里被虐并悼念「goat」。",
+      "via": [],
+      "sources": [
+        "x:2127218160092995773",
+        "x:2127177434453950525",
+        "x:2127188877320634479",
+        "x:2127169499950624856",
+        "x:2127156619280793671",
+        "x:2127134080227770463"
+      ]
+    },
+    {
+      "handle": "sora_hajime",
+      "category": "creator",
+      "summary": "空下元谈《ホロじゃん》排位首位通过和袖子问题，分享邀请码，并聊ちいかわ。",
+      "via": [],
+      "sources": [
+        "x:2127405424295227515",
+        "x:2127399243937886464",
+        "x:2127398209932939727",
+        "x:2127381475134001167",
+        "x:2127333729546965001",
+        "x:2127075821395583363"
+      ]
+    },
+    {
+      "handle": "itolife",
+      "category": "creator",
+      "summary": "伊东Life宣布周二起直播Wii版《宝可梦迷宫 岚之冒险团》，并预告22点闲聊直播。",
+      "via": [],
+      "sources": [
+        "x:2127399211977281846",
+        "x:2127337854137487854",
+        "x:2127373111750488323",
+        "x:2127342502583980173",
+        "x:2127342751008391656"
+      ]
+    },
+    {
+      "handle": "getchucom",
+      "category": "info",
+      "summary": "Getchu.com（げっちゅ屋）发布多款游戏抽选特典与体验版信息，并公开CD试听样本。",
+      "via": [],
+      "sources": [
+        "x:2127352075856310392",
+        "x:2127351543318171652",
+        "x:2127349058788631025",
+        "x:2127348785819025707",
+        "x:2127348400664289310",
+        "x:2127333919037252006"
+      ]
+    },
+    {
+      "handle": "aoi_nishimata",
+      "category": "creator",
+      "summary": "西又葵观看CDTV的EBiDANフェス后，吐槽出场人数与镜头安排，并感谢武藤潤的精彩表演。",
+      "via": [],
+      "sources": [
+        "x:2127369466564755642",
+        "x:2127370161397391400",
+        "x:2127370699077771270",
+        "x:2127363950476206089",
+        "x:2127362035671576679"
+      ]
+    },
+    {
+      "handle": "kiss_staff",
+      "category": "brand",
+      "summary": "KISS更新博客介绍CR3D3更新内容和众筹回报，发布v1.2.1补丁并说明特典道具位置。",
+      "via": [],
+      "sources": [
+        "x:2127397070663475348",
+        "x:2127388827211977014",
+        "x:2127379534798553597",
+        "x:2127378187823071437"
+      ]
+    },
+    {
+      "handle": "hujisakiusa",
+      "category": "creator",
+      "summary": "藤咲 ウサ／琉花 あか预告11月30日22点开播会员限定ASMR节目第105期，呼吁粉丝守候。",
+      "via": [],
+      "sources": [
+        "x:2127252933834395990"
+      ]
+    },
+    {
+      "handle": "adahemas",
+      "category": "creator",
+      "summary": "さわやか 鮫肌宣传作品50%折扣至2月15日，寻找冬コミ卖场帮手并吐槽睡了近14小时。",
+      "via": [],
+      "sources": [
+        "x:2127398403160293484",
+        "x:2127326833284943948",
+        "x:2127284439097147700",
+        "x:2127279541668430016"
+      ]
+    },
+    {
+      "handle": "amuse_kenzen",
+      "category": "brand",
+      "summary": "AMUSE CRAFT EROTICA复刻《養花師の背徳愛》网络打印插画至12月30日，并聊冬日工作日常。",
+      "via": [],
+      "sources": [
+        "x:2127344853654900957",
+        "x:2127344671244587352",
+        "x:2127232397267919283",
+        "x:2127208590805230044"
+      ]
+    },
+    {
+      "handle": "stealcatac",
+      "category": "brand",
+      "summary": "スティールキャット吐槽天气太冷起不了床、敏感标记疑似仍未解除，盼下雪。",
+      "via": [],
+      "sources": [
+        "x:2127217202327900213",
+        "x:2127341726729986138",
+        "x:2127242841885982810",
+        "x:2127221786786123935"
+      ]
+    },
+    {
+      "handle": "erogearealive",
+      "category": "info",
+      "summary": "ErogeAreAlive介绍多款视觉小说资讯：新作定档1月28日、EGS新作、百合捆绑包回归及《大悪司》25周年。",
+      "via": [],
+      "sources": [
+        "x:2127220549038354746",
+        "x:2127157103077028207",
+        "x:2127153940953526524",
+        "x:2127054989776523489"
+      ]
+    },
+    {
+      "handle": "dlsite",
+      "category": "info",
+      "summary": "DLsite公式公式推荐多款20%OFF语音作品、ASMR及全彩魔法少女漫画，折扣至12月25日。",
+      "via": [],
+      "sources": [
+        "x:2127223390041944172",
+        "x:2127223298824237415",
+        "x:2127223233812529158",
+        "x:2127223180561657985"
+      ]
+    },
+    {
+      "handle": "koumeren0205",
+      "category": "creator",
+      "summary": "小梅 蓮称本周例行揭穿诡计后被姐姐们宠溺，首次正式讨论棘手但勉强跟上，并表明推Face酱",
+      "via": [],
+      "sources": [
+        "x:2127138562206490811",
+        "x:2127138063000428947",
+        "x:2127098147898040561"
+      ]
+    },
+    {
+      "handle": "kidukirey",
+      "category": "creator",
+      "summary": "桐月发布复古游戏《水户黄门2 世界漫游记》慢速实况前篇，并称在pixiv收到请求",
+      "via": [],
+      "sources": [
+        "x:2127362474232144317",
+        "x:2127172348747137049"
+      ]
+    },
+    {
+      "handle": "minikleminikle",
+      "category": "creator",
+      "summary": "背景素材屋さんみにくる在Ci-en投稿年末素材文章，并更新FANBOX本周配布的背景素材",
+      "via": [],
+      "sources": [
+        "x:2127347984614764577",
+        "x:2127251280888271295",
+        "x:2127269096588980360"
+      ]
+    },
+    {
+      "handle": "ebi_curry_earl",
+      "category": "creator",
+      "summary": "えびかれー伯爵称明天也要加油，回忆养蚬失败只养活田蚌，并称赞快闪店的紫苑酱可爱、邀人同去看蚬",
+      "via": [],
+      "sources": [
+        "x:2127411851428548630",
+        "x:2127409632796881297",
+        "x:2127408573726756964"
+      ]
+    },
+    {
+      "handle": "fandc_staff",
+      "category": "brand",
+      "summary": "F＆C／エフアンドシー宣布《３Ｄアニメハイブリッド⑩…前編》开放下载，并附上官网与下载站链接",
+      "via": [],
+      "sources": [
+        "x:2127265540758790168"
+      ]
+    },
+    {
+      "handle": "beep_shop",
+      "category": "brand",
+      "summary": "BEEP提醒黑色星期五中古品促销今晚23:59结束、部分商品九折，并展示收来的8cmCD阵容",
+      "via": [],
+      "sources": [
+        "x:2127356975205830717",
+        "x:2127353845844185425"
+      ]
+    },
+    {
+      "handle": "melu_mechie",
+      "category": "info",
+      "summary": "芽留メチエ分享《天狱的维内亚》ED曲目，称本篇完结、制作更细致但气势弱于前作，通关拉菲线后打算打维内亚线",
+      "via": [],
+      "sources": [
+        "x:2127146055980724342",
+        "x:2127083223503310996",
+        "x:2127055695178809586"
+      ]
+    },
+    {
+      "handle": "rodorin",
+      "category": "creator",
+      "summary": "ろど回忆被经销商告知前车已用一年或一万公里，并提到鲭鱼也有不灭一说",
+      "via": [],
+      "sources": [
+        "x:2127205173156331762",
+        "x:2127201590310478190"
+      ]
+    },
+    {
+      "handle": "radish2951",
+      "category": "creator",
+      "summary": "池田 大輝称心态大幅低落、直言现在不该这样，并发布题为《无可奈何的忧郁》的文章链接",
+      "via": [],
+      "sources": [
+        "x:2127416646310805717",
+        "x:2127375305040183358"
+      ]
+    },
+    {
+      "handle": "ka_fumifumi",
+      "category": "creator",
+      "summary": "かずき ふみ在pixivFANBOX公开《Criminal Border：企划篇》，并发布小说第71话",
+      "via": [],
+      "sources": [
+        "x:2127337792422482131",
+        "x:2127078748776501369"
+      ]
+    },
+    {
+      "handle": "hozakura",
+      "category": "creator",
+      "summary": "保桜称七冠马日本酒相当易饮、希望它广为流传，并说同一台加湿器已用五年、在考虑是否该换",
+      "via": [],
+      "sources": [
+        "x:2127106020724166997",
+        "x:2127063097341079562"
+      ]
+    },
+    {
+      "handle": "nao_sakura_s",
+      "category": "creator",
+      "summary": "那桜称手头有钱了想去购物、却可能没有合适的衣服穿，并开始玩《与鲨鱼生活的7天》",
+      "via": [],
+      "sources": [
+        "x:2127292210911866987",
+        "x:2127079747486371986"
+      ]
+    },
+    {
+      "handle": "nt_aka8",
+      "category": "creator",
+      "summary": "８（えいと）称凭大学时代的习惯，打麻将时能避开第四名，并感慨已过去十年。",
+      "via": [],
+      "sources": [
+        "x:2127415695881490783",
+        "x:2127406211905802720"
+      ]
+    },
+    {
+      "handle": "_coq",
+      "category": "creator",
+      "summary": "克称喜欢《ミサイド》却因害怕不敢重玩，并宣传《いじめっ子に〇される僕の姉》11月30日15:59截止的八折优惠。",
+      "via": [],
+      "sources": [
+        "x:2127118213884604507",
+        "x:2127056028101669347"
+      ]
+    },
+    {
+      "handle": "kionachi",
+      "category": "creator",
+      "summary": "木緒なち玩了有趣的游戏很开心、工作也来了干劲，并打算明天以20公里为目标长距离散步。",
+      "via": [],
+      "sources": [
+        "x:2127410668420874443",
+        "x:2127410436119335408"
+      ]
+    },
+    {
+      "handle": "butch_gen",
+      "category": "creator",
+      "summary": "虚淵 玄调侃自己的灵魂在立川第一百货，并引用了「楽園追放」官方的消息。",
+      "via": [],
+      "sources": [
+        "x:2127329874021138863"
+      ]
+    },
+    {
+      "handle": "_morry",
+      "category": "creator",
+      "summary": "モーリー抱怨天气差、室内又暗又冷，不得不开灯开暖气，并称试玩《ホロじゃん》后发现对新手友好、粉丝会喜欢。",
+      "via": [],
+      "sources": [
+        "x:2127275497382154464",
+        "x:2127267920409718827"
+      ]
+    },
+    {
+      "handle": "banya_izumi",
+      "category": "creator",
+      "summary": "和泉 万夜为迟迟发现聊天消息致歉，说明未回复多因没注意到，并表示会稍微更勤快地查看。",
+      "via": [],
+      "sources": [
+        "x:2127372067750457635"
+      ]
+    },
+    {
+      "handle": "taiga_scenario",
+      "category": "creator",
+      "summary": "中島 大河回顾个人Discord服务器试用近一年、只起到公告作用，称可能会将其关闭。",
+      "via": [],
+      "sources": [
+        "x:2127226612613833169"
+      ]
+    },
+    {
+      "handle": "inagaki_miko",
+      "category": "creator",
+      "summary": "稲垣 みいこ称赞《ゴブリンスレイヤー》第18卷很棒，还发布了一段带字幕的短视频。",
+      "via": [],
+      "sources": [
+        "x:2127369588421922837",
+        "x:2127355557376036986"
+      ]
+    },
+    {
+      "handle": "yuuki_sw",
+      "category": "creator",
+      "summary": "結城 リカ提醒12月Comitia与冬季漫展不参加、可能明年3月再来，并感谢活动到场者。",
+      "via": [],
+      "sources": [
+        "x:2127071167840403630",
+        "x:2127070078101528621"
+      ]
+    },
+    {
+      "handle": "shin_kyogoku",
+      "category": "creator",
+      "summary": "京極 しん差点像マサル一样吐槽酱料种类无所谓，还提到香奈江从ブレイドラ补足成本。",
+      "via": [],
+      "sources": [
+        "x:2127408606421328229",
+        "x:2127224098673807376"
+      ]
+    },
+    {
+      "handle": "go_1tk",
+      "category": "creator",
+      "summary": "Go-1笑称差点笑破肚子，还幻想文香新视觉不再是メカクレ造型只是拍摄用、线下照旧。",
+      "via": [],
+      "sources": [
+        "x:2127380548750569582",
+        "x:2127373545797984440"
+      ]
+    },
+    {
+      "handle": "miyu_miyasaka",
+      "category": "creator",
+      "summary": "宮坂 みゆ在FANBOX更新了文章，并引用合作米当日截止接单的消息。",
+      "via": [],
+      "sources": [
+        "x:2127354548440449460"
+      ]
+    },
+    {
+      "handle": "hasuroot",
+      "category": "creator",
+      "summary": "はすね更新FANBOX，限时提供截至12月31日的猫兔未分层插画数据，并附近况与重要通知。",
+      "via": [],
+      "sources": [
+        "x:2127383599855084003"
+      ]
+    },
+    {
+      "handle": "chupamuryu",
+      "category": "creator",
+      "summary": "腹ペ娘忘了脑子里的摩西，并祝もこ氏生日快乐。",
+      "via": [],
+      "sources": [
+        "x:2127378713214165111",
+        "x:2127361879471428072"
+      ]
+    },
+    {
+      "handle": "smee_official",
+      "category": "brand",
+      "summary": "SMEE／スミー宣传『ワンナイトアフター』发售及FANZA下载版配信，并举办签名色纸抽奖至本日23:59。",
+      "via": [],
+      "sources": [
+        "x:2127380876107317710",
+        "x:2127364519798141138"
+      ]
+    },
+    {
+      "handle": "hooksoft",
+      "category": "brand",
+      "summary": "HOOKSOFT两次提醒『HOOKSOFT 1st LIVE』最速先行抽选申请于11/30 23:59截止。",
+      "via": [],
+      "sources": [
+        "x:2127359484834304073",
+        "x:2127238907599421585"
+      ]
+    },
+    {
+      "handle": "route2_tri",
+      "category": "brand",
+      "summary": "Triangle公布购入2026Triangle抱枕即可抽选获声优签名色稿，各声优2名，并追记中奖者以邮件联系。",
+      "via": [],
+      "sources": [
+        "x:2127325602659303478",
+        "x:2127329542549504504"
+      ]
+    },
+    {
+      "handle": "silkysplus",
+      "category": "brand",
+      "summary": "シルキーズプラス发布两条消息称正通过Android进行直播配信。",
+      "via": [],
+      "sources": [
+        "x:2127244566944489833",
+        "x:2127244106439307448"
+      ]
+    },
+    {
+      "handle": "yuzusoft",
+      "category": "brand",
+      "summary": "ゆずソフト两次提醒『ライムライト・レモネードジャム』二見原莉々子抱枕套第四弹于本日23:59截止。",
+      "via": [],
+      "sources": [
+        "x:2127372091536118171",
+        "x:2127326785218257286"
+      ]
+    },
+    {
+      "handle": "nsm_reborn",
+      "category": "brand",
+      "summary": "ROOT宣布『鈴菜ルートしか存在しない世界に迷い込みました』发售延期至2027年1月28日，并说明已修正告知文面。",
+      "via": [],
+      "sources": [
+        "x:2127360026310484345",
+        "x:2127360253117485562"
+      ]
+    },
+    {
+      "handle": "lumpofsuger",
+      "category": "brand",
+      "summary": "Lump of Sugar／ランプオブシュガー引用了〈Lump of Sugar／ランプオブシュガー〉的本日截止提醒。",
+      "via": [],
+      "sources": [
+        "x:2127341873446650250",
+        "x:2127236174234399147"
+      ]
+    },
+    {
+      "handle": "key_official",
+      "category": "brand",
+      "summary": "Key称anemoi广播好评配信中并附声优感言；预告将公开VA冬フェス网站、参加Comic Market但无现场活动。",
+      "via": [],
+      "sources": [
+        "x:2127221181027860615",
+        "x:2127341107738820743"
+      ]
+    },
+    {
+      "handle": "girls_software",
+      "category": "brand",
+      "summary": "GIRL’S SOFTWARE／ガールズソフトウェア宣布『くりくりクリニック』在DLSite开售并公开FANZA下载页。",
+      "via": [],
+      "sources": [
+        "x:2127131401330073941",
+        "x:2127130737921159285"
+      ]
+    },
+    {
+      "handle": "bugbug_info",
+      "category": "info",
+      "summary": "BugBug 編集部发布2026年10~11月H动画月间销量榜，并介绍廃村少女白比基尼B2挂画明日12月1日截止。",
+      "via": [],
+      "sources": [
+        "x:2127357472092323999",
+        "x:2127055482590220356"
+      ]
+    },
+    {
+      "handle": "trader_r18",
+      "category": "info",
+      "summary": "トレーダーＲ１８受理『てにおはっ！feat.真美＆育美Wセット』预约，预定2027/2/26发售；本店6F补货怀旧标题。",
+      "via": [],
+      "sources": [
+        "x:2127281476945551771",
+        "x:2127296689144987828"
+      ]
+    },
+    {
+      "handle": "aokyunsan",
+      "category": "creator",
+      "summary": "あおきゅん打招呼称马上到12月，本周也会加油。",
+      "via": [],
+      "sources": [
+        "x:2127192558686314769"
+      ]
+    },
+    {
+      "handle": "f_maruto_staff",
+      "category": "creator",
+      "summary": "丸戸 史明引用了〈今さらですが、幼なじみを好きになってしまいました〉的56话更新感想。",
+      "via": [],
+      "sources": [
+        "x:2127176330664116427"
+      ]
+    },
+    {
+      "handle": "watanaberyoichi",
+      "category": "creator",
+      "summary": "渡辺 僚一在pixivFANBOX公开了关于能否工作的文章。",
+      "via": [],
+      "sources": [
+        "x:2127264397160792158"
+      ]
+    },
+    {
+      "handle": "sin_kou_hyou",
+      "category": "creator",
+      "summary": "進行豹称幕后一项工作已告一段落，因接孩子note更新改到明天。",
+      "via": [],
+      "sources": [
+        "x:2127312919507750967"
+      ]
+    },
+    {
+      "handle": "matsuisansan",
+      "category": "creator",
+      "summary": "まついさん感叹12月没有23日祝日，称月底到31日要去Comic Market出差工作。",
+      "via": [],
+      "sources": [
+        "x:2127176052900610390"
+      ]
+    },
+    {
+      "handle": "zn_cien",
+      "category": "creator",
+      "summary": "逢縁奇演发帖连喊多声「エア」。",
+      "via": [],
+      "sources": [
+        "x:2127199758968299783"
+      ]
+    },
+    {
+      "handle": "urusibara_yuki",
+      "category": "creator",
+      "summary": "漆原 雪人想吃地道牛杂锅，打算再忙一会儿、读书后早睡。",
+      "via": [],
+      "sources": [
+        "x:2127088936246018392"
+      ]
+    },
+    {
+      "handle": "onowasabi",
+      "category": "creator",
+      "summary": "緒乃 ワサビ设想若有一年写作期，用三个月完成粗初稿，其余时间反复修改。",
+      "via": [],
+      "sources": [
+        "x:2127343715400208539"
+      ]
+    },
+    {
+      "handle": "hozumik",
+      "category": "creator",
+      "summary": "保住 圭发布「瑕と傷／カクタスミルクチョコレート」五折优惠，2月15日14时截止。",
+      "via": [],
+      "sources": [
+        "x:2127126743886757961"
+      ]
+    },
+    {
+      "handle": "beni_carnelian",
+      "category": "creator",
+      "summary": "CARNELIAN引用了〈ROOT〉关于发售延期至2027年1月28日的说明。",
+      "via": [],
+      "sources": [
+        "x:2127361805395882132"
+      ]
+    },
+    {
+      "handle": "nakahiro_sw",
+      "category": "creator",
+      "summary": "なかひろ为琴里送上生日祝福，并带上相关话题标签。",
+      "via": [],
+      "sources": [
+        "x:2127054979278192816"
+      ]
+    },
+    {
+      "handle": "kisaragiyu",
+      "category": "creator",
+      "summary": "如月 ゆう盼着本月能再慢些过去。",
+      "via": [],
+      "sources": [
+        "x:2127353242732622202"
+      ]
+    },
+    {
+      "handle": "saigakai",
+      "category": "creator",
+      "summary": "彩 雅介将免费角色立绘素材集vol.11更新至ver.2.00，强化换装工具并追加素材。",
+      "via": [],
+      "sources": [
+        "x:2127258262093603218"
+      ]
+    },
+    {
+      "handle": "odawarahakone",
+      "category": "creator",
+      "summary": "オダワラハコネ因冬コミ稿件紧张宣布本月暂停FANBOX和Fantia，下月恢复，并上传了C107/C108附录本。",
+      "via": [],
+      "sources": [
+        "x:2127340564698071242"
+      ]
+    },
+    {
+      "handle": "shirabii",
+      "category": "creator",
+      "summary": "しらび认为为了让画面更好看，二次元的「谎言」很重要。",
+      "via": [],
+      "sources": [
+        "x:2127347808651108444"
+      ]
+    },
+    {
+      "handle": "_swav_",
+      "category": "creator",
+      "summary": "SWAV分享了多张草稿及高画质版插画。",
+      "via": [],
+      "sources": [
+        "x:2127352250200936949"
+      ]
+    },
+    {
+      "handle": "tsumaranai",
+      "category": "creator",
+      "summary": "夏彦在pixivFANBOX公开了本月内容，表示任何人都可以自由取用。",
+      "via": [],
+      "sources": [
+        "x:2127417306833903672"
+      ]
+    },
+    {
+      "handle": "mokowata",
+      "category": "creator",
+      "summary": "こもわた 遙華在FANBOX限时公开冬コミ作业中的情报篇。",
+      "via": [],
+      "sources": [
+        "x:2127187003410403552"
+      ]
+    },
+    {
+      "handle": "mitsumi_m",
+      "category": "creator",
+      "summary": "みつみ美里说今冬コミ不做日历，新刊会努力做好。",
+      "via": [],
+      "sources": [
+        "x:2127391791125291513"
+      ]
+    },
+    {
+      "handle": "shona_m",
+      "category": "creator",
+      "summary": "庄名 泉石更新FANBOX，公开冬コミ准备及周边图先行预览，称周边套装时隔9年再企划。",
+      "via": [],
+      "sources": [
+        "x:2127407995898462588"
+      ]
+    },
+    {
+      "handle": "minori_chigusa",
+      "category": "creator",
+      "summary": "千種 みのり发出一声「啊！」。",
+      "via": [],
+      "sources": [
+        "x:2127302702459982239"
+      ]
+    },
+    {
+      "handle": "tatami10jyo",
+      "category": "creator",
+      "summary": "本条 たたみ引用了〈本条 たたみ〉带长子看4DX哥斯拉电影的分享。",
+      "via": [],
+      "sources": [
+        "x:2127405620617945333"
+      ]
+    },
+    {
+      "handle": "hinanakase",
+      "category": "creator",
+      "summary": "なかせ ひな感谢大家的生日祝福，表示新一岁会带着好运继续努力。",
+      "via": [],
+      "sources": [
+        "x:2127377806552392103"
+      ]
+    },
+    {
+      "handle": "airukurose",
+      "category": "creator",
+      "summary": "黒瀬 アイル提到Gusto的明太子意面。",
+      "via": [],
+      "sources": [
+        "x:2127343796035994095"
+      ]
+    },
+    {
+      "handle": "shiro_youduki",
+      "category": "creator",
+      "summary": "ようづき引用了〈電撃文庫〉的消息：其负责插画的作品第二卷书影公开，12月10日发售。",
+      "via": [],
+      "sources": [
+        "x:2127350442703409599"
+      ]
+    },
+    {
+      "handle": "riko0202",
+      "category": "creator",
+      "summary": "梱枝りこ庆祝アメグレ8周年，分享了穿冬装的サクヤちゃん。",
+      "via": [],
+      "sources": [
+        "x:2127358701074075809"
+      ]
+    },
+    {
+      "handle": "kunaiuri",
+      "category": "creator",
+      "summary": "くない瓜在便利店随手买的纪伊国屋饼干格外好吃，感到惊喜。",
+      "via": [],
+      "sources": [
+        "x:2127258912378515580"
+      ]
+    },
+    {
+      "handle": "sainexxx",
+      "category": "creator",
+      "summary": "さいね表示BOOTH《Chromatic》因入库未完成，原定11月发货延期至本周或下周。",
+      "via": [],
+      "sources": [
+        "x:2127393588594331925"
+      ]
+    },
+    {
+      "handle": "escude1998",
+      "category": "brand",
+      "summary": "エスクード更新《廃村少女［弐］外伝》官网，公布WEB问卷调查中奖名单。",
+      "via": [],
+      "sources": [
+        "x:2127231924389441736"
+      ]
+    },
+    {
+      "handle": "poison_new1992",
+      "category": "brand",
+      "summary": "POISON介绍FANZA同人好评发售中的《ソフィーさん》，并举办发售纪念促销。",
+      "via": [],
+      "sources": [
+        "x:2127387176707227980"
+      ]
+    },
+    {
+      "handle": "nitroplus_staff",
+      "category": "brand",
+      "summary": "ニトロオリジン宣布《楽園追放 心のレゾナンス》舞台问候12月5日在立川影院举办，虚淵玄登台。",
+      "via": [],
+      "sources": [
+        "x:2127236424688709633"
+      ]
+    },
+    {
+      "handle": "dessertsoft_tw",
+      "category": "brand",
+      "summary": "DESSERT Soft更新官网，公开《どいなかガールズゆーとぴあ》的倒计时语音合集。",
+      "via": [],
+      "sources": [
+        "x:2127326783162740793"
+      ]
+    },
+    {
+      "handle": "amuse_sub",
+      "category": "brand",
+      "summary": "エレクトリップ介绍发售中的《カノジョの妹のあざと誘惑》女主葉月文乃及其配音与试听语音。",
+      "via": [],
+      "sources": [
+        "x:2127314941166104779"
+      ]
+    },
+    {
+      "handle": "jitaku_st",
+      "category": "brand",
+      "summary": "自宅すたじお引用了アニソン日本酒バー 燗これ的动态，表示要为其应援。",
+      "via": [],
+      "sources": [
+        "x:2127269899836015046"
+      ]
+    },
+    {
+      "handle": "muvluv_official",
+      "category": "brand",
+      "summary": "aNTIQ宣布Steam的Muv-Luv Starter Sale自29日起举办中，邀请新老玩家参与。",
+      "via": [],
+      "sources": [
+        "x:2127341884242829556"
+      ]
+    },
+    {
+      "handle": "u_me_soft",
+      "category": "brand",
+      "summary": "U・Me SOFT提示可查看偶像大师灰姑娘女孩官网中財前時子的个人资料。",
+      "via": [],
+      "sources": [
+        "x:2127279772241920392"
+      ]
+    },
+    {
+      "handle": "unisonshift",
+      "category": "brand",
+      "summary": "ユニゾンシフト介绍《小日向柚月も初夜したいっ！》角色万緒，守护旅馆的猫神，由そらまめ配音。",
+      "via": [],
+      "sources": [
+        "x:2127323749213167977"
+      ]
+    },
+    {
+      "handle": "guilty_willplus",
+      "category": "brand",
+      "summary": "Guilty dash提示《虜ノ桜》与《Nightmare×》抱枕套预约至11月30日，官网通贩中午截止。",
+      "via": [],
+      "sources": [
+        "x:2127055063415980344"
+      ]
+    },
+    {
+      "handle": "purple_newwork",
+      "category": "brand",
+      "summary": "Purple software／パープルソフトウェア公布官方Discord频道，供交流作品感想与周边提案。",
+      "via": [],
+      "sources": [
+        "x:2127341882300919815"
+      ]
+    },
+    {
+      "handle": "liaison__info",
+      "category": "brand",
+      "summary": "Liaison表示将开设新的Ci-en页面，准备好后会另行通知。",
+      "via": [],
+      "sources": [
+        "x:2127408402221629591"
+      ]
+    },
+    {
+      "handle": "akaerocore",
+      "category": "brand",
+      "summary": "akaeroCore宣传在黄油里做欧姆蛋被美少女挖角当厨师的游戏，并办活动抽序号与2000点。",
+      "via": [],
+      "sources": [
+        "x:2127346971866431614"
+      ]
+    },
+    {
+      "handle": "cocoro_fw",
+      "category": "brand",
+      "summary": "Front Wing／フロントウイング引用了自己的消息，提醒《COCORO》《KANADE》优惠至12月2日凌晨3点。",
+      "via": [],
+      "sources": [
+        "x:2127319219490734295"
+      ]
+    },
+    {
+      "handle": "tryset",
+      "category": "brand",
+      "summary": "TRYSET引用了TRYSETしゃちょー的消息，内容提到年末年始要加倍工作。",
+      "via": [],
+      "sources": [
+        "x:2127298582407741578"
+      ]
+    },
+    {
+      "handle": "akaerocore_kr",
+      "category": "brand",
+      "summary": "akaeroCore发布韩文宣传，介绍做欧姆蛋被美少女挖角当厨师的游戏并办抽奖。",
+      "via": [],
+      "sources": [
+        "x:2127347378474848588"
+      ]
+    },
+    {
+      "handle": "syrup_kouhou",
+      "category": "brand",
+      "summary": "シロップ宣布今日有重大发表，粉丝心知肚明的那款周边即将登场。",
+      "via": [],
+      "sources": [
+        "x:2127326780835103043"
+      ]
+    },
+    {
+      "handle": "project_navel",
+      "category": "brand",
+      "summary": "Navel更新《ねぶチューブ》第367期，为11月最后一期电台节目。",
+      "via": [],
+      "sources": [
+        "x:2127304814325576075"
+      ]
+    },
+    {
+      "handle": "zion_staff",
+      "category": "brand",
+      "summary": "ZION提醒秋季转推活动今日结束，想要圣光天使玛利亚挂画者请应募。",
+      "via": [],
+      "sources": [
+        "x:2127325161053728810"
+      ]
+    },
+    {
+      "handle": "rootnuko_tw",
+      "category": "brand",
+      "summary": "rootnuko＋H 宣布「てにおはっ！feat.真美＆育美Ｗセット」正在预约，并公布两位配音演员",
+      "via": [],
+      "sources": [
+        "x:2127308116115206319"
+      ]
+    },
+    {
+      "handle": "aikouka23",
+      "category": "info",
+      "summary": "エロゲ情報収集愛好家引用了ユウ＝ヤマナミ的评论，谈土岐遥难攻略、盼重制里成为女主角",
+      "via": [],
+      "sources": [
+        "x:2127386030349402302"
+      ]
+    },
+    {
+      "handle": "masanlive",
+      "category": "info",
+      "summary": "まさん称《デュエプレ》很有趣，用クリスタルランサー摧毁一切",
+      "via": [],
+      "sources": [
+        "x:2127239727036375486"
+      ]
+    },
+    {
+      "handle": "moeaward",
+      "category": "info",
+      "summary": "萌えゲーアワード／萌えゲー.net 引用了自己的提醒：2026年10月期月间赏投票今日（11/30）截止",
+      "via": [],
+      "sources": [
+        "x:2127295137403568459"
+      ]
+    },
+    {
+      "handle": "nooksite",
+      "category": "info",
+      "summary": "Nooksite 提醒JASTUSA黑色星期五促销仅剩一天，并推荐热门视觉小说",
+      "via": [],
+      "sources": [
+        "x:2127187110562045988"
+      ]
+    },
+    {
+      "handle": "07th_official",
+      "category": "brand",
+      "summary": "转发了オリコンニュース的《海猫鸣泣之时》新作动画制作决定消息",
+      "via": [],
+      "sources": [
+        "x:2127326783154581575"
+      ]
+    },
+    {
+      "handle": "kobaggio",
+      "category": "creator",
+      "summary": "转发了久住太陽的赛马娘外传24卷12月17日发售消息",
+      "via": [],
+      "sources": [
+        "x:2127273374481285437"
+      ]
+    },
+    {
+      "handle": "akibablog",
+      "category": "info",
+      "summary": "转发了ちかりこっぴー的下班后去秋叶原看ちかりこ的记录",
+      "via": [],
+      "sources": [
+        "x:2127335404298969346"
+      ]
+    },
+    {
+      "handle": "asou_ei",
+      "category": "creator",
+      "summary": "转发了米澤穂信的《本と鍵の季節》游戏化2027年1月28日发售消息",
+      "via": [],
+      "sources": [
+        "x:2127376243712758222"
+      ]
+    },
+    {
+      "handle": "overflow_staff",
+      "category": "brand",
+      "summary": "转发了シン的吐槽伊藤诚抱枕封面没人买的发言",
+      "via": [],
+      "sources": [
+        "x:2127350087265464704"
+      ]
+    },
+    {
+      "handle": "purple_ishikawa",
+      "category": "creator",
+      "summary": "转发了ユウ＝ヤマナミ的《明日の君と逢うために》发售19周年纪念",
+      "via": [],
+      "sources": [
+        "x:2127058753602142292"
+      ]
+    },
+    {
+      "handle": "sca_di",
+      "category": "creator",
+      "summary": "转发了ユウ＝ヤマナミ的《二重影》发售26周年纪念",
+      "via": [],
+      "sources": [
+        "x:2127057495650603229"
+      ]
+    },
+    {
+      "handle": "sukerasparo",
+      "category": "creator",
+      "summary": "转发了えむ的百合年末企划日程公布消息",
+      "via": [],
+      "sources": [
+        "x:2127236180739543534"
+      ]
+    },
+    {
+      "handle": "alice_net_pc",
+      "category": "brand",
+      "summary": "转发了けいゴリ的在AliceNet取预约游戏发现展示板更换",
+      "via": [],
+      "sources": [
+        "x:2127335438189035867"
+      ]
+    },
+    {
+      "handle": "project_citrus",
+      "category": "brand",
+      "summary": "转发了西又葵的早晨朝霞和猫咪分享",
+      "via": [],
+      "sources": [
+        "x:2127176532909293711"
+      ]
+    },
+    {
+      "handle": "natsume3611",
+      "category": "creator",
+      "summary": "转发了歩サラ的《アンスリウム》包装精美并称会玩体验版",
+      "via": [],
+      "sources": [
+        "x:2127259279061352610"
+      ]
+    },
+    {
+      "handle": "fgremake",
+      "category": "brand",
+      "summary": "转发了夜勤病棟オンライン -New Operation-公式的明日开院倒计时消息",
+      "via": [],
+      "sources": [
+        "x:2127236187345854968"
+      ]
+    },
+    {
+      "handle": "_asanoha",
+      "category": "creator",
+      "summary": "转发了睦月にゃふ的《ステラソラ》魔王插画",
+      "via": [],
+      "sources": [
+        "x:2127326785750593973"
+      ]
+    },
+    {
+      "handle": "ryunoon",
+      "category": "creator",
+      "summary": "转发了あざらしそふと的《アマカノ3》店铺特典页面公开、均为复刻版",
+      "via": [],
+      "sources": [
+        "x:2127296570303672766"
+      ]
+    },
+    {
+      "handle": "himawariamami",
+      "category": "creator",
+      "summary": "转发了比村奇石的《月曜日のたわわ》第615话",
+      "via": [],
+      "sources": [
+        "x:2127177568185188750"
+      ]
+    },
+    {
+      "handle": "morisakiryout",
+      "category": "creator",
+      "summary": "转发了オリコンニュース的荒木飞吕彦登台及JOJO大阪店12月4日开业消息",
+      "via": [],
+      "sources": [
+        "x:2127284382784483598"
+      ]
+    },
+    {
+      "handle": "tatsuki_shiraya",
+      "category": "creator",
+      "summary": "转发了tonework's的《星織ユメミライ》瀬川夏希生日祝福",
+      "via": [],
+      "sources": [
+        "x:2127054981081526611"
+      ]
+    },
+    {
+      "handle": "sagaplanets",
+      "category": "brand",
+      "summary": "转发了Noy的台北快闪店购物及三上ミカ展参观记录",
+      "via": [],
+      "sources": [
+        "x:2127329146888220991"
+      ]
+    }
+  ],
+  "provenance": {
+    "generator": "gplus/1",
+    "prompt_version": 3,
+    "cache_key": "gplus:2026-11-30:chunked",
+    "generated_at": "2026-11-30T16:46:16Z"
+  }
+}
