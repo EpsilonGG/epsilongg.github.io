@@ -174,12 +174,10 @@ class AttachIsolationTests(unittest.TestCase):
         self.assertEqual(set(payload["bilibili_refs"]), {"bilibili:1"})
 
     def test_expired_sale_is_dropped_but_active_sale_stays(self):
-        class FakeDate(date):
-            @classmethod
-            def today(cls) -> "FakeDate":
-                return cls(2026, 11, 21)
-
-        with mock.patch.object(bili, "date", FakeDate):
+        # attach() 的「今天」来自 config.jst_today()，不是 date.today()。
+        # 2026-12-01 发现：原先只替换 bili.date，真实日期越过 11-30 后
+        # 两条促销都被判过期，测试变成随日历失效的假阴性；改成替换实际入口。
+        with mock.patch.object(bili, "jst_today", lambda: date(2026, 11, 21)):
             payload = self._attached([
                 _record("bilibili:1", "促销 11月1日まで，限定特卖"),
                 _record("bilibili:2", "促销 11月30日まで，限定特卖"),
