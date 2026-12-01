@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-01T05:55:19.139Z",
+  "generatedAt": "2026-12-01T09:16:41.225Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -5116,6 +5116,365 @@
           "w": 1200,
           "src": "/images/blog/fanbox-konomi-oshieteko/13-1200.webp",
           "bytes": 51366
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/01.jpg": {
+      "w": 1200,
+      "h": 1619,
+      "bytes": 159979,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/01-600.webp",
+          "bytes": 38790
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/01-1200.webp",
+          "bytes": 93994
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/02.jpg": {
+      "w": 1000,
+      "h": 535,
+      "bytes": 15840,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/02-600.webp",
+          "bytes": 5586
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/02-1000.webp",
+          "bytes": 10690
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/03.jpg": {
+      "w": 500,
+      "h": 419,
+      "bytes": 22713,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/03-500.webp",
+          "bytes": 15522
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/04.jpg": {
+      "w": 1200,
+      "h": 1225,
+      "bytes": 117090,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/04-600.webp",
+          "bytes": 28010
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/04-1200.webp",
+          "bytes": 74966
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/05.jpg": {
+      "w": 1200,
+      "h": 1306,
+      "bytes": 268219,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/05-600.webp",
+          "bytes": 78044
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/05-1200.webp",
+          "bytes": 211630
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/06.jpg": {
+      "w": 1200,
+      "h": 1105,
+      "bytes": 115059,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/06-600.webp",
+          "bytes": 32614
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/06-1200.webp",
+          "bytes": 64240
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/07.jpg": {
+      "w": 1200,
+      "h": 1084,
+      "bytes": 71852,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/07-600.webp",
+          "bytes": 18020
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/07-1200.webp",
+          "bytes": 42516
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/08.jpg": {
+      "w": 1200,
+      "h": 1220,
+      "bytes": 254704,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/08-600.webp",
+          "bytes": 70412
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/08-1200.webp",
+          "bytes": 197646
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/09.jpg": {
+      "w": 1200,
+      "h": 1041,
+      "bytes": 201730,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/09-600.webp",
+          "bytes": 61258
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/09-1200.webp",
+          "bytes": 152942
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/10.jpg": {
+      "w": 1200,
+      "h": 887,
+      "bytes": 87057,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/10-600.webp",
+          "bytes": 24792
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/10-1200.webp",
+          "bytes": 53732
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/11.jpg": {
+      "w": 1200,
+      "h": 790,
+      "bytes": 150528,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/11-600.webp",
+          "bytes": 41676
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/11-1200.webp",
+          "bytes": 105774
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/12.jpg": {
+      "w": 1040,
+      "h": 1242,
+      "bytes": 242104,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/12-600.webp",
+          "bytes": 83626
+        },
+        {
+          "w": 1040,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/12-1040.webp",
+          "bytes": 196636
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/13.jpg": {
+      "w": 1040,
+      "h": 1242,
+      "bytes": 249315,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/13-600.webp",
+          "bytes": 86088
+        },
+        {
+          "w": 1040,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/13-1040.webp",
+          "bytes": 206610
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/14.jpg": {
+      "w": 1200,
+      "h": 982,
+      "bytes": 153481,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/14-600.webp",
+          "bytes": 33414
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/14-1200.webp",
+          "bytes": 95698
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/15.jpg": {
+      "w": 500,
+      "h": 619,
+      "bytes": 60885,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/15-500.webp",
+          "bytes": 46102
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/16.jpg": {
+      "w": 1200,
+      "h": 1190,
+      "bytes": 188409,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/16-600.webp",
+          "bytes": 54214
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/16-1200.webp",
+          "bytes": 126516
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/17.jpg": {
+      "w": 500,
+      "h": 450,
+      "bytes": 35084,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/17-500.webp",
+          "bytes": 24666
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/18.jpg": {
+      "w": 1200,
+      "h": 771,
+      "bytes": 162247,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/18-600.webp",
+          "bytes": 41352
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/18-1200.webp",
+          "bytes": 116182
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/19.jpg": {
+      "w": 1200,
+      "h": 599,
+      "bytes": 46945,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/19-600.webp",
+          "bytes": 10146
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/19-1200.webp",
+          "bytes": 23124
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/20.jpg": {
+      "w": 1200,
+      "h": 1280,
+      "bytes": 157042,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/20-600.webp",
+          "bytes": 43030
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/20-1200.webp",
+          "bytes": 115682
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/21.jpg": {
+      "w": 1200,
+      "h": 591,
+      "bytes": 17150,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/21-600.webp",
+          "bytes": 2806
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/21-1200.webp",
+          "bytes": 6842
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-pen-and-lines/22.jpg": {
+      "w": 1200,
+      "h": 591,
+      "bytes": 16947,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/22-600.webp",
+          "bytes": 2836
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-pen-and-lines/22-1200.webp",
+          "bytes": 7110
         }
       ]
     },
