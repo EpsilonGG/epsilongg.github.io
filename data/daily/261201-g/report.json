@@ -1,0 +1,818 @@
+{
+  "schema_version": 1,
+  "issue": {
+    "id": "261201-g",
+    "published_at": "2026-12-02T01:24:02.198098+09:00",
+    "window": {
+      "start": "2026-12-01T00:00:00+09:00",
+      "end": "2026-12-02T00:00:00+09:00"
+    },
+    "status": "confirmed",
+    "confirmed_at": "2026-12-01T16:38:46+00:00"
+  },
+  "counts": {
+    "items": 290,
+    "accounts": 60,
+    "late": 48,
+    "skipped_duplicate": 7
+  },
+  "description": "INDIE Live Expo公开多款新作，『魔法少女ノ因習村』定档明年4月27日。",
+  "highlights": [
+    {
+      "text": "エンターグラム转发了本阿弥あずさ的消息，内容是『あじゅ～るメモリア』开场影片公开，采用其首支原创歌曲，预定2027年2月25日在Switch、PC发售",
+      "sources": [
+        "x:2127651515817132050"
+      ]
+    },
+    {
+      "text": "SMEE／スミー最新作『ワンナイトアフター』在PC游戏店铺好评发售中，FANZA GAMES提供下载版",
+      "sources": [
+        "x:2127726909324771653"
+      ]
+    },
+    {
+      "text": "ANIM／アニム「きつ×みこ」装盘完成，原画师『紅葉-K』与『bbsacon』绘制纪念插图，产品网站公开纪念语音",
+      "sources": [
+        "x:2127593414887965134"
+      ]
+    },
+    {
+      "text": "DESSERT Soft转发了他人的消息，内容是2026年11月期ブックメイト全店铺与通贩美少女PC游戏排行榜，上榜有SMEE、アトリエかぐや Honky-Tonk Pumpkin、エウシュリー、DESSERT Soft、Triangle、BISHOP",
+      "sources": [
+        "x:2127676427701248249"
+      ]
+    },
+    {
+      "text": "KISS更正众筹返礼品中漏列的『麗らか』赞助者活动，补上下载并致歉",
+      "sources": [
+        "x:2127608877843964050",
+        "x:2127608879731384715"
+      ]
+    },
+    {
+      "text": "ユニゾンシフト公开『小日向柚月も初夜したいっ！』新角色梅小路 千鶴，由有賀桃配音。",
+      "sources": [
+        "x:2127697870346387786"
+      ]
+    },
+    {
+      "text": "ぱれっと转发了他人的消息，内容是『9-nine- Ruler's Crown』結城希亜 1/6比例手办抽奖，转发数达1000与2000各追加1体，报名至12月28日23:59。",
+      "sources": [
+        "x:2127693724369207603"
+      ]
+    },
+    {
+      "text": "INDIE Live Expo公布大赏『Titanium Court』，并提及にゃるら新作、NOVECT新作续报与『魔法少女ノ因習村』发售日及Steam促销。",
+      "sources": [
+        "x:2127763517449392394"
+      ]
+    },
+    {
+      "text": "『魔法少女ノ因習村』Steam版与PC版定档2027年4月27日，剧本有祁答院慎参与。",
+      "sources": [
+        "x:2127759933404033266",
+        "x:2127759253477970101",
+        "x:2127759270053621915"
+      ]
+    },
+    {
+      "text": "『MoonHack（ムーンハック）』发售时期定为2027年夏，并公开了可听多首乐曲的新PV。",
+      "sources": [
+        "x:2127754054122320021",
+        "x:2127753941102256510"
+      ]
+    },
+    {
+      "text": "FuRyu发表ASTERCORD，由前Nitroplus编剧Haganeya Jin执笔，预定登陆Steam。",
+      "sources": [
+        "x:2127740989959746035"
+      ]
+    },
+    {
+      "text": "Project Code M正式定名Killuminate，出自The House in Fata Morgana创作者，预定2027年秋发售。",
+      "sources": [
+        "x:2127747816311128231"
+      ]
+    },
+    {
+      "text": "HazeDenki与Good Smile Company发表Holy_Denpa_Girl.cult，nyalra编剧、NEKO WORKs本地化，预定2028年在Steam发售。",
+      "sources": [
+        "x:2127749275241136628"
+      ]
+    },
+    {
+      "text": "まさん masanlive 转发了他人的消息，内容是イハナシの魔女累计销量突破5万本，并预告连续三天发布纪念插画。",
+      "sources": [
+        "x:2127601077210042794"
+      ]
+    },
+    {
+      "text": "萌えゲーアワード／萌えゲー.net开放2026年11月期月间奖投票，对象为11月1日至30日发售的作品，投票至12月31日，每日一次。",
+      "sources": [
+        "x:2127666898620100930"
+      ]
+    }
+  ],
+  "insights": [],
+  "interactions": [
+    {
+      "text": "HOOKSOFT转发了SMEE／スミー的消息，内容是为「ワンナイトアフター」发售举办联动，12月4日至20日举行",
+      "sources": [
+        "x:2127689409130836033"
+      ]
+    },
+    {
+      "text": "Citrus引用了Navel的消息，称つり乙15th 2027福箱已所剩不多，自己将绘制其中3张亲笔色纸。",
+      "sources": [
+        "x:2127694802347335862"
+      ]
+    }
+  ],
+  "works": [
+    "「きつ×みこ」装盘完成，公开纪念插图与更紗、陽葵、狐狛的纪念语音",
+    "エンターグラム转发了本阿弥あずさ的消息，内容是『あじゅ～るメモリア』预定2027年2月25日在Switch、PC发售",
+    "SMEE／スミー最新作『ワンナイトアフター』在PC游戏店铺好评发售中，FANZA GAMES上线下载版",
+    "『カノジョの妹のあざと誘惑～純愛なんてゴミですよ先輩♡』好评发售中，公布女主角葉月 茜音（CV 飴川紫乃）。",
+    "BL游戏『水都は薄明』在らぶカル与Booth开放下载销售。",
+    "2027年『月に寄りそう乙女の作法』15th限定福箱开放预约，12月22日截止。",
+    "『ライムライト・レモネードジャム』抱き枕カバー第5弹「礫川美玖抱き枕カバー」开放预约，12月31日截止。",
+    "『魔法少女ノ因習村』：Steam版与PC版定档2027年4月27日。",
+    "『レールボーン』：预定2027年春在Steam发售。",
+    "『MoonHack（ムーンハック）』：发售时期定为2027年夏。",
+    "Killuminate：正式定名，预定2027年秋发售。",
+    "Holy_Denpa_Girl.cult：新作发表，预定2028年发售。",
+    "『#クダンノフォークロア』：Nintendo Switch版好评发售中。"
+  ],
+  "categories": [],
+  "accounts": [
+    "Moepedia_net",
+    "silkysplus",
+    "kiss_staff",
+    "chaos_R_public",
+    "debonosu",
+    "zion_staff",
+    "sengoku_kh",
+    "HOOKSOFT",
+    "crowd_anim",
+    "VALKYRIA_info",
+    "escude1998",
+    "purple_NewWork",
+    "smee_official",
+    "entergram_info",
+    "Amuse_kenzen",
+    "POISON_NEW1992",
+    "dessertsoft_tw",
+    "lumpofsuger",
+    "u_me_soft",
+    "hamham_soft",
+    "FANDC_Staff",
+    "eushully_info",
+    "Amuse_sub",
+    "stealcatAC",
+    "luneman_etc",
+    "sprite_fairys",
+    "madostaff",
+    "project_navel",
+    "info_9_nine_",
+    "yuzusoft",
+    "jitaku_st",
+    "AQUAPLUS_JP",
+    "project_citrus",
+    "holic_works",
+    "irodori_soft",
+    "Muvluv_Official",
+    "unisonshift",
+    "keromakurastaff",
+    "BEEP_SHOP",
+    "Frill_Official",
+    "twit_Gungnir",
+    "Liaison__info",
+    "adahemas",
+    "SukeraSparo",
+    "Overflow_staff",
+    "SYRUP_KOUHOU",
+    "nitroplus_staff",
+    "akaeroCore_en",
+    "youtan0309",
+    "getchucom",
+    "bugbug_info",
+    "AKOUtw",
+    "masanlive",
+    "moeaward",
+    "dengekionline",
+    "4GamerNews",
+    "douzinr18",
+    "erogeAreAlive",
+    "Nooksite",
+    "bili_3546816528255265"
+  ],
+  "people": [
+    {
+      "handle": "Moepedia_net",
+      "category": "",
+      "summary": "发布BugBug十二月新作发售日历，介绍等身大面板预约、絵師100人展新潟篇、玩偶特设页与漫画五折",
+      "via": [],
+      "sources": [
+        "x:2127762137779192236",
+        "x:2127764906703487069",
+        "x:2127770946018967738",
+        "x:2127772208487342176",
+        "x:2127773463112720477"
+      ]
+    },
+    {
+      "handle": "silkysplus",
+      "category": "",
+      "summary": "从Android进行直播，问候进入十二月并请观众多多支持",
+      "via": [],
+      "sources": [
+        "x:2127607993399402642"
+      ]
+    },
+    {
+      "handle": "kiss_staff",
+      "category": "",
+      "summary": "更正众筹返礼品漏列的『麗らか』赞助者活动并补开放下载，另更新「カスタムロマンスシティ3D3」修复说明博客",
+      "via": [],
+      "sources": [
+        "x:2127608877843964050",
+        "x:2127608879731384715",
+        "x:2127736100403945951"
+      ]
+    },
+    {
+      "handle": "chaos_R_public",
+      "category": "",
+      "summary": "转发了CHAOS-R在Ci-en上的消息，内容是「血刻継承クレイドペイン」主题歌「紅蓮の糸」开始配信",
+      "via": [],
+      "sources": [
+        "x:2127431872611492060"
+      ]
+    },
+    {
+      "handle": "debonosu",
+      "category": "",
+      "summary": "公开广播节目「こすずの小部屋」第124回，第125回募集来信截至1月19日",
+      "via": [],
+      "sources": [
+        "x:2127713689289777642",
+        "x:2127714342976274561"
+      ]
+    },
+    {
+      "handle": "zion_staff",
+      "category": "",
+      "summary": "在Ci-en公布十二月付费计划限定的全新绘制【放課後カウンセリングルーム・みつきサンタ】",
+      "via": [],
+      "sources": [
+        "x:2127417457602445797"
+      ]
+    },
+    {
+      "handle": "sengoku_kh",
+      "category": "",
+      "summary": "转发了藤商事的消息，内容是「スマスロ 戦国†恋姫2」举办先行试打会，报名截至12月18日",
+      "via": [],
+      "sources": [
+        "x:2127598861564940653"
+      ]
+    },
+    {
+      "handle": "HOOKSOFT",
+      "category": "",
+      "summary": "转发了SMEE／スミー的消息，内容是为「ワンナイトアフター」发售举办联动，12月4日至20日举行",
+      "via": [],
+      "sources": [
+        "x:2127689409130836033"
+      ]
+    },
+    {
+      "handle": "crowd_anim",
+      "category": "",
+      "summary": "「きつ×みこ」装盘完成，公开纪念插图与更紗、陽葵、狐狛的纪念语音",
+      "via": [],
+      "sources": [
+        "x:2127593414887965134"
+      ]
+    },
+    {
+      "handle": "VALKYRIA_info",
+      "category": "",
+      "summary": "官网恢复访问，在线商店仍需等待；公布『女体狂乱プリンセス inプリズン🏰』活动中奖者",
+      "via": [],
+      "sources": [
+        "x:2127607644974403934",
+        "x:2127608675015725183"
+      ]
+    },
+    {
+      "handle": "escude1998",
+      "category": "",
+      "summary": "『廃村少女［弐］外伝』たかしな浅妃全新绘制的シンジュB2挂画当日截止接单",
+      "via": [],
+      "sources": [
+        "x:2127571888134295676",
+        "x:2127704265267298786"
+      ]
+    },
+    {
+      "handle": "purple_NewWork",
+      "category": "",
+      "summary": "『マガルミナ』30%优惠发售中，企划剧本御影、角色设计原画Go-1，虎瀬がお等配音",
+      "via": [],
+      "sources": [
+        "x:2127704267913863269"
+      ]
+    },
+    {
+      "handle": "smee_official",
+      "category": "",
+      "summary": "最新作『ワンナイトアフター』在PC游戏店铺好评发售中，FANZA GAMES上线下载版",
+      "via": [],
+      "sources": [
+        "x:2127726909324771653"
+      ]
+    },
+    {
+      "handle": "entergram_info",
+      "category": "",
+      "summary": "公开『あじゅ～るメモリア』说明会存档，含本阿弥あずさ的游戏介绍、开场影片初公开与特典介绍",
+      "via": [],
+      "sources": [
+        "x:2127730439091794298"
+      ]
+    },
+    {
+      "handle": "Amuse_kenzen",
+      "category": "",
+      "summary": "问候十二月，并宣布试验性开通官方Discord服务器，汇集游戏最新信息",
+      "via": [],
+      "sources": [
+        "x:2127569105905684747",
+        "x:2127664323308970053"
+      ]
+    },
+    {
+      "handle": "POISON_NEW1992",
+      "category": "",
+      "summary": "在FANZA同人促销中介绍『マリーさん』与『ソフィーさん』，后者由母娘组成强力搭档",
+      "via": [],
+      "sources": [
+        "x:2127749571597983753"
+      ]
+    },
+    {
+      "handle": "dessertsoft_tw",
+      "category": "",
+      "summary": "转发了他人的消息，内容是十一月美少女PC游戏排行榜；另转发霧乃りりか的『どいなかガールズゆーとぴあ』倒计时语音",
+      "via": [],
+      "sources": [
+        "x:2127676427701248249",
+        "x:2127730528149483853"
+      ]
+    },
+    {
+      "handle": "lumpofsuger",
+      "category": "",
+      "summary": "庆祝『学王』角色黛 比奈夕的生日",
+      "via": [],
+      "sources": [
+        "x:2127598582522126359"
+      ]
+    },
+    {
+      "handle": "u_me_soft",
+      "category": "",
+      "summary": "转发了他人的消息，内容是デレマス全新绘制插图「ピュア・ボタニカル」与12月11日起多地贩售周边，以及ときのりこ祝贺漫画",
+      "via": [],
+      "sources": [
+        "x:2127583460638552259",
+        "x:2127775033380806754"
+      ]
+    },
+    {
+      "handle": "hamham_soft",
+      "category": "",
+      "summary": "为最新作『ハイアングル』发售满一月举办转发抽奖，抽一人赠『イラストサイン色紙』，12月14日截止",
+      "via": [],
+      "sources": [
+        "x:2127723993730105769"
+      ]
+    },
+    {
+      "handle": "FANDC_Staff",
+      "category": "",
+      "summary": "为三好育、野乃木星歌庆生，开放『Piaキャロット3』木ノ下貴子、羽瀬川朱美全新绘制等身大立牌预约。",
+      "via": [],
+      "sources": [
+        "x:2127417368704102454",
+        "x:2127599863294767588",
+        "x:2127614444574552494"
+      ]
+    },
+    {
+      "handle": "eushully_info",
+      "category": "",
+      "summary": "仅发了一句表示疑惑的简短动态。",
+      "via": [],
+      "sources": [
+        "x:2127644604094902491"
+      ]
+    },
+    {
+      "handle": "Amuse_sub",
+      "category": "",
+      "summary": "介绍『カノジョの妹のあざと誘惑～純愛なんてゴミですよ先輩♡』好评发售中，公布女主角葉月 茜音与声优飴川紫乃。",
+      "via": [],
+      "sources": [
+        "x:2127677580723765253"
+      ]
+    },
+    {
+      "handle": "stealcatAC",
+      "category": "",
+      "summary": "闲聊称今年已推出カノ妹、达成目标，并提醒加入Discord获取作品与色纸活动信息。",
+      "via": [],
+      "sources": [
+        "x:2127578345533784216",
+        "x:2127657535167746434"
+      ]
+    },
+    {
+      "handle": "luneman_etc",
+      "category": "",
+      "summary": "转发了あんてきぬすっ的消息，内容是犬江しんすけ原作的OVA「お隣の贄」第1卷正在发售。",
+      "via": [],
+      "sources": [
+        "x:2127661720831398090"
+      ]
+    },
+    {
+      "handle": "sprite_fairys",
+      "category": "",
+      "summary": "转发多条『小金井荘と金色の揚羽蝶』相关消息，含读者通关感想、主题曲自翻唱视频与角色挂画发售通知。",
+      "via": [],
+      "sources": [
+        "x:2127439349025484830",
+        "x:2127704103480688777",
+        "x:2127738923401261066"
+      ]
+    },
+    {
+      "handle": "madostaff",
+      "category": "",
+      "summary": "转发多条为錦あすみ庆生的消息与贺图。",
+      "via": [],
+      "sources": [
+        "x:2127417379894566955",
+        "x:2127420605180117284"
+      ]
+    },
+    {
+      "handle": "project_navel",
+      "category": "",
+      "summary": "开放2027年『月に寄りそう乙女の作法』15th限定福箱预约，含鈴平ひろ与西又葵亲笔色纸抽选。",
+      "via": [],
+      "sources": [
+        "x:2127424609561755868"
+      ]
+    },
+    {
+      "handle": "info_9_nine_",
+      "category": "",
+      "summary": "为『9-nine-』女主角結城希亜庆生，征集生日祝福。",
+      "via": [],
+      "sources": [
+        "x:2127598608040280249"
+      ]
+    },
+    {
+      "handle": "yuzusoft",
+      "category": "",
+      "summary": "开放『ライムライト・レモネードジャム』抱き枕カバー第5弹「礫川美玖抱き枕カバー」预约，12月31日截止。",
+      "via": [],
+      "sources": [
+        "x:2127689174421516671"
+      ]
+    },
+    {
+      "handle": "jitaku_st",
+      "category": "",
+      "summary": "计划为ギャルフェス制作亚克力手办与关键视觉彩色屏风。",
+      "via": [],
+      "sources": [
+        "x:2127661679521698292"
+      ]
+    },
+    {
+      "handle": "AQUAPLUS_JP",
+      "category": "",
+      "summary": "为ToHeart2角色笹森花梨庆生。",
+      "via": [],
+      "sources": [
+        "x:2127417374987235800"
+      ]
+    },
+    {
+      "handle": "project_citrus",
+      "category": "",
+      "summary": "引用了Navel的消息，称つり乙15th福箱已所剩不多，自己将绘制其中3张亲笔色纸。",
+      "via": [],
+      "sources": [
+        "x:2127694802347335862"
+      ]
+    },
+    {
+      "handle": "holic_works",
+      "category": "",
+      "summary": "宣布BL游戏『水都は薄明』在らぶカル与Booth开放下载销售。",
+      "via": [],
+      "sources": [
+        "x:2127689162115752337"
+      ]
+    },
+    {
+      "handle": "irodori_soft",
+      "category": "",
+      "summary": "在Ci-en重新发布了IRODORI广播第二十回后篇。",
+      "via": [],
+      "sources": [
+        "x:2127417424874246248"
+      ]
+    },
+    {
+      "handle": "Muvluv_Official",
+      "category": "",
+      "summary": "提醒12月到来并称Steam促销正在进行。",
+      "via": [],
+      "sources": [
+        "x:2127704287690272960"
+      ]
+    },
+    {
+      "handle": "unisonshift",
+      "category": "",
+      "summary": "介绍『小日向柚月も初夜したいっ！』角色梅小路 千鶴（CV 有賀桃），旅馆老板娘。",
+      "via": [],
+      "sources": [
+        "x:2127697870346387786"
+      ]
+    },
+    {
+      "handle": "keromakurastaff",
+      "category": "",
+      "summary": "转发了他人的消息，内容是サクラノ刻推出两款真皮多用途钱包『向日葵とツバメ』与『本間心鈴』。",
+      "via": [],
+      "sources": [
+        "x:2127591013283729892"
+      ]
+    },
+    {
+      "handle": "BEEP_SHOP",
+      "category": "",
+      "summary": "记录主机维修日常，并预告C109新刊《ファミリーコンピュータ 修理マニュアル》第22作。",
+      "via": [],
+      "sources": [
+        "x:2127689162945974563",
+        "x:2127582688337068191"
+      ]
+    },
+    {
+      "handle": "Frill_Official",
+      "category": "",
+      "summary": "宣布『円交少女 ～陸上部ゆっきーの場合～』漫画总集编冬季促销五折。",
+      "via": [],
+      "sources": [
+        "x:2127629309166973373"
+      ]
+    },
+    {
+      "handle": "twit_Gungnir",
+      "category": "",
+      "summary": "公开附赠黑胶唱片封套内侧与歌词卡封面的全新绘制草稿，限定版预约截止后12月4日中午开放一般销售。",
+      "via": [],
+      "sources": [
+        "x:2127679239579402741"
+      ]
+    },
+    {
+      "handle": "Liaison__info",
+      "category": "",
+      "summary": "天瀬島は色恋ざかり的下载版正在各大配信网站好评发布中。",
+      "via": [],
+      "sources": [
+        "x:2127713703986651332"
+      ]
+    },
+    {
+      "handle": "adahemas",
+      "category": "",
+      "summary": "分享游戏与日常杂谈，提到两个月来一直惦记エイメス，还想买带湿擦功能的扫地机器人。",
+      "via": [],
+      "sources": [
+        "x:2127431705367867742",
+        "x:2127432374279647689",
+        "x:2127660176375533668",
+        "x:2127686967953637800",
+        "x:2127707342380965905",
+        "x:2127708353308877160"
+      ]
+    },
+    {
+      "handle": "SukeraSparo",
+      "category": "",
+      "summary": "向小兎送上生日祝福，并称『#クダンノフォークロア』Nintendo Switch版好评发售中。",
+      "via": [],
+      "sources": [
+        "x:2127750702416154816"
+      ]
+    },
+    {
+      "handle": "Overflow_staff",
+      "category": "",
+      "summary": "宣布スクールデイズ系列与ホワクロ的联动咖啡厅活动即将开始。",
+      "via": [],
+      "sources": [
+        "x:2127732110253604944"
+      ]
+    },
+    {
+      "handle": "SYRUP_KOUHOU",
+      "category": "",
+      "summary": "宣布エンゼルティアーヒロイン新作抱き枕即日起开放预约，且不设一般销售。",
+      "via": [],
+      "sources": [
+        "x:2127689158764450221"
+      ]
+    },
+    {
+      "handle": "nitroplus_staff",
+      "category": "",
+      "summary": "转发了他人的消息，内容涉及舞台问候活动报名开启与刀剣乱舞媒体展开瓦版12月号。",
+      "via": [],
+      "sources": [
+        "x:2127417376664854634",
+        "x:2127598874462499191"
+      ]
+    },
+    {
+      "handle": "akaerocore",
+      "category": "",
+      "summary": "宣传SEVEN DAYS: Strange Locked-Room Life赠送活动，另推广False Myth 2。",
+      "via": [
+        "akaeroCore_en"
+      ],
+      "sources": [
+        "x:2127458294742827033",
+        "x:2127548983245701593",
+        "x:2127669779238637804"
+      ]
+    },
+    {
+      "handle": "youtan0309",
+      "category": "",
+      "summary": "回顾キミの声がきこえる发售20周年、同級生2发售29周年与ランス4.1 ～お薬工場を救え!～发售31周年。",
+      "via": [],
+      "sources": [
+        "x:2127417384638070971",
+        "x:2127418625652936950",
+        "x:2127419882996125704",
+        "x:2127734460099830156"
+      ]
+    },
+    {
+      "handle": "getchucom",
+      "category": "",
+      "summary": "宣布新作手办开放预约，并更新「comicアンスリウム Vol.165 2027年1月号」封面样图。",
+      "via": [],
+      "sources": [
+        "x:2127689805970780348",
+        "x:2127725887185646009"
+      ]
+    },
+    {
+      "handle": "bugbug_info",
+      "category": "",
+      "summary": "关注年末商战，称今年阵容与作品数不如往年，并提示查看12月新作发售日历。",
+      "via": [],
+      "sources": [
+        "x:2127599064170614927"
+      ]
+    },
+    {
+      "handle": "AKOUtw",
+      "category": "",
+      "summary": "杂谈中提及カノン与パウダースノー，聊怀旧景物、想听BSS粉丝感受，还说冲动买的地毯很暖。",
+      "via": [],
+      "sources": [
+        "x:2127723992358490563",
+        "x:2127726114307239958",
+        "x:2127726726491107642",
+        "x:2127729072545714436",
+        "x:2127733740155847013"
+      ]
+    },
+    {
+      "handle": "masanlive",
+      "category": "",
+      "summary": "发了句傍晚散步很舒服的感想。",
+      "via": [],
+      "sources": [
+        "x:2127682535971037231"
+      ]
+    },
+    {
+      "handle": "moeaward",
+      "category": "",
+      "summary": "开放2026年11月期月间奖投票，对象为11月发售作品，投票至12月31日，每日一次。",
+      "via": [],
+      "sources": [
+        "x:2127666898620100930"
+      ]
+    },
+    {
+      "handle": "dengekionline",
+      "category": "",
+      "summary": "报道INDIE Live Expo：『レールボーン』2027年春、『MoonHack（ムーンハック）』2027年夏。",
+      "via": [],
+      "sources": [
+        "x:2127751440538247666",
+        "x:2127754054122320021",
+        "x:2127759167599653212",
+        "x:2127759933404033266",
+        "x:2127763517449392394"
+      ]
+    },
+    {
+      "handle": "4GamerNews",
+      "category": "",
+      "summary": "报道「呪物ちゃん」2027年发售、「魔法少女ノ因習村」2027年4月27日发售与「Ryn -生命の糸-」支持日语。",
+      "via": [],
+      "sources": [
+        "x:2127757149401121261",
+        "x:2127759253477970101",
+        "x:2127761438731304996"
+      ]
+    },
+    {
+      "handle": "douzinr18",
+      "category": "",
+      "summary": "发布FANZA同人新作与先行专卖信息，涉及あいがも堂、かれがれ、Cior等社团，并附折扣。",
+      "via": [],
+      "sources": [
+        "x:2127704394682814864",
+        "x:2127719438762033331",
+        "x:2127734533835665447",
+        "x:2127749610106233192",
+        "x:2127764663912059370"
+      ]
+    },
+    {
+      "handle": "erogeAreAlive",
+      "category": "",
+      "summary": "报道ASTERCORD、Killuminate、Holy_Denpa_Girl.cult等新作发表与发售档期。",
+      "via": [],
+      "sources": [
+        "x:2127740989959746035",
+        "x:2127747816311128231",
+        "x:2127749275241136628",
+        "x:2127753941102256510",
+        "x:2127759270053621915"
+      ]
+    },
+    {
+      "handle": "Nooksite",
+      "category": "",
+      "summary": "Messy Room Princess ~Reform or Ruin H-Simulation~现已发售，附攻略。",
+      "via": [],
+      "sources": [
+        "x:2127568953912225959"
+      ]
+    },
+    {
+      "handle": "bili_3546816528255265",
+      "category": "",
+      "summary": "为第30G部队成员月城最中送上12月1日生日祝福。",
+      "via": [],
+      "sources": [
+        "bilibili:1276517540117348374"
+      ]
+    }
+  ],
+  "provenance": {
+    "generator": "daily",
+    "prompt_version": 12,
+    "cache_key": "answers:1",
+    "generated_at": "2026-12-01T16:28:14+00:00",
+    "versions": {
+      "generator": "daily/apply/2",
+      "prompt_version": 12,
+      "prompt_md_sha256": "sha256:646cdc13038866ea1b07d35da0301c9bfaaed80e85dcf0c13b01d5dbbab675ad",
+      "prompt_json_sha256": "sha256:2e50a3832497e71aa2887d1ed2cdf0a17b5e7190008a833c0efca86b642c78ac",
+      "input_hash": "sha256:80c2c868b440495158a3383342e770814c9258d4045cec7950e13277968a53f7",
+      "generation_schema_sha256": "sha256:961d70753b0a6a97261a85fa087d74dd1db5a35a2a441ad95efcec80300bef3c",
+      "report_schema_sha256": "sha256:55242c94cb0aef78c5b8e45145c3eb77f6cab79ec128d3cab4e6253e968a2f5f",
+      "weekly_rules_sha256": "sha256:cee5737bde1ebb47d1103daae27f8ae69fa6d2b2f13625fee24d4efdb2405bcd"
+    }
+  }
+}
