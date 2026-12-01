@@ -388,8 +388,8 @@
   "people": [
     {
       "handle": "4gamernews",
-      "category": "info",
       "name": "4Gamer",
+      "category": "info",
       "summary": "汇总INDIE Live Expo情报，报道『星のカービィ ワールドビヨンド』定档3月4日及多款新作发表",
       "via": [],
       "sources": [
@@ -407,8 +407,8 @@
     },
     {
       "handle": "famitsu",
-      "category": "info",
       "name": "ファミ通.com",
+      "category": "info",
       "summary": "报道『ハコニワデンキ』本日发售与『カービィ』3月4日配信，并汇总INDIE Live Expo多款新作",
       "via": [],
       "sources": [
@@ -426,8 +426,8 @@
     },
     {
       "handle": "dengekionline",
-      "category": "info",
       "name": "電撃オンライン",
+      "category": "info",
       "summary": "汇总INDIE Live Expo发表，报道『魔法少女ノ因習村』4月27日发售、『アスターコード』等新作与硬件优惠",
       "via": [],
       "sources": [
@@ -445,8 +445,8 @@
     },
     {
       "handle": "moepedia_net",
-      "category": "info",
       "name": "Moepedia",
+      "category": "info",
       "summary": "发布游戏与动漫周边资讯，涉及手游活动、漫画合集折扣、入场特典、新手办与12月新作发售日历",
       "via": [],
       "sources": [
@@ -464,8 +464,8 @@
     },
     {
       "handle": "automatonjapan",
-      "category": "info",
       "name": "AUTOMATON",
+      "category": "info",
       "summary": "报道多款新作发表与发售日，包括『星のカービィ ワールドビヨンド』，并关注钥匙卡与国产引擎免费公开",
       "via": [],
       "sources": [
@@ -483,8 +483,8 @@
     },
     {
       "handle": "akibablog",
-      "category": "info",
       "name": "アキバBlog",
+      "category": "info",
       "summary": "报道GTA6更新与开发细节、老牌网游因非法访问停服、黑五商战、高达商品与NIKKE圣诞装等多领域资讯",
       "via": [],
       "sources": [
@@ -502,8 +502,8 @@
     },
     {
       "handle": "akoutw",
-      "category": "info",
       "name": "AKOU（アミューズクラフト）",
+      "category": "info",
       "summary": "聊暖桌购物、怀旧话题与歌曲，议论X的NSFW判定、游戏分类和FANZA隶属DMM，多次引用他人消息表达看法。",
       "via": [],
       "sources": [
@@ -521,8 +521,8 @@
     },
     {
       "handle": "douzinr18",
-      "category": "info",
       "name": "douzinr18",
+      "category": "info",
       "summary": "推广FANZA同人新作与先行作品，介绍あいがも堂等作品及冬季同人祭、300円游戏促销，并引用FANZA消息评论。",
       "via": [],
       "sources": [
@@ -540,8 +540,8 @@
     },
     {
       "handle": "youtan0309",
-      "category": "info",
       "name": "ユウ＝ヤマナミ",
+      "category": "info",
       "summary": "回顾《キミの声がきこえる》20周年及《ランス4.1》《同級生2》发售日，推荐DMM冬季促销作品，引用多方消息参与活动。",
       "via": [],
       "sources": [
@@ -559,8 +559,8 @@
     },
     {
       "handle": "sin_kou_hyou",
-      "category": "creator",
       "name": "進行豹",
+      "category": "creator",
       "summary": "更新《レヱル・ロマネスク0》连载第26话与《あさひとおにいちゃん2》，宣传まいてつ年末促销，并闲谈用词变迁与打字失误。",
       "via": [],
       "sources": [
@@ -574,8 +574,8 @@
     },
     {
       "handle": "rodorin",
-      "category": "creator",
       "name": "ろど",
+      "category": "creator",
       "summary": "闲聊日常，提到想看电影《100日の嘘》、游戏《ゾンビ屋れい子》与影片RRR，并感叹已进入12月。",
       "via": [],
       "sources": [
@@ -589,8 +589,8 @@
     },
     {
       "handle": "adahemas",
-      "category": "creator",
       "name": "さわやか 鮫肌",
+      "category": "creator",
       "summary": "闲谈想买擦地机器人与鞋磨破皮，感谢グラブルフェス，并聊《エイメス》及《ホラーパート》等游戏玩法。",
       "via": [],
       "sources": [
@@ -604,8 +604,8 @@
     },
     {
       "handle": "urusibara_yuki",
-      "category": "creator",
       "name": "漆原 雪人",
+      "category": "creator",
       "summary": "感叹2026年过得快、12月将至，独自吃もつ鍋，并为次日跑市役所等杂务与东京出差调整写作进度。",
       "via": [],
       "sources": [
@@ -618,8 +618,8 @@
     },
     {
       "handle": "fandc_staff",
-      "category": "brand",
       "name": "F&C／エフアンドシー",
+      "category": "brand",
       "summary": "为三好育、野乃木星歌庆生并发布F&C Video；F&C／エフアンドシー 引用了 F&C／エフアンドシー 的消息，评论说《Piaキャロット3》羽瀬川朱美与木ノ下貴子等身大面板开放预订、原帖附尺寸对比图。",
       "via": [],
       "sources": [
@@ -632,8 +632,8 @@
     },
     {
       "handle": "stealcatac",
-      "category": "brand",
       "name": "スティールキャット",
+      "category": "brand",
       "summary": "感叹12月到来、今年达成推出カノ妹的目标，提醒粉丝加入Discord接收活动信息，并感谢大家的感想反馈。",
       "via": [],
       "sources": [
@@ -646,8 +646,8 @@
     },
     {
       "handle": "erogearealive",
-      "category": "info",
       "name": "ErogeAreAlive",
+      "category": "info",
       "summary": "报道《Magical Girl Taboo Village》定档4月27日、《MoonHack》2027年夏、《Killuminate》2027年秋、《Holy_Denpa_Girl.cult》2028年，并称《CRYMELIGHT》已上Steam。",
       "via": [],
       "sources": [
@@ -660,8 +660,8 @@
     },
     {
       "handle": "koumeren0205",
-      "category": "creator",
       "name": "小梅 蓮",
+      "category": "creator",
       "summary": "感慨死亡游戏让人对角色生出依恋，为フェイス落泪，并称累到写错字都没察觉。",
       "via": [],
       "sources": [
@@ -673,8 +673,8 @@
     },
     {
       "handle": "asou_ei",
-      "category": "creator",
       "name": "浅生 詠",
+      "category": "creator",
       "summary": "浅生 詠 引用了 AUTOMATON 的消息，评论说《恐怖愛好症》刊载并致谢；还更新攻略页、修复跳转错乱，并称赞通关分享按钮。",
       "via": [],
       "sources": [
@@ -686,8 +686,8 @@
     },
     {
       "handle": "itolife",
-      "category": "creator",
       "name": "伊東 ライフ",
+      "category": "creator",
       "summary": "伊東 ライフ 引用了 じゅなろす 的消息，评论问「レンコンは？」；还开播宝可梦迷宫冒险谈，并参与卷心菜菜谱问答提到培根香肠。",
       "via": [],
       "sources": [
@@ -699,8 +699,8 @@
     },
     {
       "handle": "kidukirey",
-      "category": "creator",
       "name": "桐月",
+      "category": "creator",
       "summary": "吐槽《ドラクエ》系列等游戏中的ウィンキー隐藏彩蛋，感慨有人蓄意策划损害；还登记《ステラソラ》本月指名手配并尝试枫火编队。",
       "via": [],
       "sources": [
@@ -712,8 +712,8 @@
     },
     {
       "handle": "mignon",
-      "category": "creator",
       "name": "mignon",
+      "category": "creator",
       "summary": "mignon 引用了 Blair 与 メロンブックス公式 同人速報 的消息，评论晒抱枕图、称已开始稍后通知；另开放《ぬぎおなか3》C109 通贩预约。",
       "via": [],
       "sources": [
@@ -725,8 +725,8 @@
     },
     {
       "handle": "hinanakase",
-      "category": "creator",
       "name": "なかせ ひな",
+      "category": "creator",
       "summary": "提醒天气转冷注意防感冒，开始新作录音，生日翻维基回顾经历，并把收到的回复全部回完。",
       "via": [],
       "sources": [
@@ -738,8 +738,8 @@
     },
     {
       "handle": "beep_shop",
-      "category": "brand",
       "name": "BEEP",
+      "category": "brand",
       "summary": "公开仓库景品机里翻出的《幽☆遊☆白書》垫板，预告 C109 新刊《ファミリーコンピュータ 修理マニュアル》并开放预约，还展示 CDX 维护与 MVS 主板换电池。",
       "via": [],
       "sources": [
@@ -751,8 +751,8 @@
     },
     {
       "handle": "getchucom",
-      "category": "info",
       "name": "Getchu.com（げっちゅ屋）",
+      "category": "info",
       "summary": "更新《まんきつちゅう》单行本、《未必の恋 box》等商品样本图，预告 BugBug 的《遺作リメイク》卷头特集，并开放一款美杜莎族手办预约。",
       "via": [],
       "sources": [
@@ -764,8 +764,8 @@
     },
     {
       "handle": "morisakiryout",
-      "category": "creator",
       "name": "森崎 亮人",
+      "category": "creator",
       "summary": "期待 NW4，聊喜欢的关东煮配料萝卜、鸡蛋、福袋与ちくわぶ，还讨论《水滸お伝》108 个梗够不够用。",
       "via": [],
       "sources": [
@@ -776,8 +776,8 @@
     },
     {
       "handle": "taiga_scenario",
-      "category": "creator",
       "name": "中島 大河",
+      "category": "creator",
       "summary": "今年十次在道口助老人脱困，回顾因リルカ外出和停工的低谷期，还晒出自制圣诞花环。",
       "via": [],
       "sources": [
@@ -788,8 +788,8 @@
     },
     {
       "handle": "kiss_staff",
-      "category": "brand",
       "name": "KISS",
+      "category": "brand",
       "summary": "KISS 引用了 KISS 的消息，评论说返礼品『麗らか』活动漏发；另就《カスタムロマンスシティ3D3》不具合致歉更新并补上下载。",
       "via": [],
       "sources": [
@@ -800,8 +800,8 @@
     },
     {
       "handle": "jitaku_st",
-      "category": "brand",
       "name": "自宅すたじお",
+      "category": "brand",
       "summary": "自宅すたじお 引用了茨城修弥的消息，两次直呼すずたん、可愛いっ；还说ギャルフェス将制作亚克力手办与彩色屏风。",
       "via": [],
       "sources": [
@@ -812,8 +812,8 @@
     },
     {
       "handle": "akaerocore_en",
-      "category": "brand",
       "name": "akaeroCore",
+      "category": "brand",
       "summary": "宣传《False Myth 2》与和友人妹妹Marina同居三周的Steam新作，《SEVEN DAYS》抽奖剩12天。",
       "via": [],
       "sources": [
@@ -824,8 +824,8 @@
     },
     {
       "handle": "randall_kznr",
-      "category": "info",
       "name": "Randall",
+      "category": "info",
       "summary": "Randall 引用了PC Gamer的消息连声惊呼；还感叹fortnite很美，拿Jira调侃周一。",
       "via": [],
       "sources": [
@@ -836,8 +836,8 @@
     },
     {
       "handle": "hasa_ma",
-      "category": "creator",
       "name": "ハサマ",
+      "category": "creator",
       "summary": "想少做社长与事务、多写剧本做角色，并吐槽反复为税金工作、不知何时才能停。",
       "via": [],
       "sources": [
@@ -847,8 +847,8 @@
     },
     {
       "handle": "famishin",
-      "category": "creator",
       "name": "Famishin",
+      "category": "creator",
       "summary": "说最近少发推但一直在认真工作，并感叹进入12月、今年只剩一个月。",
       "via": [],
       "sources": [
@@ -858,8 +858,8 @@
     },
     {
       "handle": "radish2951",
-      "category": "creator",
       "name": "池田 大輝",
+      "category": "creator",
       "summary": "分享文章《生き残るためには》，并说每次消沉后常有好事发生，今晚打算带着低落睡去。",
       "via": [],
       "sources": [
@@ -869,8 +869,8 @@
     },
     {
       "handle": "ka_fumifumi",
-      "category": "creator",
       "name": "かずき ふみ",
+      "category": "creator",
       "summary": "感叹已进入12月，并在カクヨム更新《无自觉风流的幼驯染不会止于两情相悦》第72话尾声1。",
       "via": [],
       "sources": [
@@ -880,8 +880,8 @@
     },
     {
       "handle": "hozakura",
-      "category": "creator",
       "name": "保桜",
+      "category": "creator",
       "summary": "聊7-11的カリッじゅわっサン好吃却难开口点单，又点开《ユニコーンを轢いた》视频被导演名惊到。",
       "via": [],
       "sources": [
@@ -891,8 +891,8 @@
     },
     {
       "handle": "nao_sakura_s",
-      "category": "creator",
       "name": "那桜",
+      "category": "creator",
       "summary": "大喊生蚝最棒，又抱怨喉咙一直不舒服。",
       "via": [],
       "sources": [
@@ -902,8 +902,8 @@
     },
     {
       "handle": "yaegasinan",
-      "category": "creator",
       "name": "八重樫南",
+      "category": "creator",
       "summary": "八重樫南 引用了【公式】シノビNEXUS的消息，祝贺发售；并开放12月交流问答征集，欢迎聊绘画、工作与游戏。",
       "via": [],
       "sources": [
@@ -913,8 +913,8 @@
     },
     {
       "handle": "escude1998",
-      "category": "brand",
       "name": "エスクード",
+      "category": "brand",
       "summary": "两次提醒《廃村少女［弐］外伝》たかしな浅妃绘制的シンジュB2挂画当日截止接单。",
       "via": [],
       "sources": [
@@ -924,8 +924,8 @@
     },
     {
       "handle": "overflow_staff",
-      "category": "brand",
       "name": "オーバーフロー",
+      "category": "brand",
       "summary": "宣布スクールデイズ系列合作咖啡厅活动开幕；引用GOTライセンス事業部的消息，提醒FANZA线上抽奖仅剩最后3天",
       "via": [],
       "sources": [
@@ -935,8 +935,8 @@
     },
     {
       "handle": "debonosu",
-      "category": "brand",
       "name": "でぼの巣製作所",
+      "category": "brand",
       "summary": "为「こすずの小部屋」第125回征集听众来信（截止1月19日），并公开第124回放送，介绍『鏡界上のフラグメント～アマテラス編～』感想",
       "via": [],
       "sources": [
@@ -946,8 +946,8 @@
     },
     {
       "handle": "valkyria_info",
-      "category": "brand",
       "name": "わるきゅ～れ",
+      "category": "brand",
       "summary": "公布『女体狂乱プリンセス inプリズン』活动当选者，并告知官网已恢复访问、在线商店仍需稍候",
       "via": [],
       "sources": [
@@ -957,8 +957,8 @@
     },
     {
       "handle": "bugbug_info",
-      "category": "info",
       "name": "BugBug 編集部",
+      "category": "info",
       "summary": "发布同人志与同人CG集月间销量榜及冬季大促消息，并赠送『すやすや妹ちゃんはまだ反抗期』产品版DL序列号",
       "via": [],
       "sources": [
@@ -968,8 +968,8 @@
     },
     {
       "handle": "moeaward",
-      "category": "info",
       "name": "萌えゲーアワード／萌えゲー.net",
+      "category": "info",
       "summary": "开启萌えゲーアワード2026年11月期月间赏投票（12月1～31日），并介绍FANZA GAMES「ウィンターセール2026」最大98%OFF",
       "via": [],
       "sources": [
@@ -979,8 +979,8 @@
     },
     {
       "handle": "touta_tsubuyaki",
-      "category": "creator",
       "name": "籐太",
+      "category": "creator",
       "summary": "籐太引用了夏目 錦的消息，评论说这是其新连载『異世界タイミー』，以间隙打工为主题的工作系异世界奇幻，感兴趣可一看",
       "via": [],
       "sources": [
@@ -989,8 +989,8 @@
     },
     {
       "handle": "aokyunsan",
-      "category": "creator",
       "name": "あおきゅん",
+      "category": "creator",
       "summary": "发早安问候，表示今天也要加油努力",
       "via": [],
       "sources": [
@@ -999,8 +999,8 @@
     },
     {
       "handle": "umihara_nozomu",
-      "category": "creator",
       "name": "海原 望",
+      "category": "creator",
       "summary": "海原 望引用了『本と鍵の季節』ドラマライクアドベンチャー公式的消息，评论说发售日已定，自己负责推理部分设计与剧本协力，会尽力呈现原作魅力",
       "via": [],
       "sources": [
@@ -1009,8 +1009,8 @@
     },
     {
       "handle": "jinan_sanzan",
-      "category": "creator",
       "name": "三雲 三鳥",
+      "category": "creator",
       "summary": "吐槽都12月了自己还穿半袖过日子",
       "via": [],
       "sources": [
@@ -1019,8 +1019,8 @@
     },
     {
       "handle": "sora_hajime",
-      "category": "creator",
       "name": "空下 元",
+      "category": "creator",
       "summary": "以麻将新手口吻吐槽半庄为何比赛时间翻倍，还说自己查过了不用吐槽",
       "via": [],
       "sources": [
@@ -1029,8 +1029,8 @@
     },
     {
       "handle": "matsuisansan",
-      "category": "creator",
       "name": "まついさん",
+      "category": "creator",
       "summary": "まついさん引用了アニソン日本酒バー 燗これ的消息，评论说想去看看",
       "via": [],
       "sources": [
@@ -1039,8 +1039,8 @@
     },
     {
       "handle": "simizuhatumi",
-      "category": "creator",
       "name": "志水 はつみ",
+      "category": "creator",
       "summary": "说作品里喝红茶咖啡的描写太多，恐怕难以在一天内通关",
       "via": [],
       "sources": [
@@ -1049,8 +1049,8 @@
     },
     {
       "handle": "purple_ishikawa",
-      "category": "creator",
       "name": "石川 泰",
+      "category": "creator",
       "summary": "很高兴公司里有了能一起聊病能探偵的同事",
       "via": [],
       "sources": [
@@ -1059,8 +1059,8 @@
     },
     {
       "handle": "kobaggio",
-      "category": "creator",
       "name": "K.バッジョ",
+      "category": "creator",
       "summary": "说アキちょこ学会新陷阱后还能进一步提速",
       "via": [],
       "sources": [
@@ -1069,8 +1069,8 @@
     },
     {
       "handle": "onowasabi",
-      "category": "creator",
       "name": "緒乃 ワサビ",
+      "category": "creator",
       "summary": "说第一次坐在自己摩托车后座，惊讶于乘坐感很差",
       "via": [],
       "sources": [
@@ -1079,8 +1079,8 @@
     },
     {
       "handle": "kionachi",
-      "category": "creator",
       "name": "木緒なち",
+      "category": "creator",
       "summary": "说今天散步13公里，之前说的20公里只是嘴上说说，身体发软",
       "via": [],
       "sources": [
@@ -1089,8 +1089,8 @@
     },
     {
       "handle": "butch_gen",
-      "category": "creator",
       "name": "虚淵 玄",
+      "category": "creator",
       "summary": "说稍微打磨了驾驶舱，糟得恐怕超过マクロスのリガード，但仍是自己爱的最低混蛋",
       "via": [],
       "sources": [
@@ -1099,8 +1099,8 @@
     },
     {
       "handle": "_morry",
-      "category": "creator",
       "name": "モーリー",
+      "category": "creator",
       "summary": "吐槽预报白天晴却早上下大雨，不开灯屋里太暗没法工作",
       "via": [],
       "sources": [
@@ -1109,8 +1109,8 @@
     },
     {
       "handle": "nakahiro_sw",
-      "category": "creator",
       "name": "なかひろ",
+      "category": "creator",
       "summary": "通关活动后表示想看后续，也在意7囚人（ブルアカ）",
       "via": [],
       "sources": [
@@ -1119,8 +1119,8 @@
     },
     {
       "handle": "hiizumipoi",
-      "category": "creator",
       "name": "樋泉 ぽい",
+      "category": "creator",
       "summary": "谈及歌曲副歌「睨み返せ」的用词之妙，称其精准传达了被世界凝视后的反击感。",
       "via": [],
       "sources": [
@@ -1129,8 +1129,8 @@
     },
     {
       "handle": "hujisakiusa",
-      "category": "creator",
       "name": "藤咲 ウサ／琉花 あか",
+      "category": "creator",
       "summary": "发出12月问候，祝大家年末最后一个月顺利。",
       "via": [],
       "sources": [
@@ -1139,8 +1139,8 @@
     },
     {
       "handle": "nablack",
-      "category": "creator",
       "name": "NABLACK",
+      "category": "creator",
       "summary": "惊讶地提到自己的全球排名到了689位。",
       "via": [],
       "sources": [
@@ -1149,8 +1149,8 @@
     },
     {
       "handle": "aoi_nishimata",
-      "category": "creator",
       "name": "西又葵",
+      "category": "creator",
       "summary": "发12月早安问候，分享爱猫「杰拉」在身旁酣睡的视频。",
       "via": [],
       "sources": [
@@ -1159,8 +1159,8 @@
     },
     {
       "handle": "yamanta_15",
-      "category": "creator",
       "name": "yaman**",
+      "category": "creator",
       "summary": "吐槽晚上10点就寝果然不太好。",
       "via": [],
       "sources": [
@@ -1169,8 +1169,8 @@
     },
     {
       "handle": "kilacco",
-      "category": "creator",
       "name": "狗神煌",
+      "category": "creator",
       "summary": "感谢大家使用pixivFANBOX通信贩，发布第286篇附追记的报告。",
       "via": [],
       "sources": [
@@ -1179,8 +1179,8 @@
     },
     {
       "handle": "tsumaranai",
-      "category": "creator",
       "name": "夏彦",
+      "category": "creator",
       "summary": "兴奋地喊出「キルミネイト！」。",
       "via": [],
       "sources": [
@@ -1189,8 +1189,8 @@
     },
     {
       "handle": "shiro_youduki",
-      "category": "creator",
       "name": "ようづき",
+      "category": "creator",
       "summary": "表示不参加冬Comiket，但考虑推出平时在Comiket绝不会做的东西。",
       "via": [],
       "sources": [
@@ -1199,8 +1199,8 @@
     },
     {
       "handle": "riko0202",
-      "category": "creator",
       "name": "梱枝りこ",
+      "category": "creator",
       "summary": "收到《冰剣の魔術師が世界を統べる10》样书，宣布明日发售、动画第二季播出中。",
       "via": [],
       "sources": [
@@ -1209,8 +1209,8 @@
     },
     {
       "handle": "poison_new1992",
-      "category": "brand",
       "name": "POISON",
+      "category": "brand",
       "summary": "介绍FANZA同人促销中的《マリーさん》与《ソフィーさん》，主打母女搭档玩法。",
       "via": [],
       "sources": [
@@ -1219,8 +1219,8 @@
     },
     {
       "handle": "smee_official",
-      "category": "brand",
       "name": "SMEE／スミー",
+      "category": "brand",
       "summary": "宣布新作《ワンナイトアフター》各店发售中，FANZA GAMES下载版同步配信。",
       "via": [],
       "sources": [
@@ -1229,8 +1229,8 @@
     },
     {
       "handle": "silkysplus",
-      "category": "brand",
       "name": "シルキーズプラス",
+      "category": "brand",
       "summary": "从Android进行直播，并送上12月问候。",
       "via": [],
       "sources": [
@@ -1239,8 +1239,8 @@
     },
     {
       "handle": "amuse_kenzen",
-      "category": "brand",
       "name": "AMUSE CRAFT EROTICA",
+      "category": "brand",
       "summary": "宣布试验性开设官方Discord服务器，汇总各品牌最新信息。",
       "via": [],
       "sources": [
@@ -1249,8 +1249,8 @@
     },
     {
       "handle": "sprite_fairys",
-      "category": "brand",
       "name": "sprite",
+      "category": "brand",
       "summary": "宣布《小金井荘と金色の揚羽蝶》揚羽、楓、波瑠挂画发售。",
       "via": [],
       "sources": [
@@ -1259,8 +1259,8 @@
     },
     {
       "handle": "amuse_sub",
-      "category": "brand",
       "name": "エレクトリップ",
+      "category": "brand",
       "summary": "介绍《カノジョの妹のあざと誘惑》女主角葉月茜音，CV为飴川紫乃。",
       "via": [],
       "sources": [
@@ -1269,8 +1269,8 @@
     },
     {
       "handle": "sukerasparo",
-      "category": "brand",
       "name": "SukeraSomero",
+      "category": "brand",
       "summary": "庆祝小兔生日，并宣布《クダンノフォークロア》Switch版发售中。",
       "via": [],
       "sources": [
@@ -1279,8 +1279,8 @@
     },
     {
       "handle": "muvluv_official",
-      "category": "brand",
       "name": "aNTIQ",
+      "category": "brand",
       "summary": "送上12月问候并提醒保暖，告知《マブラヴ》Steam促销进行中。",
       "via": [],
       "sources": [
@@ -1289,8 +1289,8 @@
     },
     {
       "handle": "unisonshift",
-      "category": "brand",
       "name": "ユニゾンシフト",
+      "category": "brand",
       "summary": "介绍《小日向柚月も初夜したいっ！》角色梅小路千鶴，CV为有賀桃。",
       "via": [],
       "sources": [
@@ -1299,8 +1299,8 @@
     },
     {
       "handle": "purple_newwork",
-      "category": "brand",
       "name": "Purple software／パープルソフトウェア",
+      "category": "brand",
       "summary": "宣布《マガルミナ》30%折扣发售中，介绍企划御影、原画Go-1及声优阵容。",
       "via": [],
       "sources": [
@@ -1309,8 +1309,8 @@
     },
     {
       "handle": "yuzusoft",
-      "category": "brand",
       "name": "ゆずソフト",
+      "category": "brand",
       "summary": "宣布《ライムライト・レモネードジャム》礫川美玖抱枕套开始预约，12月31日截止。",
       "via": [],
       "sources": [
@@ -1319,8 +1319,8 @@
     },
     {
       "handle": "liaison__info",
-      "category": "brand",
       "name": "Liaison",
+      "category": "brand",
       "summary": "宣布《天瀬島は色恋ざかり》下载版在各配信网站好评上线。",
       "via": [],
       "sources": [
@@ -1329,8 +1329,8 @@
     },
     {
       "handle": "aquaplus_jp",
-      "category": "brand",
       "name": "AQUAPLUS／アクアプラス",
+      "category": "brand",
       "summary": "为《ToHeart2》角色笹森花梨送上 12 月 1 日生日祝福。",
       "via": [],
       "sources": [
@@ -1339,8 +1339,8 @@
     },
     {
       "handle": "info_9_nine_",
-      "category": "brand",
       "name": "ぱれっと",
+      "category": "brand",
       "summary": "为《9-nine-》女主角結城希亜庆祝 12 月 1 日生日，呼吁大家用标签送上祝福。",
       "via": [],
       "sources": [
@@ -1349,8 +1349,8 @@
     },
     {
       "handle": "twit_gungnir",
-      "category": "brand",
       "name": "Innocent Grey",
+      "category": "brand",
       "summary": "Innocent Grey 引用了 Innocent Grey 的消息，评论说黑胶封套草图完成，4 日开放一般贩售。",
       "via": [],
       "sources": [
@@ -1359,8 +1359,8 @@
     },
     {
       "handle": "holic_works",
-      "category": "brand",
       "name": "HolicWorks",
+      "category": "brand",
       "summary": "宣布 BL 游戏《水都は薄明》在らぶカル与 Booth 开始下载销售。",
       "via": [],
       "sources": [
@@ -1369,8 +1369,8 @@
     },
     {
       "handle": "irodori_soft",
-      "category": "brand",
       "name": "IRODORI",
+      "category": "brand",
       "summary": "在 Ci-en 发布 IRODORI 广播第二十回后篇重播通知。",
       "via": [],
       "sources": [
@@ -1379,8 +1379,8 @@
     },
     {
       "handle": "crowd_anim",
-      "category": "brand",
       "name": "ANIM／アニム",
+      "category": "brand",
       "summary": "宣布《きつ×みこ》完成母带，公开纪念插画与三位角色的纪念语音。",
       "via": [],
       "sources": [
@@ -1389,8 +1389,8 @@
     },
     {
       "handle": "tryset",
-      "category": "brand",
       "name": "TRYSET",
+      "category": "brand",
       "summary": "回顾 12 月到来，预告明年 25 周年与年末阵容，启动年末年初转推活动。",
       "via": [],
       "sources": [
@@ -1399,8 +1399,8 @@
     },
     {
       "handle": "hamham_soft",
-      "category": "brand",
       "name": "はむはむソフト",
+      "category": "brand",
       "summary": "はむはむソフト 引用了 はむはむソフト 的消息，评论说转推活动进行中，《ハイアングル》已在串内，直言希望大家买游戏。",
       "via": [],
       "sources": [
@@ -1409,8 +1409,8 @@
     },
     {
       "handle": "syrup_kouhou",
-      "category": "brand",
       "name": "シロップ",
+      "category": "brand",
       "summary": "宣布エンゼルティアヒロイン新作抱枕今日开放预约，无一般贩售渠道。",
       "via": [],
       "sources": [
@@ -1419,8 +1419,8 @@
     },
     {
       "handle": "eushully_info",
-      "category": "brand",
       "name": "エウシュリー",
+      "category": "brand",
       "summary": "发出一句『……はて？』的简短动态，未透露具体内容。",
       "via": [],
       "sources": [
@@ -1429,8 +1429,8 @@
     },
     {
       "handle": "zion_staff",
-      "category": "brand",
       "name": "ZION",
+      "category": "brand",
       "summary": "在 Ci-en 公布 12 月付费限定新绘图为《放課後カウンセリングルーム・みつきサンタ》。",
       "via": [],
       "sources": [
@@ -1439,8 +1439,8 @@
     },
     {
       "handle": "frill_official",
-      "category": "brand",
       "name": "Frill",
+      "category": "brand",
       "summary": "宣布《円交少女 ～陸上部ゆっきーの場合～》漫画总集编冬季五折促销。",
       "via": [],
       "sources": [
@@ -1449,8 +1449,8 @@
     },
     {
       "handle": "trader_r18",
-      "category": "info",
       "name": "トレーダーＲ一八",
+      "category": "info",
       "summary": "为まどそふと《ハミダシクリエイティブ》角色錦あすみ庆祝 12 月 1 日生日。",
       "via": [],
       "sources": [
@@ -1459,8 +1459,8 @@
     },
     {
       "handle": "kulvario0",
-      "category": "info",
       "name": "Vario",
+      "category": "info",
       "summary": "表示终于等到 Haganeya 的新作，称已经很久没有这样的消息。",
       "via": [],
       "sources": [
@@ -1469,8 +1469,8 @@
     },
     {
       "handle": "masanlive",
-      "category": "info",
       "name": "まさん",
+      "category": "info",
       "summary": "表示傍晚散步也很不错。",
       "via": [],
       "sources": [
@@ -1479,8 +1479,8 @@
     },
     {
       "handle": "nooksite",
-      "category": "info",
       "name": "Nooksite",
+      "category": "info",
       "summary": "介绍 Shiravune 与 CoFUNGames 的《Messy Room Princess》已发售，并附上全结局指南。",
       "via": [],
       "sources": [
@@ -1489,8 +1489,8 @@
     },
     {
       "handle": "melu_mechie",
-      "category": "info",
       "name": "芽留メチエ",
+      "category": "info",
       "summary": "总结 11 月通关的两款游戏，点评《ストレイ・シープと死人の恋 vol.2》恐怖演出与《天獄のヴィネア》。",
       "via": [],
       "sources": [
