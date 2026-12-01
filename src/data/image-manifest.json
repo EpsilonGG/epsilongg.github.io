@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-11-28T11:05:29.674Z",
+  "generatedAt": "2026-12-01T05:55:19.139Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -4910,6 +4910,212 @@
           "w": 1600,
           "src": "/images/blog/famitsu-aniplex-roundtable/hero-1600.webp",
           "bytes": 237116
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-oshieteko/01.jpg": {
+      "w": 1200,
+      "h": 630,
+      "bytes": 81046,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-oshieteko/01-600.webp",
+          "bytes": 23004
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-oshieteko/01-1200.webp",
+          "bytes": 46970
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-oshieteko/02.jpg": {
+      "w": 600,
+      "h": 599,
+      "bytes": 32125,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-oshieteko/02-600.webp",
+          "bytes": 21040
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-oshieteko/03.jpg": {
+      "w": 600,
+      "h": 599,
+      "bytes": 28037,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-oshieteko/03-600.webp",
+          "bytes": 17610
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-oshieteko/04.jpg": {
+      "w": 600,
+      "h": 392,
+      "bytes": 28851,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-oshieteko/04-600.webp",
+          "bytes": 19000
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-oshieteko/05.jpg": {
+      "w": 1200,
+      "h": 1685,
+      "bytes": 135232,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-oshieteko/05-600.webp",
+          "bytes": 33520
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-oshieteko/05-1200.webp",
+          "bytes": 86466
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-oshieteko/06.jpg": {
+      "w": 1000,
+      "h": 1417,
+      "bytes": 135808,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-oshieteko/06-600.webp",
+          "bytes": 48200
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/fanbox-konomi-oshieteko/06-1000.webp",
+          "bytes": 88582
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-oshieteko/07.jpg": {
+      "w": 1200,
+      "h": 930,
+      "bytes": 119358,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-oshieteko/07-600.webp",
+          "bytes": 28466
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-oshieteko/07-1200.webp",
+          "bytes": 73538
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-oshieteko/08.jpg": {
+      "w": 1200,
+      "h": 930,
+      "bytes": 121377,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-oshieteko/08-600.webp",
+          "bytes": 29306
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-oshieteko/08-1200.webp",
+          "bytes": 75192
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-oshieteko/09.jpg": {
+      "w": 1200,
+      "h": 930,
+      "bytes": 124797,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-oshieteko/09-600.webp",
+          "bytes": 31052
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-oshieteko/09-1200.webp",
+          "bytes": 78506
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-oshieteko/10.jpg": {
+      "w": 1200,
+      "h": 930,
+      "bytes": 122092,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-oshieteko/10-600.webp",
+          "bytes": 30480
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-oshieteko/10-1200.webp",
+          "bytes": 76408
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-oshieteko/11.jpg": {
+      "w": 1200,
+      "h": 930,
+      "bytes": 92330,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-oshieteko/11-600.webp",
+          "bytes": 22604
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-oshieteko/11-1200.webp",
+          "bytes": 52462
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-oshieteko/12.jpg": {
+      "w": 1200,
+      "h": 930,
+      "bytes": 115442,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-oshieteko/12-600.webp",
+          "bytes": 30090
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-oshieteko/12-1200.webp",
+          "bytes": 69282
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-oshieteko/13.jpg": {
+      "w": 1200,
+      "h": 930,
+      "bytes": 89382,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-oshieteko/13-600.webp",
+          "bytes": 22216
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-oshieteko/13-1200.webp",
+          "bytes": 51366
         }
       ]
     },
