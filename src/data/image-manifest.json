@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-01T09:16:41.225Z",
+  "generatedAt": "2026-12-01T09:33:04.379Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -5475,6 +5475,144 @@
           "w": 1200,
           "src": "/images/blog/fanbox-konomi-pen-and-lines/22-1200.webp",
           "bytes": 7110
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-reflections/01.jpg": {
+      "w": 1200,
+      "h": 381,
+      "bytes": 18953,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-reflections/01-600.webp",
+          "bytes": 5536
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-reflections/01-1200.webp",
+          "bytes": 10162
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-reflections/02.jpg": {
+      "w": 1200,
+      "h": 1088,
+      "bytes": 81027,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-reflections/02-600.webp",
+          "bytes": 22720
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-reflections/02-1200.webp",
+          "bytes": 41994
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-reflections/03.jpg": {
+      "w": 1200,
+      "h": 691,
+      "bytes": 37837,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-reflections/03-600.webp",
+          "bytes": 10850
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-reflections/03-1200.webp",
+          "bytes": 21822
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-reflections/04.jpg": {
+      "w": 1138,
+      "h": 1020,
+      "bytes": 100171,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-reflections/04-600.webp",
+          "bytes": 29418
+        },
+        {
+          "w": 1138,
+          "src": "/images/blog/fanbox-konomi-reflections/04-1138.webp",
+          "bytes": 68870
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-reflections/05.jpg": {
+      "w": 1200,
+      "h": 794,
+      "bytes": 80392,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-reflections/05-600.webp",
+          "bytes": 22486
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/fanbox-konomi-reflections/05-1200.webp",
+          "bytes": 52690
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-reflections/06.jpg": {
+      "w": 628,
+      "h": 274,
+      "bytes": 12321,
+      "variants": [
+        {
+          "w": 628,
+          "src": "/images/blog/fanbox-konomi-reflections/06-628.webp",
+          "bytes": 9174
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-reflections/07.jpg": {
+      "w": 476,
+      "h": 382,
+      "bytes": 11443,
+      "variants": [
+        {
+          "w": 476,
+          "src": "/images/blog/fanbox-konomi-reflections/07-476.webp",
+          "bytes": 8288
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-reflections/08.jpg": {
+      "w": 958,
+      "h": 822,
+      "bytes": 56203,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-reflections/08-600.webp",
+          "bytes": 23056
+        },
+        {
+          "w": 958,
+          "src": "/images/blog/fanbox-konomi-reflections/08-958.webp",
+          "bytes": 39046
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-reflections/09.jpg": {
+      "w": 316,
+      "h": 400,
+      "bytes": 25064,
+      "variants": [
+        {
+          "w": 316,
+          "src": "/images/blog/fanbox-konomi-reflections/09-316.webp",
+          "bytes": 19380
         }
       ]
     },
