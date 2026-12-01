@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-01T09:33:04.379Z",
+  "generatedAt": "2026-12-01T09:49:58.257Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -4910,6 +4910,127 @@
           "w": 1600,
           "src": "/images/blog/famitsu-aniplex-roundtable/hero-1600.webp",
           "bytes": 237116
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-100-questions/01.jpg": {
+      "w": 495,
+      "h": 700,
+      "bytes": 52849,
+      "variants": [
+        {
+          "w": 495,
+          "src": "/images/blog/fanbox-konomi-100-questions/01-495.webp",
+          "bytes": 39714
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-100-questions/02.jpg": {
+      "w": 800,
+      "h": 556,
+      "bytes": 83146,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-100-questions/02-600.webp",
+          "bytes": 42398
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/fanbox-konomi-100-questions/02-800.webp",
+          "bytes": 66908
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-100-questions/03.jpg": {
+      "w": 500,
+      "h": 689,
+      "bytes": 68489,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/fanbox-konomi-100-questions/03-500.webp",
+          "bytes": 55430
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-100-questions/04.jpg": {
+      "w": 578,
+      "h": 800,
+      "bytes": 91533,
+      "variants": [
+        {
+          "w": 578,
+          "src": "/images/blog/fanbox-konomi-100-questions/04-578.webp",
+          "bytes": 72288
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-100-questions/05.jpg": {
+      "w": 800,
+      "h": 1134,
+      "bytes": 136240,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-100-questions/05-600.webp",
+          "bytes": 66596
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/fanbox-konomi-100-questions/05-800.webp",
+          "bytes": 95614
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-100-questions/06.jpg": {
+      "w": 1000,
+      "h": 607,
+      "bytes": 123640,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-100-questions/06-600.webp",
+          "bytes": 45446
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/fanbox-konomi-100-questions/06-1000.webp",
+          "bytes": 95834
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-100-questions/07.jpg": {
+      "w": 1161,
+      "h": 1000,
+      "bytes": 160523,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-100-questions/07-600.webp",
+          "bytes": 43672
+        },
+        {
+          "w": 1161,
+          "src": "/images/blog/fanbox-konomi-100-questions/07-1161.webp",
+          "bytes": 104938
+        }
+      ]
+    },
+    "/images/blog/fanbox-konomi-100-questions/08.jpg": {
+      "w": 1000,
+      "h": 849,
+      "bytes": 163092,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/fanbox-konomi-100-questions/08-600.webp",
+          "bytes": 56450
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/fanbox-konomi-100-questions/08-1000.webp",
+          "bytes": 117792
         }
       ]
     },
