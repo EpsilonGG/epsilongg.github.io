@@ -34,9 +34,9 @@ Life Science ｜ Vibe Coding ｜ Galgame ｜ Doujin ASMR
 ## 最近更新
 
 <!-- RECENT:START -->
-- [「不只是女主角，连剧情里注定躲不过死亡的 NPC 都有人求一个救赎」美少女 × 克苏鲁模拟经营《黎明门前的吹笛人》开发者访谈【访谈】](https://epsilongg.github.io/blog/gamespark-piper-of-dawn-interview/)
-- [首位可操作星神为什么是「阿哈」？《崩坏：星穹铁道》主策划安承男谈 4.7、老角色强化与《绝区零》联动【访谈】](https://epsilongg.github.io/blog/gamespark-star-rail-aha-interview/)
-- [《蔚蓝档案》日本版更换发行商，到底会变什么？紧急采访统括制作人キム・ヨンハ与 Nexon 事业本部长チェ・ユンソク——本地化与二次创作指引都守住老师熟悉的样子](https://epsilongg.github.io/blog/bluearchive-publisher-change-interview/)
+- [konomi 的 100 个问题 1–30（全 30 问完结版）：鲑鱼干、电脑配置、画法与同人（中文译文）](https://epsilongg.github.io/blog/fanbox-konomi-100-questions/)
+- [Fanbox 两篇：关于 AI 与喜好、报价的事（日中双语）](https://epsilongg.github.io/blog/fanbox-konomi-ai-and-preferences/)
+- [おしえてこ！五篇：日程、设备、线稿、同人起点与分区上色（日中双语）](https://epsilongg.github.io/blog/fanbox-konomi-oshieteko-column/)
 <!-- RECENT:END -->
 
 ---
