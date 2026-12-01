@@ -495,7 +495,7 @@ drafts = draft_export.build(rules)     # ⑧ 正式版 weekly.md / weekly.html
 | 文件 | 作用 |
 | --- | --- |
 | `.github/workflows/deploy.yml` | push 到 main 触发：`npm ci` → `npm run check` → `test:md` → `test:cien` → `build` → `links` → `check:daily` → `check:weekly` → `npm test` → upload `dist` → deploy Pages |
-| `scripts/push_site.py` | 本地唯一推送口：**必须带 `--path`**，否则工作区里几十处未提交的 `README/reports` 改动会被卷进同一个 commit |
+| `scripts/push_site.py` | 本地唯一推送口：**必须带 `--path`**，否则工作区里几十处未提交的 `README/reports` 改动会被卷进同一个 commit；凭据默认读 `.workbuddy-ai/secrets/github_pat.txt`（PAT 需本站 `Contents: read and write`），不要改用裸 `git push` / GCM |
 
 `deploy.yml` 里 `paths-ignore: data/xreader/**` 的意思是「如果**全部**改动都命中这条，就跳过部署」——日报发布同时改了 `data/daily/`，那次照常部署。
 
@@ -542,6 +542,8 @@ python scripts/push_site.py -m "weekly: vol_003" \
 ```
 
 ④ 必须在 ③ 之后：sidecar 回填读本轮 `corpus.json` / `filter-data.json` 取候选，所以「先建一次、回填、再建一次」是固定顺序，不是冗余。
+
+⑧ 之后推送前再确认一次：窗口内每天的日报正本和它引用的 `data/xreader/{voice,galgame,gplus}/<YYYY-MM-DD>.jsonl` 切片都已在 `origin/main`。只推 `data/daily/` 不推切片会让 CI 的 `test_all_real_source_keys_resolve` 失败，`Script tests` 一挂整站不部署，周报页也会 404；缺切片时先让日报流程补推，再推周报。
 
 ---
 
