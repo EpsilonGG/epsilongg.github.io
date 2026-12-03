@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-01T09:49:58.257Z",
+  "generatedAt": "2026-12-03T08:50:14.456Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -9375,6 +9375,116 @@
           "w": 1024,
           "src": "/images/blog/niijima-yu-long-interview/05-1024.webp",
           "bytes": 40120
+        }
+      ]
+    },
+    "/images/blog/nte-cross-platform-optimization/01.jpg": {
+      "w": 1280,
+      "h": 853,
+      "bytes": 81760,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nte-cross-platform-optimization/01-600.webp",
+          "bytes": 17878
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/nte-cross-platform-optimization/01-960.webp",
+          "bytes": 32210
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/nte-cross-platform-optimization/01-1280.webp",
+          "bytes": 46506
+        }
+      ]
+    },
+    "/images/blog/nte-cross-platform-optimization/02.jpg": {
+      "w": 1280,
+      "h": 853,
+      "bytes": 57838,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nte-cross-platform-optimization/02-600.webp",
+          "bytes": 12800
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/nte-cross-platform-optimization/02-960.webp",
+          "bytes": 23148
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/nte-cross-platform-optimization/02-1280.webp",
+          "bytes": 33710
+        }
+      ]
+    },
+    "/images/blog/nte-cross-platform-optimization/03.jpg": {
+      "w": 1280,
+      "h": 853,
+      "bytes": 77843,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nte-cross-platform-optimization/03-600.webp",
+          "bytes": 19972
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/nte-cross-platform-optimization/03-960.webp",
+          "bytes": 36846
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/nte-cross-platform-optimization/03-1280.webp",
+          "bytes": 51608
+        }
+      ]
+    },
+    "/images/blog/nte-cross-platform-optimization/04.jpg": {
+      "w": 1280,
+      "h": 853,
+      "bytes": 77355,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nte-cross-platform-optimization/04-600.webp",
+          "bytes": 17528
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/nte-cross-platform-optimization/04-960.webp",
+          "bytes": 31722
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/nte-cross-platform-optimization/04-1280.webp",
+          "bytes": 44426
+        }
+      ]
+    },
+    "/images/blog/nte-cross-platform-optimization/05.jpg": {
+      "w": 1600,
+      "h": 900,
+      "bytes": 246572,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nte-cross-platform-optimization/05-600.webp",
+          "bytes": 43098
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/nte-cross-platform-optimization/05-960.webp",
+          "bytes": 90282
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/nte-cross-platform-optimization/05-1600.webp",
+          "bytes": 188316
         }
       ]
     },
