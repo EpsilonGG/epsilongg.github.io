@@ -7,3 +7,5 @@
 # 站点 `<html lang="zh-CN">`，Pagefind 会按中文做分词（不是按空格切），
 # 所以「打越钢太郎」这种连写的中文也能搜到。
 site: dist
+exclude_selectors:
+  - ".footnotes"

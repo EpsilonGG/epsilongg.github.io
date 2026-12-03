@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-03T08:50:14.456Z",
+  "generatedAt": "2026-12-03T09:14:28.390Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -8510,6 +8510,130 @@
         }
       ]
     },
+    "/images/blog/lineage-classic-roundtable/01.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 288049,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/lineage-classic-roundtable/01-600.webp",
+          "bytes": 21796
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/lineage-classic-roundtable/01-960.webp",
+          "bytes": 44580
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/lineage-classic-roundtable/01-1600.webp",
+          "bytes": 117836
+        }
+      ]
+    },
+    "/images/blog/lineage-classic-roundtable/02.jpg": {
+      "w": 640,
+      "h": 376,
+      "bytes": 120978,
+      "variants": [
+        {
+          "w": 640,
+          "src": "/images/blog/lineage-classic-roundtable/02-640.webp",
+          "bytes": 100212
+        }
+      ]
+    },
+    "/images/blog/lineage-classic-roundtable/03.jpg": {
+      "w": 640,
+      "h": 480,
+      "bytes": 129847,
+      "variants": [
+        {
+          "w": 640,
+          "src": "/images/blog/lineage-classic-roundtable/03-640.webp",
+          "bytes": 119362
+        }
+      ]
+    },
+    "/images/blog/lineage-classic-roundtable/04.jpg": {
+      "w": 1126,
+      "h": 720,
+      "bytes": 94601,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/lineage-classic-roundtable/04-600.webp",
+          "bytes": 18534
+        },
+        {
+          "w": 1126,
+          "src": "/images/blog/lineage-classic-roundtable/04-1126.webp",
+          "bytes": 39772
+        }
+      ]
+    },
+    "/images/blog/lineage-classic-roundtable/05.jpg": {
+      "w": 1375,
+      "h": 883,
+      "bytes": 369617,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/lineage-classic-roundtable/05-600.webp",
+          "bytes": 72488
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/lineage-classic-roundtable/05-960.webp",
+          "bytes": 154334
+        },
+        {
+          "w": 1375,
+          "src": "/images/blog/lineage-classic-roundtable/05-1375.webp",
+          "bytes": 248412
+        }
+      ]
+    },
+    "/images/blog/lineage-classic-roundtable/06.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 300499,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/lineage-classic-roundtable/06-600.webp",
+          "bytes": 31158
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/lineage-classic-roundtable/06-960.webp",
+          "bytes": 62270
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/lineage-classic-roundtable/06-1600.webp",
+          "bytes": 143478
+        }
+      ]
+    },
+    "/images/blog/lineage-classic-roundtable/07.jpg": {
+      "w": 1116,
+      "h": 606,
+      "bytes": 148406,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/lineage-classic-roundtable/07-600.webp",
+          "bytes": 38334
+        },
+        {
+          "w": 1116,
+          "src": "/images/blog/lineage-classic-roundtable/07-1116.webp",
+          "bytes": 84486
+        }
+      ]
+    },
     "/images/blog/mages-asada-makoto-interview/01.jpg": {
       "w": 670,
       "h": 377,
@@ -8639,6 +8763,132 @@
           "w": 670,
           "src": "/images/blog/mages-asada-makoto-interview/11-670.webp",
           "bytes": 45316
+        }
+      ]
+    },
+    "/images/blog/mahoyo-2012-development-interview/01.jpg": {
+      "w": 365,
+      "h": 500,
+      "bytes": 40913,
+      "variants": [
+        {
+          "w": 365,
+          "src": "/images/blog/mahoyo-2012-development-interview/01-365.webp",
+          "bytes": 19928
+        }
+      ]
+    },
+    "/images/blog/mahoyo-2012-development-interview/02.jpg": {
+      "w": 500,
+      "h": 486,
+      "bytes": 47954,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/mahoyo-2012-development-interview/02-500.webp",
+          "bytes": 23418
+        }
+      ]
+    },
+    "/images/blog/mahoyo-2012-development-interview/03.jpg": {
+      "w": 1024,
+      "h": 576,
+      "bytes": 95512,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/mahoyo-2012-development-interview/03-600.webp",
+          "bytes": 19740
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/mahoyo-2012-development-interview/03-1024.webp",
+          "bytes": 42040
+        }
+      ]
+    },
+    "/images/blog/mahoyo-2012-development-interview/04.jpg": {
+      "w": 1024,
+      "h": 576,
+      "bytes": 122901,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/mahoyo-2012-development-interview/04-600.webp",
+          "bytes": 32396
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/mahoyo-2012-development-interview/04-1024.webp",
+          "bytes": 62740
+        }
+      ]
+    },
+    "/images/blog/mahoyo-2012-development-interview/05.jpg": {
+      "w": 500,
+      "h": 443,
+      "bytes": 41117,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/mahoyo-2012-development-interview/05-500.webp",
+          "bytes": 19274
+        }
+      ]
+    },
+    "/images/blog/mahoyo-2012-development-interview/06.jpg": {
+      "w": 1416,
+      "h": 664,
+      "bytes": 185195,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/mahoyo-2012-development-interview/06-600.webp",
+          "bytes": 22208
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/mahoyo-2012-development-interview/06-960.webp",
+          "bytes": 47356
+        },
+        {
+          "w": 1416,
+          "src": "/images/blog/mahoyo-2012-development-interview/06-1416.webp",
+          "bytes": 92820
+        }
+      ]
+    },
+    "/images/blog/mahoyo-2012-development-interview/07.jpg": {
+      "w": 1600,
+      "h": 944,
+      "bytes": 294368,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/mahoyo-2012-development-interview/07-600.webp",
+          "bytes": 37400
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/mahoyo-2012-development-interview/07-960.webp",
+          "bytes": 73400
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/mahoyo-2012-development-interview/07-1600.webp",
+          "bytes": 145052
+        }
+      ]
+    },
+    "/images/blog/mahoyo-2012-development-interview/08.jpg": {
+      "w": 622,
+      "h": 800,
+      "bytes": 94525,
+      "variants": [
+        {
+          "w": 622,
+          "src": "/images/blog/mahoyo-2012-development-interview/08-622.webp",
+          "bytes": 45770
         }
       ]
     },
