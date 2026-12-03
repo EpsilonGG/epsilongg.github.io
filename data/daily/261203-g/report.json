@@ -1,0 +1,899 @@
+{
+  "schema_version": 1,
+  "issue": {
+    "id": "261203-g",
+    "published_at": "2026-12-04T00:51:59.166631+09:00",
+    "window": {
+      "start": "2026-12-03T00:00:00+09:00",
+      "end": "2026-12-04T00:00:00+09:00"
+    },
+    "status": "confirmed",
+    "confirmed_at": "2026-12-03T16:05:04+00:00"
+  },
+  "counts": {
+    "items": 343,
+    "accounts": 62,
+    "late": 157,
+    "skipped_duplicate": 6
+  },
+  "description": "エンターグラム『コヨリニウム』开放预约，Key新作体验版上线，KISS连续发布更新补丁",
+  "highlights": [
+    {
+      "text": "エンターグラム宣布『コヨリニウム』开始接受预约：博衣こより主演并监修，预定2027年3月25日在Switch与PC发售；全国91家门店摆出等身大立牌，另有抽奖赠送立牌的活动",
+      "sources": [
+        "x:2128323342381801486",
+        "x:2128413942707785749",
+        "x:2128366921624269056"
+      ]
+    },
+    {
+      "text": "Key公开『Summer Pockets Sunnyside Stories』体验版，可先玩3段剧情；游戏预定12月18日发售，这是继装盘完成后首次开放试玩",
+      "sources": [
+        "x:2128432817952760106"
+      ]
+    },
+    {
+      "text": "KISS当天发布『カスタムロマンスシティ3D3』升级补丁ver.1.3.0与ver.1.3.1，并公告第一弹众筹返礼服装『サンシャイン・プロムナードドレス』的数据替换、为造成的混乱致歉",
+      "sources": [
+        "x:2128149865654010336",
+        "x:2128403186939822342",
+        "x:2128460318234005694"
+      ]
+    },
+    {
+      "text": "sprite公开『小金井荘と金色の揚羽蝶』Nintendo Switch体验版，玩家随后转发通关感想，称音乐、画面与故事都很出色",
+      "sources": [
+        "x:2128320633448886302",
+        "x:2128414186464264278",
+        "x:2128428976662364299"
+      ]
+    },
+    {
+      "text": "HOOKSOFT转发了消息，内容是『恋愛、はじめまして』预定2027年3月25日发售，首次公开手机与电脑壁纸及店铺特典；Switch豪华限定版附B2挂毯、亚克力立牌、原声CD与全新录制广播剧CD",
+      "sources": [
+        "x:2128479270293135445"
+      ]
+    },
+    {
+      "text": "F&amp;C／エフアンドシー开放七尾奈留全新绘制的「鳳仙エリス」与たにはらなつき全新绘制的『朝里利奈』等身大立牌预约，聚苯乙烯版35000日元、亚克力版110000日元",
+      "sources": [
+        "x:2128482693365334506",
+        "x:2128482988233286007"
+      ]
+    },
+    {
+      "text": "Moepedia报道BugBug 1月号当日发售，并称エウシュリー『戦女神VERITA』适配最新操作系统后再度发售、复刻ニュームーンフェス34正在进行、電気外祭り2026WINTER即将举办",
+      "sources": [
+        "x:2128480622239003006",
+        "x:2128490689239416983",
+        "x:2128485655336378578",
+        "x:2128488172170408353"
+      ]
+    },
+    {
+      "text": "4Gamer报道Valve游戏电脑Steam Machine已在15家Edion门店上架并可试玩；四人合作火星探索生存ADV「Blind Descent」开始抢先体验；「ワルツとジャム」当日发售",
+      "sources": [
+        "x:2128317173248704737",
+        "x:2128421604455825444",
+        "x:2128427474656834018"
+      ]
+    },
+    {
+      "text": "CRYSTALiA公布とつラバ2026冬季周边12月4日10时开始接单，并在電気外祭り2026冬的拉塞尔展位先行销售钥匙扣、桌垫、臂托与『CRACK≡TRICK!』抱枕套",
+      "sources": [
+        "x:2128430291387638141"
+      ]
+    },
+    {
+      "text": "akaeroCore宣布《SEVEN DAYS 未知的密室生活》正式在Steam发售，并确认参加12月4至6日的2026 G-EIGHT游戏展，与DLsite在HH-05展位合作",
+      "sources": [
+        "x:2128404640253513882",
+        "x:2128459064074231883"
+      ]
+    },
+    {
+      "text": "アリスNET公布12月25日发售的『異世界・巨乳ナースの性処理病棟！』与『ホめられて伸びるＳＲ少女たち２』继续接受预约，分别附夏乃うめ与蒼乃むすび配音角色的全新绘制塑料卡特典",
+      "sources": [
+        "x:2128420662339596682",
+        "x:2128421402068013483"
+      ]
+    },
+    {
+      "text": "エレクトリップ在FANZA GAMES开展辣妹温泉四部曲合辑五折促销，合计67段亲密场景；另公布新品牌スティールキャット以逆NTR为题材制作游戏并开设官方账号",
+      "sources": [
+        "x:2128327865850827043",
+        "x:2128402356366929979"
+      ]
+    },
+    {
+      "text": "Shiravune白舟_官方公布《同级生2 Remake》定档1月27日，B站官方另外发布12月17日发售的《樱之诗》新增Steam成就与免费体验版消息",
+      "sources": [
+        "bilibili:1277415813252382724",
+        "bilibili:1277569031920943121"
+      ]
+    },
+    {
+      "text": "HIKARI-FIELD集中促销国际中文版：《爱上火车-Pure Station-》与《樱之杜†净梦者》均23元、《青空下的约定― Refine》45元、《你的眼眸命中我心头》42元",
+      "sources": [
+        "bilibili:1277414329345376281",
+        "bilibili:1277507100585492483",
+        "bilibili:1277553486267940865",
+        "bilibili:1277599871873843205"
+      ]
+    },
+    {
+      "text": "柚子社official公布《Limelight Lemonade Jam》第五弹抱枕套「礫川美玖抱枕套」开启预订，采用Liketron Rich面料、完全按订单生产，截止12月31日",
+      "sources": [
+        "bilibili:1277509679750053888"
+      ]
+    },
+    {
+      "text": "肉包文化发布BLACK SOULS POP UP STORE周边补货公告，亚克力钥匙扣预计12月6日补货，其余商品（毛绒玩偶除外）活动期间陆续补货",
+      "sources": [
+        "bilibili:1277492504133894145"
+      ]
+    },
+    {
+      "text": "Getchu.com（げっちゅ屋）公布「OVA オタク友達とのセックスは最高に気持ちいい ＃1、＃2」店铺联动购入特典定为あるぷ全新绘制的B2挂毯，并放出样品图",
+      "sources": [
+        "x:2128411898110701845"
+      ]
+    },
+    {
+      "text": "KISS此前公告『カスタムロマンスシティ3D3』剧情模式配信日推迟，当天又接连发布两个升级补丁并更新日程表",
+      "sources": [
+        "x:2128142144796000737",
+        "x:2128406848286163118"
+      ]
+    },
+    {
+      "text": "スティールキャット恢复宣传后公开『カノジョの妹のあざと誘惑～純愛なんてゴミですよ先輩♡』的逆NTR歌牌「か」与「お」，称还有大量未公开的歌牌",
+      "sources": [
+        "x:2128365325532143904",
+        "x:2128418408157102420",
+        "x:2128441615932936208"
+      ]
+    },
+    {
+      "text": "Getchu.com（げっちゅ屋）同日开放三款肉感少女1/6完成品手办预约，分别为石森こはる、ラマジャ・ルル与雪平ちさと",
+      "sources": [
+        "x:2128404409805910303",
+        "x:2128404541603537066",
+        "x:2128404815827112337"
+      ]
+    }
+  ],
+  "insights": [],
+  "interactions": [
+    {
+      "text": "AKOU（アミューズクラフト）转发了消息，称拿到客户许可后当天傍晚公布新工作，并提到了@mitakarin，表示第一次接这类工作很紧张",
+      "sources": [
+        "x:2128329677890863447"
+      ]
+    },
+    {
+      "text": "AKOU（アミューズクラフト）引用pixivFANBOX的消息，提醒使用Mastercard与PayPal支付的支持者检查支付方式，因为针对R-18创作者的PayPal支付已经终止",
+      "sources": [
+        "x:2128336144823984368"
+      ]
+    },
+    {
+      "text": "AKOU（アミューズクラフト）引用lack的消息，称海外卡公司牵着创作者活动走已经够烦，希望不经过国际卡组织的账户直连支付服务继续成长",
+      "sources": [
+        "x:2128394716601569572"
+      ]
+    },
+    {
+      "text": "sprite转发了玩家通关『小金井荘と金色の揚羽蝶』的感想，玩家称第一次玩视觉小说就被音乐、画面和故事打动",
+      "sources": [
+        "x:2128414186464264278"
+      ]
+    },
+    {
+      "text": "StuartRiki_鍵視转发VISUAL_ARTS的消息，祝笹濑川佐佐美生日快乐；VISUAL_ARTS同日也发布了生日贺图",
+      "sources": [
+        "bilibili:1277275518139367426",
+        "bilibili:1277259710498603008"
+      ]
+    }
+  ],
+  "works": [
+    "エンターグラム『コヨリニウム』开放预约：博衣こより主演并监修的视觉小说，预定2027年3月25日在Switch与PC发售，全国游戏店与hololive OFFICIAL SHOP均可预订",
+    "Key『Summer Pockets Sunnyside Stories』体验版当日上线，可先玩3段剧情，游戏预定12月18日发售，豪华特典版10780日元、通常版3960日元、下载版2970日元",
+    "sprite『小金井荘と金色の揚羽蝶』公开Nintendo Switch体验版，玩家可以先行游玩",
+    "HOOKSOFT『恋愛、はじめまして』预定2027年3月25日发售，首次公开手机与电脑壁纸及店铺特典，Switch豪华限定版附B2挂毯、亚克力立牌、原声CD与全新录制广播剧CD",
+    "KISS『カスタムロマンスシティ3D3』公开升级补丁ver.1.3.0与ver.1.3.1，剧情模式的配信日推迟并致歉",
+    "Calcite『異世界・巨乳ナースの性処理病棟！』预定12月25日发售并开放预约，アリスNET附全新绘制的夏乃うめ配音角色塑料卡特典",
+    "MOONSTONE Cherry『ホめられて伸びるＳＲ少女たち２』预定12月25日发售并开放预约，アリスNET附全新绘制的蒼乃むすび配音角色塑料卡特典",
+    "『肉感少女 ロッカールームで... 石森 こはる 1/6 完成品フィギュア』开放预约，Getchu.com发布预订信息",
+    "『肉感少女 ふたなり部族 ラマジャ・ルル 1/6 完成品フィギュア』开放预约，Getchu.com发布预订信息",
+    "『肉感少女 教室で… 雪平ちさと 1/6 完成品フィギュア』开放预约，Getchu.com发布预订信息",
+    "エウシュリー『戦女神VERITA』适配最新操作系统后再度发售，Moepedia转发了再贩消息",
+    "BEEP开放《エルミナージュII ～双生の女神と運命の大地～》Nintendo Switch版预约",
+    "BEEP开放Earthion (アーシオン) MD Edition预约，为古代祐三率领的Ancient制作的太空射击游戏",
+    "Shiravune白舟_官方公布elf经典重制版《同级生2 Remake》定档1月27日，原画师すめらぎ琥珀重新绘制角色立绘与事件CG",
+    "枕社《樱之诗》高清重制版预定12月17日发售，新增Steam成就，免费体验版已上线",
+    "JASTUSA_官方开启《法拉第蓝》JAST Store预约页面，支持中英日文，JAST版为无DRM版本",
+    "《大航海时代 ONLINE》国内第三次重启、第四次开服",
+    "ゆずソフト《ライムライト・レモネードジャム》首次降价20%至6776日元，ひろいん（ErogameScape）发布折扣消息",
+    "KAI《青い空のカミュ》首次降价90%至858日元，ひろいん（ErogameScape）发布折扣消息"
+  ],
+  "categories": [],
+  "accounts": [
+    "Moepedia_net",
+    "silkysplus",
+    "kiss_staff",
+    "AzarashiSoft",
+    "HOOKSOFT",
+    "crowd_anim",
+    "VALKYRIA_info",
+    "purple_NewWork",
+    "CRYSTALiA_AC",
+    "smee_official",
+    "entergram_info",
+    "Amuse_kenzen",
+    "key_official",
+    "POISON_NEW1992",
+    "lumpofsuger",
+    "u_me_soft",
+    "FANDC_Staff",
+    "eushully_info",
+    "liar_railsoft",
+    "Amuse_sub",
+    "stealcatAC",
+    "luneman_etc",
+    "sprite_fairys",
+    "madostaff",
+    "nisidahajime",
+    "evil_heal",
+    "jitaku_st",
+    "AQUAPLUS_JP",
+    "project_citrus",
+    "irodori_soft",
+    "Muvluv_Official",
+    "unisonshift",
+    "BEEP_SHOP",
+    "LiLiM_NTR",
+    "adahemas",
+    "Overflow_staff",
+    "nitroplus_staff",
+    "akaerocore",
+    "akaeroCore_en",
+    "akaeroCore_kr",
+    "youtan0309",
+    "aikouka23",
+    "getchucom",
+    "hiro_in",
+    "AKOUtw",
+    "alice_net_pc",
+    "masanlive",
+    "4GamerNews",
+    "douzinr18",
+    "erogeAreAlive",
+    "Nooksite",
+    "bili_298686071",
+    "bili_3546874040551694",
+    "bili_3546900143802616",
+    "bili_3546816528255265",
+    "bili_3546727040682166",
+    "bili_41883712",
+    "bili_3493105997187935",
+    "bili_1436152920",
+    "bili_39471072",
+    "bili_373471",
+    "bili_3691008573311600"
+  ],
+  "people": [
+    {
+      "handle": "Moepedia_net",
+      "category": "",
+      "summary": "报道BugBug 1月号发售、ニュームーンフェス34复刻、電気外祭り2026冬举办及『戦女神VERITA』新版再贩",
+      "via": [],
+      "sources": [
+        "x:2128480622239003006",
+        "x:2128485655336378578",
+        "x:2128488172170408353",
+        "x:2128490689239416983"
+      ]
+    },
+    {
+      "handle": "silkysplus",
+      "category": "",
+      "summary": "祝贺キャララ第300回并预告12月18日秋葉原通運会館活动，另称『きまぐれテンプテーション3』正在接受预约",
+      "via": [],
+      "sources": [
+        "x:2128305688678146055",
+        "x:2128330964774666670"
+      ]
+    },
+    {
+      "handle": "kiss_staff",
+      "category": "",
+      "summary": "为『カスタムロマンスシティ3D3』配信延期致歉，连续发布两个升级补丁并更新众筹返礼服装数据",
+      "via": [],
+      "sources": [
+        "x:2128142144796000737",
+        "x:2128149865654010336",
+        "x:2128403186939822342",
+        "x:2128406848286163118",
+        "x:2128460318234005694"
+      ]
+    },
+    {
+      "handle": "AzarashiSoft",
+      "category": "",
+      "summary": "在Fantia发布「ひまわり郵便」第111篇，主题是闲聊",
+      "via": [],
+      "sources": [
+        "x:2128423510586667466"
+      ]
+    },
+    {
+      "handle": "HOOKSOFT",
+      "category": "",
+      "summary": "发布ワンナイトアフター发售纪念活动报告，并转发消息公开『恋愛、はじめまして』壁纸、店铺特典与限定版内容",
+      "via": [],
+      "sources": [
+        "x:2128401317198713329",
+        "x:2128479270293135445",
+        "x:2128495193381085292"
+      ]
+    },
+    {
+      "handle": "crowd_anim",
+      "category": "",
+      "summary": "转发了ANIM新作『きつ×みこ ～お狐さまと巫女お姉さんと過ごす、ちょっと不思議でとっても甘い夏休み～』的发售预约消息",
+      "via": [],
+      "sources": [
+        "x:2128325852408746103"
+      ]
+    },
+    {
+      "handle": "VALKYRIA_info",
+      "category": "",
+      "summary": "公告官网服务器故障、暂时无法访问，请用户等待恢复",
+      "via": [],
+      "sources": [
+        "x:2128382879600435666"
+      ]
+    },
+    {
+      "handle": "purple_NewWork",
+      "category": "",
+      "summary": "宣布『#ハピメア RE』四折发售中，并列出企划、原画与五位声优阵容",
+      "via": [],
+      "sources": [
+        "x:2128429044047679716"
+      ]
+    },
+    {
+      "handle": "CRYSTALiA_AC",
+      "category": "",
+      "summary": "公布とつラバ2026冬季周边12月4日10时接单，并在電気外祭り先行销售多款商品",
+      "via": [],
+      "sources": [
+        "x:2128430291387638141"
+      ]
+    },
+    {
+      "handle": "smee_official",
+      "category": "",
+      "summary": "宣布最新作『ワンナイトアフター』在PC游戏店与FANZA GAMES好评发售中",
+      "via": [],
+      "sources": [
+        "x:2128451682468090011"
+      ]
+    },
+    {
+      "handle": "entergram_info",
+      "category": "",
+      "summary": "宣布博衣こより主演监修的『コヨリニウム』开始接受预约、2027年3月25日发售，并公布91家门店的等身大立牌与抽奖活动",
+      "via": [],
+      "sources": [
+        "x:2128323342381801486",
+        "x:2128413942707785749",
+        "x:2128414160056967328",
+        "x:2128366921624269056"
+      ]
+    },
+    {
+      "handle": "Amuse_kenzen",
+      "category": "",
+      "summary": "介绍こっくりさん角色设定，并公布新作『養花師の背徳愛～純真天使は抱かれて色めく～』",
+      "via": [],
+      "sources": [
+        "x:2128324091312783585",
+        "x:2128431800485613920"
+      ]
+    },
+    {
+      "handle": "key_official",
+      "category": "",
+      "summary": "宣布『Summer Pockets Sunnyside Stories』体验版上线，12月18日发售并公布三档价格",
+      "via": [],
+      "sources": [
+        "x:2128432817952760106"
+      ]
+    },
+    {
+      "handle": "POISON_NEW1992",
+      "category": "",
+      "summary": "介绍官方粉丝站的新作情报、作品资料与短篇故事，预告12月4日更新",
+      "via": [],
+      "sources": [
+        "x:2128429032479809907"
+      ]
+    },
+    {
+      "handle": "lumpofsuger",
+      "category": "",
+      "summary": "祝贺『タユタマ２』西条緋文生日，并提醒FANBOX当前无法用Mastercard与PayPal付款",
+      "via": [],
+      "sources": [
+        "x:2128323349654929598",
+        "x:2128489436509794305"
+      ]
+    },
+    {
+      "handle": "u_me_soft",
+      "category": "",
+      "summary": "引用週プレNEWS消息称金肉人连载最新回上线，并引用秋月大河消息称剧本交流会报名两天破10人",
+      "via": [],
+      "sources": [
+        "x:2128294571314659595",
+        "x:2128384701505458405"
+      ]
+    },
+    {
+      "handle": "FANDC_Staff",
+      "category": "",
+      "summary": "祝贺八千草樹生日与PlayStation 32周年，并开始接受两款全新绘制的等身大立牌预约",
+      "via": [],
+      "sources": [
+        "x:2128142149917298795",
+        "x:2128232740529263095",
+        "x:2128482693365334506",
+        "x:2128482988233286007"
+      ]
+    },
+    {
+      "handle": "eushully_info",
+      "category": "",
+      "summary": "晒出亚克力立牌样品，提醒年末制作导致受理期只剩约两周，请尽早下单",
+      "via": [],
+      "sources": [
+        "x:2128402181493850387"
+      ]
+    },
+    {
+      "handle": "liar_railsoft",
+      "category": "",
+      "summary": "公告NETRIDE下载销售服务结束，称没有只在NETRIDE销售的作品，请改用其他下载服务",
+      "via": [],
+      "sources": [
+        "x:2128432529170735487"
+      ]
+    },
+    {
+      "handle": "Amuse_sub",
+      "category": "",
+      "summary": "在FANZA GAMES推出辣妹温泉四部曲合辑五折促销，并公布スティールキャット官方账号",
+      "via": [],
+      "sources": [
+        "x:2128327865850827043",
+        "x:2128402356366929979"
+      ]
+    },
+    {
+      "handle": "stealcatAC",
+      "category": "",
+      "summary": "恢复宣传后公开美少女游戏逆NTR歌牌「か」与「お」，称还有大量未公开歌牌",
+      "via": [],
+      "sources": [
+        "x:2128365325532143904",
+        "x:2128418408157102420",
+        "x:2128441615932936208"
+      ]
+    },
+    {
+      "handle": "luneman_etc",
+      "category": "",
+      "summary": "转发消息称ニュームーンフェス34复刻进行中、限定扭蛋特价回归，另称既刊作品在FANZA与DLsite大幅降价",
+      "via": [],
+      "sources": [
+        "x:2128338606003462479",
+        "x:2128402608998297804"
+      ]
+    },
+    {
+      "handle": "sprite_fairys",
+      "category": "",
+      "summary": "公开『小金井荘と金色の揚羽蝶』Switch体验版，并为FILMIC NOVEL第一弹补记自动模式游玩时长",
+      "via": [],
+      "sources": [
+        "x:2128320633448886302",
+        "x:2128371578471936411"
+      ]
+    },
+    {
+      "handle": "madostaff",
+      "category": "",
+      "summary": "连续转发为兎亜庆生的消息",
+      "via": [],
+      "sources": [
+        "x:2128170901971906797",
+        "x:2128245104288973060",
+        "x:2128297334530580876"
+      ]
+    },
+    {
+      "handle": "nisidahajime",
+      "category": "",
+      "summary": "强调女装百合嵐不是女子校潜入题材，出场全是男生女娘，并称Steam版支持英日繁简四种语言",
+      "via": [],
+      "sources": [
+        "x:2128393446763479276"
+      ]
+    },
+    {
+      "handle": "evil_heal",
+      "category": "",
+      "summary": "提醒『Dominate』赤月ゆむ亲笔签名色纸抽奖12月4日中午截止",
+      "via": [],
+      "sources": [
+        "x:2128444131647115515"
+      ]
+    },
+    {
+      "handle": "jitaku_st",
+      "category": "",
+      "summary": "向各方问好，并称预约开始时间提前了一周",
+      "via": [],
+      "sources": [
+        "x:2128387847350845828",
+        "x:2128391303193063875"
+      ]
+    },
+    {
+      "handle": "AQUAPLUS_JP",
+      "category": "",
+      "summary": "祝ToHeart2河野はるみ・ミルファ生日",
+      "via": [],
+      "sources": [
+        "x:2128142150101762266"
+      ]
+    },
+    {
+      "handle": "project_citrus",
+      "category": "",
+      "summary": "晒出即将五岁的爱猫ダイヤくん，感叹猫的一生过得太快",
+      "via": [],
+      "sources": [
+        "x:2128263231831748666"
+      ]
+    },
+    {
+      "handle": "irodori_soft",
+      "category": "",
+      "summary": "公开『くノ一学園のウラオモテ黒百合の巻』角色黒百合由かわしまりの配音，并开放签名色纸抽奖",
+      "via": [],
+      "sources": [
+        "x:2128339656349798547"
+      ]
+    },
+    {
+      "handle": "Muvluv_Official",
+      "category": "",
+      "summary": "预告24时更新网络小说『マブラヴ：ディメンションズ』第3-15话「黄昏世界　理想と現実の間に」",
+      "via": [],
+      "sources": [
+        "x:2128429060573540409"
+      ]
+    },
+    {
+      "handle": "unisonshift",
+      "category": "",
+      "summary": "公开新角色结有点怕生，不适应樱音等人的开朗节奏",
+      "via": [],
+      "sources": [
+        "x:2128411176573022270"
+      ]
+    },
+    {
+      "handle": "BEEP_SHOP",
+      "category": "",
+      "summary": "开放『エルミナージュII』Switch版与Earthion MD Edition预约，并展示HACOカセ样品",
+      "via": [],
+      "sources": [
+        "x:2128323352041582744",
+        "x:2128343756487401656",
+        "x:2128426773482488286"
+      ]
+    },
+    {
+      "handle": "LiLiM_NTR",
+      "category": "",
+      "summary": "引用藤崎紗矢香消息称她将在12月27日20时的『#さやチャン』直播中试玩『初恋ＢＬＵＥ』体验版",
+      "via": [],
+      "sources": [
+        "x:2128324221977919853"
+      ]
+    },
+    {
+      "handle": "adahemas",
+      "category": "",
+      "summary": "为冬Comiket开始健身，结果玩十分钟健身拳击就累瘫",
+      "via": [],
+      "sources": [
+        "x:2128444725699150211"
+      ]
+    },
+    {
+      "handle": "Overflow_staff",
+      "category": "",
+      "summary": "转发提醒20周年SchoolDays抽奖次日结束，还没买请抓紧；发布サマーデイズ秋叶原与名古屋海报、12月4日咖啡消息",
+      "via": [],
+      "sources": [
+        "x:2128142156108075509",
+        "x:2128430493846954413",
+        "x:2128447958760992992"
+      ]
+    },
+    {
+      "handle": "nitroplus_staff",
+      "category": "",
+      "summary": "回顾『OBSOLETE(オブソリート)』2019年12月3日开播并称全12话在YouTube免费配信",
+      "via": [],
+      "sources": [
+        "x:2128308551483371586",
+        "x:2128308552691224806"
+      ]
+    },
+    {
+      "handle": "akaerocore",
+      "category": "",
+      "summary": "发布韩文版《세븐 데이즈: 낯선 밀실 생활》Steam正式发售消息",
+      "via": [
+        "akaeroCore_en",
+        "akaeroCore_kr"
+      ],
+      "sources": [
+        "x:2128405170090635393"
+      ]
+    },
+    {
+      "handle": "youtan0309",
+      "category": "",
+      "summary": "回顾28年前发售的『久遠の絆』与17年前发售的ときめきメモリアル4，并分享喜欢的美少女游戏主题曲",
+      "via": [],
+      "sources": [
+        "x:2128142147870240779",
+        "x:2128143401090535775",
+        "x:2128451684837781623"
+      ]
+    },
+    {
+      "handle": "aikouka23",
+      "category": "",
+      "summary": "转发了ゼスト横浜戸塚店因城市规划征收而闭店、不办促销且库存移往姐妹店的消息",
+      "via": [],
+      "sources": [
+        "x:2128385736336675014"
+      ]
+    },
+    {
+      "handle": "getchucom",
+      "category": "",
+      "summary": "开放三款肉感少女1/6完成品手办预约，并公布OVA联动购入特典为全新绘制B2挂毯",
+      "via": [],
+      "sources": [
+        "x:2128404409805910303",
+        "x:2128404541603537066",
+        "x:2128404815827112337",
+        "x:2128411898110701845"
+      ]
+    },
+    {
+      "handle": "hiro_in",
+      "category": "",
+      "summary": "发布青い空のカミュ首次九折与ライムライト・レモネードジャム首次八折的折扣信息",
+      "via": [],
+      "sources": [
+        "x:2128416449786233193"
+      ]
+    },
+    {
+      "handle": "AKOUtw",
+      "category": "",
+      "summary": "引用pixivFANBOX消息提醒R-18创作者的PayPal支付终止，并引用Skeb消息提醒法人名义注册审查趋严",
+      "via": [],
+      "sources": [
+        "x:2128336144823984368",
+        "x:2128379596982931533"
+      ]
+    },
+    {
+      "handle": "alice_net_pc",
+      "category": "",
+      "summary": "发布两款12月25日发售新作的预约信息及アリスNET全新绘制塑料卡特典",
+      "via": [],
+      "sources": [
+        "x:2128420662339596682",
+        "x:2128421402068013483"
+      ]
+    },
+    {
+      "handle": "masanlive",
+      "category": "",
+      "summary": "预告12月6日19时介绍强力视觉小说房间，并称仍在招募参加者",
+      "via": [],
+      "sources": [
+        "x:2128429048946975220",
+        "x:2128467804630483070"
+      ]
+    },
+    {
+      "handle": "4GamerNews",
+      "category": "",
+      "summary": "报道Steam Machine进入15家Edion门店、Blind Descent开始抢先体验及ワルツとジャム当日发售",
+      "via": [],
+      "sources": [
+        "x:2128317173248704737",
+        "x:2128421604455825444",
+        "x:2128427474656834018"
+      ]
+    },
+    {
+      "handle": "douzinr18",
+      "category": "",
+      "summary": "介绍多部FANZA同人新作与旧作促销，包括クジラックス合集50%折扣至2月1日",
+      "via": [],
+      "sources": [
+        "x:2128429076964937745",
+        "x:2128436597066739913",
+        "x:2128444182859751741",
+        "x:2128459304017785290",
+        "x:2128474395786248617"
+      ]
+    },
+    {
+      "handle": "erogeAreAlive",
+      "category": "",
+      "summary": "发布官方消息称Dōkyūsei 2: Winter Heat于1月27日发售，由すめらぎ琥珀担任原画",
+      "via": [],
+      "sources": [
+        "x:2128351812478537877"
+      ]
+    },
+    {
+      "handle": "Nooksite",
+      "category": "",
+      "summary": "报道Karakara3发售并宣布该短篇视觉小说系列完结，另推荐Rayman Legends Retold评测",
+      "via": [],
+      "sources": [
+        "x:2128193071028289588",
+        "x:2128246131314602243"
+      ]
+    },
+    {
+      "handle": "bili_298686071",
+      "category": "",
+      "summary": "发布《喵喵工厂》工作规范并强调拍摄过程没有猫猫受伤",
+      "via": [],
+      "sources": [
+        "bilibili:1277566888703950869"
+      ]
+    },
+    {
+      "handle": "bili_3546874040551694",
+      "category": "",
+      "summary": "公告BLACK SOULS POP UP STORE周边补货，亚克力钥匙扣预计12月6日到店",
+      "via": [],
+      "sources": [
+        "bilibili:1277492504133894145"
+      ]
+    },
+    {
+      "handle": "bili_3546900143802616",
+      "category": "",
+      "summary": "发布Muv-Luv剧情简介快速回顾，称Steam版正在促销",
+      "via": [],
+      "sources": [
+        "bilibili:1277553486287863825"
+      ]
+    },
+    {
+      "handle": "bili_3546816528255265",
+      "category": "",
+      "summary": "祝笹濑川佐佐美生日快乐",
+      "via": [],
+      "sources": [
+        "bilibili:1277259710498603008"
+      ]
+    },
+    {
+      "handle": "bili_3546727040682166",
+      "category": "",
+      "summary": "公布《Limelight Lemonade Jam》礫川美玖抱枕套开启预订，截止12月31日",
+      "via": [],
+      "sources": [
+        "bilibili:1277509679750053888"
+      ]
+    },
+    {
+      "handle": "bili_41883712",
+      "category": "",
+      "summary": "集中发布多款国际中文版Steam促销与三款作品角色生日特惠信息",
+      "via": [],
+      "sources": [
+        "bilibili:1277414329345376281",
+        "bilibili:1277460714963861507",
+        "bilibili:1277553486267940865",
+        "bilibili:1277599871873843205"
+      ]
+    },
+    {
+      "handle": "bili_3493105997187935",
+      "category": "",
+      "summary": "公布《同级生2 Remake》定档1月27日与《樱之诗》12月17日发售倒计时及新增成就",
+      "via": [],
+      "sources": [
+        "bilibili:1277415813252382724",
+        "bilibili:1277569031920943121"
+      ]
+    },
+    {
+      "handle": "bili_1436152920",
+      "category": "",
+      "summary": "开启《法拉第蓝》JAST Store预约页面，介绍三条时间线与64种结局",
+      "via": [],
+      "sources": [
+        "bilibili:1277515052765675525"
+      ]
+    },
+    {
+      "handle": "bili_39471072",
+      "category": "",
+      "summary": "转发佐佐美生日贺图，并介绍Summer Pockets Sunnyside Stories体验版可玩的三段剧情",
+      "via": [],
+      "sources": [
+        "bilibili:1277275518139367426",
+        "bilibili:1277562542200193033"
+      ]
+    },
+    {
+      "handle": "bili_373471",
+      "category": "",
+      "summary": "转发DLsite上海WePlay出展日记，提醒现场领取的点卡兑换有效期只有一个月",
+      "via": [],
+      "sources": [
+        "bilibili:1277266786436251670"
+      ]
+    },
+    {
+      "handle": "bili_3691008573311600",
+      "category": "",
+      "summary": "称《大航海时代 ONLINE》在国内第三次重启、第四次开服",
+      "via": [],
+      "sources": [
+        "bilibili:1277542171186036740"
+      ]
+    }
+  ],
+  "provenance": {
+    "generator": "daily",
+    "prompt_version": 12,
+    "cache_key": "answers:1",
+    "generated_at": "2026-12-03T16:05:02+00:00",
+    "versions": {
+      "generator": "daily/apply/2",
+      "prompt_version": 12,
+      "prompt_md_sha256": "sha256:728b31ccf7d4c66a82eca22982dd7bbca83679fbb2cc79bab4c3a85811f242b9",
+      "prompt_json_sha256": "sha256:a55f8d1fd6ae278583bafea0069a440ae19e1915399ee9b872e1b7292aa92015",
+      "input_hash": "sha256:6b6f6a2267aafdc4a1566380f77b4103e5b10e4a77ce5fc9dff61a175506aa3e",
+      "generation_schema_sha256": "sha256:961d70753b0a6a97261a85fa087d74dd1db5a35a2a441ad95efcec80300bef3c",
+      "report_schema_sha256": "sha256:55242c94cb0aef78c5b8e45145c3eb77f6cab79ec128d3cab4e6253e968a2f5f",
+      "weekly_rules_sha256": "sha256:cee5737bde1ebb47d1103daae27f8ae69fa6d2b2f13625fee24d4efdb2405bcd"
+    }
+  }
+}
