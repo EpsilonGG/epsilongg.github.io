@@ -9,3 +9,5 @@
 site: dist
 exclude_selectors:
   - ".footnotes"
+  # 文首的刊载出处、版权与原载链接对全文搜索没有价值，却随每篇文章累积体积。
+  - ".prose > blockquote:first-of-type"
