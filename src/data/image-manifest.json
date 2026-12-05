@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-03T09:14:28.390Z",
+  "generatedAt": "2026-12-05T15:59:10.448Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -4284,6 +4284,301 @@
         }
       ]
     },
+    "/images/blog/denfaminico-senran-yaegashi-interview/01.jpg": {
+      "w": 1400,
+      "h": 989,
+      "bytes": 221714,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/01-600.webp",
+          "bytes": 47306
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/01-960.webp",
+          "bytes": 95606
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/01-1400.webp",
+          "bytes": 161556
+        }
+      ]
+    },
+    "/images/blog/denfaminico-senran-yaegashi-interview/02.jpg": {
+      "w": 1007,
+      "h": 566,
+      "bytes": 148900,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/02-600.webp",
+          "bytes": 58722
+        },
+        {
+          "w": 1007,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/02-1007.webp",
+          "bytes": 123532
+        }
+      ]
+    },
+    "/images/blog/denfaminico-senran-yaegashi-interview/03.jpg": {
+      "w": 600,
+      "h": 600,
+      "bytes": 30573,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/03-600.webp",
+          "bytes": 19216
+        }
+      ]
+    },
+    "/images/blog/denfaminico-senran-yaegashi-interview/04.jpg": {
+      "w": 800,
+      "h": 850,
+      "bytes": 52727,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/04-600.webp",
+          "bytes": 22916
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/04-800.webp",
+          "bytes": 32380
+        }
+      ]
+    },
+    "/images/blog/denfaminico-senran-yaegashi-interview/05.jpg": {
+      "w": 1400,
+      "h": 1517,
+      "bytes": 111136,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/05-600.webp",
+          "bytes": 22450
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/05-960.webp",
+          "bytes": 46420
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/05-1400.webp",
+          "bytes": 77682
+        }
+      ]
+    },
+    "/images/blog/denfaminico-senran-yaegashi-interview/06.jpg": {
+      "w": 1400,
+      "h": 1517,
+      "bytes": 128594,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/06-600.webp",
+          "bytes": 28130
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/06-960.webp",
+          "bytes": 53552
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/06-1400.webp",
+          "bytes": 85036
+        }
+      ]
+    },
+    "/images/blog/denfaminico-senran-yaegashi-interview/07.jpg": {
+      "w": 1400,
+      "h": 980,
+      "bytes": 266544,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/07-600.webp",
+          "bytes": 60494
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/07-960.webp",
+          "bytes": 120176
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/07-1400.webp",
+          "bytes": 199092
+        }
+      ]
+    },
+    "/images/blog/denfaminico-senran-yaegashi-interview/08.jpg": {
+      "w": 1400,
+      "h": 1517,
+      "bytes": 210082,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/08-600.webp",
+          "bytes": 47106
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/08-960.webp",
+          "bytes": 89916
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/08-1400.webp",
+          "bytes": 143862
+        }
+      ]
+    },
+    "/images/blog/denfaminico-senran-yaegashi-interview/09.jpg": {
+      "w": 1400,
+      "h": 1517,
+      "bytes": 129051,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/09-600.webp",
+          "bytes": 26498
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/09-960.webp",
+          "bytes": 52526
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/09-1400.webp",
+          "bytes": 84768
+        }
+      ]
+    },
+    "/images/blog/denfaminico-senran-yaegashi-interview/10.jpg": {
+      "w": 881,
+      "h": 879,
+      "bytes": 152359,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/10-600.webp",
+          "bytes": 66332
+        },
+        {
+          "w": 881,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/10-881.webp",
+          "bytes": 114724
+        }
+      ]
+    },
+    "/images/blog/denfaminico-senran-yaegashi-interview/11.jpg": {
+      "w": 881,
+      "h": 779,
+      "bytes": 138947,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/11-600.webp",
+          "bytes": 61440
+        },
+        {
+          "w": 881,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/11-881.webp",
+          "bytes": 103640
+        }
+      ]
+    },
+    "/images/blog/denfaminico-senran-yaegashi-interview/12.jpg": {
+      "w": 1400,
+      "h": 1301,
+      "bytes": 108180,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/12-600.webp",
+          "bytes": 22532
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/12-960.webp",
+          "bytes": 44542
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/12-1400.webp",
+          "bytes": 74312
+        }
+      ]
+    },
+    "/images/blog/denfaminico-senran-yaegashi-interview/13.jpg": {
+      "w": 1400,
+      "h": 1517,
+      "bytes": 104952,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/13-600.webp",
+          "bytes": 22316
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/13-960.webp",
+          "bytes": 42898
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/13-1400.webp",
+          "bytes": 70468
+        }
+      ]
+    },
+    "/images/blog/denfaminico-senran-yaegashi-interview/14.jpg": {
+      "w": 1400,
+      "h": 1301,
+      "bytes": 106863,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/14-600.webp",
+          "bytes": 22446
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/14-960.webp",
+          "bytes": 44846
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/14-1400.webp",
+          "bytes": 74598
+        }
+      ]
+    },
+    "/images/blog/denfaminico-senran-yaegashi-interview/15.jpg": {
+      "w": 825,
+      "h": 548,
+      "bytes": 38460,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/15-600.webp",
+          "bytes": 17032
+        },
+        {
+          "w": 825,
+          "src": "/images/blog/denfaminico-senran-yaegashi-interview/15-825.webp",
+          "bytes": 25158
+        }
+      ]
+    },
     "/images/blog/denfaminico-wizardry-woodhead/01.jpg": {
       "w": 1400,
       "h": 788,
@@ -7492,6 +7787,114 @@
           "w": 670,
           "src": "/images/blog/gamespark-uchikoshi-crashkeys-interview/07-670.webp",
           "bytes": 28784
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/01.jpg": {
+      "w": 480,
+      "h": 270,
+      "bytes": 17980,
+      "variants": [
+        {
+          "w": 480,
+          "src": "/images/blog/gamewatch-asora-interview/01-480.webp",
+          "bytes": 12802
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/02.jpg": {
+      "w": 480,
+      "h": 347,
+      "bytes": 33480,
+      "variants": [
+        {
+          "w": 480,
+          "src": "/images/blog/gamewatch-asora-interview/02-480.webp",
+          "bytes": 26174
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/03.jpg": {
+      "w": 480,
+      "h": 360,
+      "bytes": 40912,
+      "variants": [
+        {
+          "w": 480,
+          "src": "/images/blog/gamewatch-asora-interview/03-480.webp",
+          "bytes": 35146
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/04.jpg": {
+      "w": 480,
+      "h": 222,
+      "bytes": 26200,
+      "variants": [
+        {
+          "w": 480,
+          "src": "/images/blog/gamewatch-asora-interview/04-480.webp",
+          "bytes": 21244
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/05.jpg": {
+      "w": 480,
+      "h": 222,
+      "bytes": 28050,
+      "variants": [
+        {
+          "w": 480,
+          "src": "/images/blog/gamewatch-asora-interview/05-480.webp",
+          "bytes": 22990
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/06.jpg": {
+      "w": 480,
+      "h": 270,
+      "bytes": 25190,
+      "variants": [
+        {
+          "w": 480,
+          "src": "/images/blog/gamewatch-asora-interview/06-480.webp",
+          "bytes": 19060
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/07.jpg": {
+      "w": 480,
+      "h": 222,
+      "bytes": 24439,
+      "variants": [
+        {
+          "w": 480,
+          "src": "/images/blog/gamewatch-asora-interview/07-480.webp",
+          "bytes": 19400
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/08.jpg": {
+      "w": 480,
+      "h": 222,
+      "bytes": 28754,
+      "variants": [
+        {
+          "w": 480,
+          "src": "/images/blog/gamewatch-asora-interview/08-480.webp",
+          "bytes": 24488
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/09.jpg": {
+      "w": 480,
+      "h": 222,
+      "bytes": 18678,
+      "variants": [
+        {
+          "w": 480,
+          "src": "/images/blog/gamewatch-asora-interview/09-480.webp",
+          "bytes": 13026
         }
       ]
     },
