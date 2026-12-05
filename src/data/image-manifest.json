@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-05T15:59:10.448Z",
+  "generatedAt": "2026-12-05T16:50:26.096Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -7895,6 +7895,270 @@
           "w": 480,
           "src": "/images/blog/gamewatch-asora-interview/09-480.webp",
           "bytes": 13026
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/10.jpg": {
+      "w": 1280,
+      "h": 853,
+      "bytes": 87918,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/gamewatch-asora-interview/10-600.webp",
+          "bytes": 19390
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/gamewatch-asora-interview/10-960.webp",
+          "bytes": 36112
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/gamewatch-asora-interview/10-1280.webp",
+          "bytes": 53926
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/11.jpg": {
+      "w": 1280,
+      "h": 899,
+      "bytes": 202740,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/gamewatch-asora-interview/11-600.webp",
+          "bytes": 51640
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/gamewatch-asora-interview/11-960.webp",
+          "bytes": 100996
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/gamewatch-asora-interview/11-1280.webp",
+          "bytes": 148122
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/12.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 146414,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/gamewatch-asora-interview/12-600.webp",
+          "bytes": 34602
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/gamewatch-asora-interview/12-960.webp",
+          "bytes": 69620
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/gamewatch-asora-interview/12-1280.webp",
+          "bytes": 102554
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/13.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 110291,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/gamewatch-asora-interview/13-600.webp",
+          "bytes": 23358
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/gamewatch-asora-interview/13-960.webp",
+          "bytes": 50338
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/gamewatch-asora-interview/13-1280.webp",
+          "bytes": 75638
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/14.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 113438,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/gamewatch-asora-interview/14-600.webp",
+          "bytes": 28204
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/gamewatch-asora-interview/14-960.webp",
+          "bytes": 52618
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/gamewatch-asora-interview/14-1280.webp",
+          "bytes": 73402
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/15.jpg": {
+      "w": 1280,
+      "h": 899,
+      "bytes": 184485,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/gamewatch-asora-interview/15-600.webp",
+          "bytes": 43954
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/gamewatch-asora-interview/15-960.webp",
+          "bytes": 89242
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/gamewatch-asora-interview/15-1280.webp",
+          "bytes": 135108
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/16.jpg": {
+      "w": 1280,
+      "h": 899,
+      "bytes": 144774,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/gamewatch-asora-interview/16-600.webp",
+          "bytes": 34152
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/gamewatch-asora-interview/16-960.webp",
+          "bytes": 68858
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/gamewatch-asora-interview/16-1280.webp",
+          "bytes": 102890
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/17.jpg": {
+      "w": 1280,
+      "h": 591,
+      "bytes": 100860,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/gamewatch-asora-interview/17-600.webp",
+          "bytes": 24552
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/gamewatch-asora-interview/17-960.webp",
+          "bytes": 45530
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/gamewatch-asora-interview/17-1280.webp",
+          "bytes": 67104
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/18.jpg": {
+      "w": 1280,
+      "h": 591,
+      "bytes": 120572,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/gamewatch-asora-interview/18-600.webp",
+          "bytes": 30938
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/gamewatch-asora-interview/18-960.webp",
+          "bytes": 58938
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/gamewatch-asora-interview/18-1280.webp",
+          "bytes": 83716
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/19.jpg": {
+      "w": 1280,
+      "h": 591,
+      "bytes": 84564,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/gamewatch-asora-interview/19-600.webp",
+          "bytes": 19298
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/gamewatch-asora-interview/19-960.webp",
+          "bytes": 34850
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/gamewatch-asora-interview/19-1280.webp",
+          "bytes": 49480
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/20.jpg": {
+      "w": 1280,
+      "h": 591,
+      "bytes": 150643,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/gamewatch-asora-interview/20-600.webp",
+          "bytes": 37934
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/gamewatch-asora-interview/20-960.webp",
+          "bytes": 76892
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/gamewatch-asora-interview/20-1280.webp",
+          "bytes": 115230
+        }
+      ]
+    },
+    "/images/blog/gamewatch-asora-interview/21.jpg": {
+      "w": 1280,
+      "h": 853,
+      "bytes": 134712,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/gamewatch-asora-interview/21-600.webp",
+          "bytes": 32896
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/gamewatch-asora-interview/21-960.webp",
+          "bytes": 60542
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/gamewatch-asora-interview/21-1280.webp",
+          "bytes": 90548
         }
       ]
     },
