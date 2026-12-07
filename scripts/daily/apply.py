@@ -191,14 +191,25 @@ def apply(
     generate: dict,
     out_dir: str | Path = "out",
     force: bool = False,
+    replace: bool = False,
 ) -> dict:
     ws = paths.workspace(out_dir, issue_id)
     report = load_report(ws, issue_id, generate)
 
-    if report["issue"].get("status") == "confirmed" and not force:
-        raise ApplyError(
-            "这一期已经定稿（status=confirmed），拒绝合并。要改先 `daily confirm --reopen`。"
-        )
+    if report["issue"].get("status") == "confirmed":
+        if replace:
+            # 显式替换已定稿的一期：等价于 `daily confirm --reopen` + apply。
+            # 旧版先整份进 history/（文件名带 replace），之后才允许覆盖。
+            # 默认锁不因此放宽——不带 --replace 仍然拒绝。
+            from .confirm import reopen
+
+            _, saved = reopen(issue_id, out_dir, reason="replace")
+            report = load_report(ws, issue_id, generate)
+        elif not force:
+            raise ApplyError(
+                "这一期已经定稿（status=confirmed），拒绝合并。要改先 `daily confirm --reopen`，"
+                "或带 `--replace`（旧版自动进 history/）。"
+            )
 
     for answer in answers:
         cid = str(answer.get("category") or "")
@@ -227,6 +238,13 @@ def apply(
         _merge_people(report, answer.get("people") or [], cid, roster)
 
     report["provenance"] = _provenance(ws, answers)
+
+    # 既没写摘要、也没有来源的人物行是骨架占位（`build` 不会生成，`apply` 的兜底骨架会）。
+    # 页面本来就不渲染，判卷却会按「每句话都要有来源」把它当硬错误拦下来——
+    # 在写入前清掉，正本只保留真正写过的人。
+    report["people"] = [
+        p for p in report["people"] if str(p.get("summary") or "").strip() or p.get("sources")
+    ]
 
     try:
         validate(report, load_schema("report"))

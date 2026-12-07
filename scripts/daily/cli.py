@@ -418,7 +418,13 @@ def _cmd_apply(args: argparse.Namespace) -> int:
 
     try:
         report = apply(
-            args.issue, answers, roster=roster, generate=generate, out_dir=args.out, force=args.force
+            args.issue,
+            answers,
+            roster=roster,
+            generate=generate,
+            out_dir=args.out,
+            force=args.force,
+            replace=args.replace,
         )
     except ApplyError as exc:
         print(str(exc), file=sys.stderr)
@@ -429,6 +435,10 @@ def _cmd_apply(args: argparse.Namespace) -> int:
         f"已合并 {len(answers)} 份回答 → {path_mod.report(path_mod.workspace(args.out, args.issue))}"
         f"（{filled}/{len(report['people'])} 人有摘要，状态 {report['issue']['status']}）"
     )
+    if args.replace:
+        history = sorted(path_mod.history(path_mod.workspace(args.out, args.issue)).glob("*-replace.json"))
+        if history:
+            print(f"被替换的定稿版已存入 {history[-1]}")
     return 0
 
 
@@ -710,6 +720,11 @@ def main(argv: list[str] | None = None) -> int:
     )
     apply_cmd.add_argument("--roster", default=None, help="名单文件，默认按期号类型自动选")
     apply_cmd.add_argument("--force", action="store_true", help="已定稿也强行合并（正常流程请先 reopen）")
+    apply_cmd.add_argument(
+        "--replace",
+        action="store_true",
+        help="替换已定稿的一期：旧版整份进 history/，再按本次回答重写（默认锁不变）",
+    )
     apply_cmd.set_defaults(func=_cmd_apply)
 
     confirm_cmd = sub.add_parser("confirm", help="M3.5 定稿 / 退回草稿，旧版本进 history/")

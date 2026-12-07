@@ -53,7 +53,18 @@ def confirm(issue_id: str, out_dir: str | Path = "out", *, now: datetime | None 
     return report, saved
 
 
-def reopen(issue_id: str, out_dir: str | Path = "out", *, now: datetime | None = None) -> tuple[dict, Path]:
+def reopen(
+    issue_id: str,
+    out_dir: str | Path = "out",
+    *,
+    now: datetime | None = None,
+    reason: str = "reopen",
+) -> tuple[dict, Path]:
+    """把已定稿的正本退回 draft，旧版存进 `history/`。
+
+    `reason` 只影响历史文件名：手工 reopen 写 `reopen`，`daily apply --replace`
+    写 `replace`，事后能一眼看出这份历史是被谁顶掉的。
+    """
     ws = paths.workspace(out_dir, issue_id)
     report = _read(ws)
     moment = now or datetime.now(timezone.utc)
@@ -61,7 +72,7 @@ def reopen(issue_id: str, out_dir: str | Path = "out", *, now: datetime | None =
     if (report.get("issue") or {}).get("status") != "confirmed":
         raise ConfirmError("这一期还没定稿，不需要 reopen。")
 
-    saved = _snapshot(ws, report, "reopen", moment)
+    saved = _snapshot(ws, report, reason, moment)
     report["issue"]["status"] = "draft"
     report["issue"]["confirmed_at"] = None
     _write(ws, report)

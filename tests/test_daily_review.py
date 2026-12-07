@@ -180,12 +180,47 @@ class ConfirmTest(Base):
         alice = next(p for p in report["people"] if p["handle"] == "alice")
         self.assertEqual(alice["summary"], "宣布新作发售")  # 没提 alice，就不该动她
 
+    def test_apply_drops_placeholder_people(self) -> None:
+        """只写了 alice 时，bob 的骨架占位行不该留在正本里（页面不渲染，判卷却会拦）。"""
+        answer = {
+            "category": "seiyuu",
+            "summary": "只有 alice",
+            "highlights": [{"text": "alice 宣布新作发售", "sources": ["x:1"]}],
+            "interactions": [],
+            "people": [{"handle": "alice", "summary": "宣布新作发售", "sources": ["x:1"]}],
+        }
+        report = self.apply(answer)
+        self.assertEqual([p["handle"] for p in report["people"]], ["alice"])
+
     def test_apply_is_refused_after_confirm(self) -> None:
         self.apply(good_answer())
         confirm_mod.confirm(ISSUE, self.out)
         with self.assertRaises(ApplyError) as ctx:
             self.apply(good_answer())
         self.assertIn("已经定稿", str(ctx.exception))
+
+    def test_replace_overrides_confirm_and_keeps_history(self) -> None:
+        """`--replace` 是定稿锁的显式出口：旧版整份进 history，锁本身不放宽。"""
+        self.apply(good_answer())
+        confirm_mod.confirm(ISSUE, self.out)
+
+        changed = good_answer()
+        changed["summary"] = "替换后的副标题"
+        report = apply(
+            ISSUE,
+            [changed],
+            roster=self.roster,
+            generate=generate(),
+            out_dir=self.out,
+            replace=True,
+        )
+        self.assertEqual(report["issue"]["status"], "draft")
+        self.assertEqual(report["categories"][0]["summary"], "替换后的副标题")
+
+        history = sorted(path_mod.history(path_mod.workspace(self.out, ISSUE)).glob("*-replace.json"))
+        self.assertTrue(history, "被替换的定稿版必须留一份 replace 历史")
+        saved = json.loads(history[-1].read_text(encoding="utf-8"))
+        self.assertEqual(saved["issue"]["status"], "confirmed")
 
     def test_reopen_moves_old_version_to_history(self) -> None:
         # 历史文件名只有秒级精度。两步若跨秒，`draft-confirm` 会排在
