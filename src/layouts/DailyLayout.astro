@@ -6,6 +6,7 @@ import sharp from 'sharp';
 import ReadingProgress from '../components/ReadingProgress.astro';
 import { site } from '../config/site';
 import { formatIssueTime, type Daily, type DailyJa } from '../lib/daily';
+import { sourceUrl } from '../lib/daily-plain';
 import {
   BILIBILI_CATEGORY,
   BILIBILI_LABEL,
@@ -128,6 +129,30 @@ function withMentions(text: string, detail = false): string {
     const url = detail ? detailProfileUrlOf(canonical) : profileUrlOf(canonical);
     return `<a class="daily-mention" href="${url}" target="_blank" rel="noopener noreferrer">@${canonical}</a>`;
   });
+}
+
+/**
+ * 「详细」栏行末的来源按钮（2026-12-07 用户裁决，只给 Galgame / Gplus）。
+ *
+ * 按 `sources` 顺序逐条给数字链接：① 挂第一条来源，② 挂第二条……每条来源
+ * 都有自己的入口，不靠概括里的编号猜对应关系。按钮字符就是数字，样式沿用
+ * 「纯文本版」那种朴素超链接；不认识的来源键不拼 URL，宁可少一个按钮。
+ * 声优版不调用：那边的详细栏不摆这种按钮。
+ */
+function detailSourceLinks(sources: string[] | undefined): string {
+  const CIRCLED_START = 0x2460; // ①
+  const CIRCLED_END = 0x2473;   // ⑳
+  return (sources ?? [])
+    .map((key, index) => {
+      const url = sourceUrl(key);
+      if (!url) return '';
+      const n = index + 1;
+      const label = n <= CIRCLED_END - CIRCLED_START + 1
+        ? String.fromCodePoint(CIRCLED_START + n - 1)
+        : `(${n})`;
+      return `<a class="daily-roster__source-link" href="${url}" target="_blank" rel="noopener noreferrer" title="第 ${n} 条来源">${label}</a>`;
+    })
+    .join('');
 }
 
 /**
@@ -550,6 +575,9 @@ if (ja) {
                       </a>
                       <span class="daily-roster__sep">：</span>
                       <span set:html={withMentions(person.summary, true)} />
+                      {post.data.kind !== 'voice' ? (
+                        <span class="daily-roster__source-links" set:html={detailSourceLinks(person.sources)} />
+                      ) : null}
                       {person.via.length > 0 ? (
                         <span class="daily-roster__via">
                           <span aria-hidden="true">·</span>

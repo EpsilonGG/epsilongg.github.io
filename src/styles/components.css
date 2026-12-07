@@ -554,6 +554,21 @@ a.link-row:hover .link-row__label {
   margin-left: var(--space-1);
 }
 
+/*
+  Galgame / Gplus 的「详细」行末来源按钮（2026-12-07 用户裁决）。
+  按 sources 顺序逐条编号，字符就是 ① ② …，样式不另起炉灶：沿用全局 `a`
+  的下划线链接，跟页头「纯文本版」是同一套。声优版不渲染这一组。
+*/
+.daily-roster__source-links {
+  margin-left: var(--space-1);
+}
+
+.daily-roster__source-link {
+  margin-left: var(--space-1);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
 .daily-roster__bili-link {
   margin-left: var(--space-1);
   font-size: var(--text-xs);
