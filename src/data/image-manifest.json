@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-05T16:50:26.096Z",
+  "generatedAt": "2026-12-07T08:19:46.995Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -153,6 +153,907 @@
           "w": 1920,
           "src": "/images/blog/4gamer-gate-of-gates-interview/07-1920.webp",
           "bytes": 63324
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/01.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 120724,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/01-600.webp",
+          "bytes": 35216
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/01-1200.webp",
+          "bytes": 82122
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/02.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 157421,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/02-600.webp",
+          "bytes": 44324
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/02-1200.webp",
+          "bytes": 120628
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/03.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 135764,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/03-600.webp",
+          "bytes": 39740
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/03-1200.webp",
+          "bytes": 93278
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/04.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 138017,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/04-600.webp",
+          "bytes": 38676
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/04-1200.webp",
+          "bytes": 95306
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/05.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 75380,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/05-600.webp",
+          "bytes": 16896
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/05-1200.webp",
+          "bytes": 44720
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/06.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 63562,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/06-600.webp",
+          "bytes": 15234
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/06-1200.webp",
+          "bytes": 42270
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/07.jpg": {
+      "w": 1200,
+      "h": 1579,
+      "bytes": 389239,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/07-600.webp",
+          "bytes": 95722
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/07-1200.webp",
+          "bytes": 341386
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/08.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 115233,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/08-600.webp",
+          "bytes": 31308
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/08-1200.webp",
+          "bytes": 74174
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/09.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 152665,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/09-600.webp",
+          "bytes": 41866
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/09-1200.webp",
+          "bytes": 114590
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/10.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 125288,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/10-600.webp",
+          "bytes": 35684
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/10-1200.webp",
+          "bytes": 84478
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/11.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 157235,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/11-600.webp",
+          "bytes": 44568
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/11-1200.webp",
+          "bytes": 121544
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/12.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 133270,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/12-600.webp",
+          "bytes": 39558
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/12-1200.webp",
+          "bytes": 92660
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/13.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 198547,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/13-600.webp",
+          "bytes": 67176
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/13-1200.webp",
+          "bytes": 159776
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/14.jpg": {
+      "w": 1200,
+      "h": 1800,
+      "bytes": 216763,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/14-600.webp",
+          "bytes": 58404
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/14-1200.webp",
+          "bytes": 142266
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/15.jpg": {
+      "w": 1200,
+      "h": 1800,
+      "bytes": 184243,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/15-600.webp",
+          "bytes": 51440
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/15-1200.webp",
+          "bytes": 110622
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/16.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 158863,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/16-600.webp",
+          "bytes": 49702
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/16-1200.webp",
+          "bytes": 115834
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/17.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 140340,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/17-600.webp",
+          "bytes": 36544
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/17-1200.webp",
+          "bytes": 97582
+        }
+      ]
+    },
+    "/images/blog/4gamer-last-origin-2-agf2026/18.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 158618,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/18-600.webp",
+          "bytes": 47052
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-last-origin-2-agf2026/18-1200.webp",
+          "bytes": 115918
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/01.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 96808,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/01-600.webp",
+          "bytes": 27872
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/01-1200.webp",
+          "bytes": 63780
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/02.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 191823,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/02-600.webp",
+          "bytes": 54550
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/02-1200.webp",
+          "bytes": 151538
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/03.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 96632,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/03-600.webp",
+          "bytes": 26292
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/03-1200.webp",
+          "bytes": 66436
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/04.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 201263,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/04-600.webp",
+          "bytes": 66068
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/04-1200.webp",
+          "bytes": 163326
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/05.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 187775,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/05-600.webp",
+          "bytes": 59564
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/05-1200.webp",
+          "bytes": 152990
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/06.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 169949,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/06-600.webp",
+          "bytes": 53274
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/06-1200.webp",
+          "bytes": 130136
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/07.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 171986,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/07-600.webp",
+          "bytes": 53686
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/07-1200.webp",
+          "bytes": 132950
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/08.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 183219,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/08-600.webp",
+          "bytes": 54504
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/08-1200.webp",
+          "bytes": 141652
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/09.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 128614,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/09-600.webp",
+          "bytes": 36200
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/09-1200.webp",
+          "bytes": 85306
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/10.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 125926,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/10-600.webp",
+          "bytes": 33336
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/10-1200.webp",
+          "bytes": 79514
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/11.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 129168,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/11-600.webp",
+          "bytes": 36786
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/11-1200.webp",
+          "bytes": 88686
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/12.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 110438,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/12-600.webp",
+          "bytes": 31456
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/12-1200.webp",
+          "bytes": 71526
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/13.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 129307,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/13-600.webp",
+          "bytes": 37706
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/13-1200.webp",
+          "bytes": 85342
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/14.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 109778,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/14-600.webp",
+          "bytes": 30776
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/14-1200.webp",
+          "bytes": 79014
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/15.jpg": {
+      "w": 1200,
+      "h": 852,
+      "bytes": 141023,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/15-600.webp",
+          "bytes": 40034
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/15-1200.webp",
+          "bytes": 101606
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/16.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 176893,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/16-600.webp",
+          "bytes": 51992
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/16-1200.webp",
+          "bytes": 137306
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/17.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 132538,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/17-600.webp",
+          "bytes": 38100
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/17-1200.webp",
+          "bytes": 93998
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/18.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 70895,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/18-600.webp",
+          "bytes": 19480
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/18-1200.webp",
+          "bytes": 41982
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/19.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 160169,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/19-600.webp",
+          "bytes": 42984
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/19-1200.webp",
+          "bytes": 125598
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/20.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 182629,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/20-600.webp",
+          "bytes": 53818
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/20-1200.webp",
+          "bytes": 147582
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/21.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 113355,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/21-600.webp",
+          "bytes": 29578
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/21-1200.webp",
+          "bytes": 79094
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/22.jpg": {
+      "w": 1200,
+      "h": 1703,
+      "bytes": 349427,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/22-600.webp",
+          "bytes": 96096
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/22-1200.webp",
+          "bytes": 270326
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/23.jpg": {
+      "w": 1200,
+      "h": 1703,
+      "bytes": 348976,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/23-600.webp",
+          "bytes": 93422
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/23-1200.webp",
+          "bytes": 266298
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/24.jpg": {
+      "w": 1200,
+      "h": 1690,
+      "bytes": 171272,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/24-600.webp",
+          "bytes": 45506
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/24-1200.webp",
+          "bytes": 109460
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/25.jpg": {
+      "w": 1200,
+      "h": 1703,
+      "bytes": 260562,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/25-600.webp",
+          "bytes": 72180
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/25-1200.webp",
+          "bytes": 171980
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/26.jpg": {
+      "w": 1024,
+      "h": 576,
+      "bytes": 64889,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/26-600.webp",
+          "bytes": 21784
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/26-1024.webp",
+          "bytes": 42708
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/27.jpg": {
+      "w": 1024,
+      "h": 576,
+      "bytes": 72787,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/27-600.webp",
+          "bytes": 24404
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/27-1024.webp",
+          "bytes": 46676
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/28.jpg": {
+      "w": 1024,
+      "h": 576,
+      "bytes": 48394,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/28-600.webp",
+          "bytes": 14500
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/28-1024.webp",
+          "bytes": 26638
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/29.jpg": {
+      "w": 1024,
+      "h": 576,
+      "bytes": 94226,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/29-600.webp",
+          "bytes": 33264
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/29-1024.webp",
+          "bytes": 65134
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/30.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 125355,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/30-600.webp",
+          "bytes": 32984
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/30-1200.webp",
+          "bytes": 94290
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/31.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 105789,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/31-600.webp",
+          "bytes": 29590
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/31-1200.webp",
+          "bytes": 68766
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/32.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 92350,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/32-600.webp",
+          "bytes": 24700
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/32-1200.webp",
+          "bytes": 54580
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/33.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 84051,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/33-600.webp",
+          "bytes": 22142
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/33-1200.webp",
+          "bytes": 47596
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/34.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 71224,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/34-600.webp",
+          "bytes": 17820
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/34-1200.webp",
+          "bytes": 37518
+        }
+      ]
+    },
+    "/images/blog/4gamer-scon-agf2026-interview/35.jpg": {
+      "w": 1017,
+      "h": 471,
+      "bytes": 93578,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/35-600.webp",
+          "bytes": 32790
+        },
+        {
+          "w": 1017,
+          "src": "/images/blog/4gamer-scon-agf2026-interview/35-1017.webp",
+          "bytes": 76394
         }
       ]
     },
