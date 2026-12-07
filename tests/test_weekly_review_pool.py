@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import importlib
 import importlib.util
+import json
 import sys
 import tempfile
 import unittest
@@ -136,6 +137,28 @@ class ReviewPoolTests(unittest.TestCase):
             self.assertEqual("restore", second["record_verdicts"]["r0001"]["action"])
             evidence = json.loads((out / "evidence" / "human-overrides.json").read_text(encoding="utf-8"))
             self.assertEqual("tester", evidence[0]["by"])
+
+    def test_render_all_adds_new_default_deletions(self):
+        """新条目被规则默认排除时，旧 decisions 不能把它挡在删除列表外。"""
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            result = pipeline.run(_corpus(), RULES)
+            data = render.build_editor_data(result, "Galgame 周报", "lead")
+            old = render.default_decisions(data)
+            old["item_order"]["synthetic"] = ["old:key", "new:key"]
+            old["deleted_items"] = ["old:key"]
+            with mock.patch.object(render, "default_decisions", return_value=old):
+                render.render_all(result, out)
+            prior = json.loads((out / "decisions.json").read_text(encoding="utf-8"))
+
+            fresh = dict(old)
+            fresh["deleted_items"] = ["old:key", "new:key"]
+            with mock.patch.object(render, "default_decisions", return_value=fresh):
+                render.render_all(result, out, decisions=prior)
+            merged = json.loads((out / "decisions.json").read_text(encoding="utf-8"))
+            self.assertIn("new:key", merged["deleted_items"])
+            self.assertNotIn("new:key", prior["deleted_items"])
 
 
 if __name__ == "__main__":

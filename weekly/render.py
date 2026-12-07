@@ -556,7 +556,13 @@ def render_all(result: dict, out_dir, decisions: dict | None = None,
             "deleted_highlights": set(base.get("highlight_order") or []),
         }
         for field, keys in valid.items():
-            merged[field] = [k for k in (merged.get(field) or []) if k in keys]
+            # 旧 decisions 里的删除/恢复是人工意志，照旧保留；但本轮规则新判出的
+            # default_deleted 条目必须补进删除列表，否则初稿会漏出「未标注品牌」
+            # 这类默认排除项，check 也随之拦下（2026-12-07 日报改版后暴露）。
+            prior = [k for k in (decisions.get(field) or []) if k in keys]
+            fresh = [k for k in (base.get(field) or [])
+                     if k in keys and k not in prior]
+            merged[field] = prior + fresh
         base_so = list(base.get("section_order") or [])
         prior_so = [s for s in (merged.get("section_order") or []) if s in base_so]
         merged["section_order"] = prior_so + [s for s in base_so if s not in prior_so]

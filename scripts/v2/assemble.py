@@ -131,28 +131,35 @@ def merged_groups(
     summary 与来源；页面「详细」的一行会变长，但不再丢信息。
     """
     names = names or {}
+    # 声优 / Galgame 名单里的 handle 有大小写（KAMiSiRO_cast），判卷按大小写
+    # 精确匹配；分组仍按小写归一，输出时还原名单写法。
+    canonical = {str(k).lower(): str(k) for k in names}
     by_handle: OrderedDict[str, list[dict]] = OrderedDict()
     displays: dict[str, str] = {}
+    raw_handles: dict[str, str] = {}
     for group in groups or []:
         handle, display = _handle_for(group, base, names)
-        handle = str(handle or "").strip().lower()
-        if not handle:
+        handle = str(handle or "").strip()
+        key = handle.lower()
+        if not key:
             continue
-        by_handle.setdefault(handle, []).append(group)
-        displays.setdefault(handle, display or handle)
+        by_handle.setdefault(key, []).append(group)
+        displays.setdefault(key, display or handle)
+        raw_handles.setdefault(key, handle)
     allowed = {row["id"] for row in base.get("rows") or []}
     merged: list[dict] = []
-    for handle, members in by_handle.items():
+    for group_key, members in by_handle.items():
+        handle = canonical.get(group_key, raw_handles.get(group_key, group_key))
         sources: list[str] = []
         for group in members:
             for item_id in group.get("item_ids") or []:
-                key = str(item_id)
-                if key in allowed and key not in sources:
-                    sources.append(key)
+                item_key = str(item_id)
+                if item_key in allowed and item_key not in sources:
+                    sources.append(item_key)
         merged.append(
             {
                 "handle": handle,
-                "display": displays.get(handle, handle),
+                "display": displays.get(group_key, handle),
                 "sources": sources,
                 "summary": _combine_summaries([g.get("summary") for g in members]),
                 "merged_count": len(members),

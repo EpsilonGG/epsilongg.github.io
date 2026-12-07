@@ -17,6 +17,18 @@
       "reason": "用已确认的 V2 主编答案离线重装配 261206-gp：people 仍一行一账号，但每条素材的简要内容全部编号写出、来源全部保留；替换这一期正本先看页面效果。"
     },
     {
+      "path": "data/daily/261206/report.json",
+      "authorized_on": "2026-12-07",
+      "authorized_by": "用户（2026-12-07：把详细栏逐条简要的改动同步到另外两期日报）",
+      "reason": "用已确认的 V2 主编答案离线重装配 261206：people 逐条编号写出每条素材的简要内容，同账号来源全保留；每日声优版正本随本次同步替换。"
+    },
+    {
+      "path": "data/daily/261206-g/report.json",
+      "authorized_on": "2026-12-07",
+      "authorized_by": "用户（2026-12-07：把详细栏逐条简要的改动同步到另外两期日报）",
+      "reason": "用已确认的 V2 主编答案离线重装配 261206-g：people 逐条编号写出每条素材的简要内容，同账号来源全保留；Galgame 版正本随本次同步替换。"
+    },
+    {
       "path": "scripts/daily/compact.py",
       "authorized_on": "2026-11-30",
       "authorized_by": "用户（2026-11-30 Phase 1 明确要求新建 scripts/daily/compact.py）",

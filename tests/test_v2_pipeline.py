@@ -715,6 +715,20 @@ class TestV2Assembly(unittest.TestCase):
         self.assertNotIn("…", summary)
         self.assertGreater(len(summary), 16 * 10)
 
+    def test_merged_groups_restore_roster_handle_case(self):
+        # 声优 / Galgame 名单里有 KAMiSiRO_cast 这类大小写，判卷按原样匹配。
+        base = {"rows": [{"id": "x:1"}, {"id": "x:2"}]}
+        groups = [
+            {"key": "alice", "summary": "第一条", "item_ids": ["x:1"]},
+            {"key": "ALICE", "summary": "第二条", "item_ids": ["x:2"]},
+        ]
+        merged = assemble.merged_groups(groups, base, {"Alice": "爱丽丝"})
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(merged[0]["handle"], "Alice")
+        self.assertEqual(merged[0]["sources"], ["x:1", "x:2"])
+        self.assertIn("第一条", merged[0]["summary"])
+        self.assertIn("第二条", merged[0]["summary"])
+
 
 class TestV2Priority(unittest.TestCase):
     def test_voice_first_and_independent_publish(self):
