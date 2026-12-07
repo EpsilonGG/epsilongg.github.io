@@ -3,8 +3,8 @@
 > 适用项目：EpsilonGG 个人站（`github.com/EpsilonGG/epsilongg.github.io`，本机路径 `Desktop\github page work`）
 > 配套工具：X-Reader（抓取+规范化）。本机 checkout 在 `github page work/.xreader`（2026-11-01 起；
 > 原先的 `Desktop/X-rss-workspace/X-Reader` 两天里被清掉两次，别再放回桌面）。
-> 最后更新：2026-10-26（M3.9：出稿改走「出题 → 答题 → 判卷合并」，`confirm` 定稿前再判一次；
-> 金文件基准期改成可切换的 `tests/golden/current.json`）
+> 最后更新：2026-12-07（出稿改走 `scripts/v2/`：基础层 → 一次全局主编 → 两道闸门 → 装配；
+> 旧的 `prompt --flat` 链路保留作回退。`confirm` 定稿前仍会自动判卷一次）
 
 ---
 
@@ -17,7 +17,7 @@
 | 角色 | 位置 | 负责什么 |
 | --- | --- | --- |
 | **X-Reader（抓取侧）** | GitHub 上的 X-Reader 仓库；本机 checkout 在 `github page work/.xreader` | 每日自动抓取 X 推文，规范化为 `NormalizedItem`，写入并提交 `data/items/*.jsonl` |
-| **本地组装 + 本地 LLM** | 站点仓库 `scripts/daily_digest.py` + `scripts/daily.sh`，外加本机 WorkBuddy | 把 `data/items` 确定性组装成 `out/<期号>/report.json` 骨架；由 WorkBuddy 填 `description` / `highlights` / `works` / `interactions` / `people` |
+| **本地组装 + 本地 LLM** | 站点仓库 `scripts/daily_digest.py`（骨架与既有闸门）+ `scripts/daily_v2.py`（V2 出稿）+ `scripts/daily.sh`，外加本机 WorkBuddy | 先把 `data/items` 确定性组装成 `out/<期号>/report.json` 骨架，再由 V2 走「基础层 → 一次全局主编 → 装配」，产出 `out/<期号>/answer/all.json`，交既有 `apply` / `confirm` 落正本 |
 | **站点仓库（发布侧）** | `Desktop\github page work` = `epsilongg.github.io` | 存放脚本与 `data/daily/<期号>/report.json`；`git push` 后 Actions 自动构建部署到 GitHub Pages |
 
 **数据流（每天一次）：**
@@ -31,7 +31,9 @@ X-Reader CI (每日 04:05 / 15:05 UTC)
    本地：python scripts/daily_digest.py --items-dir <X-Reader>/data/items
         └─ 产出 out/<期号>/report.json（四段全空的骨架）+ briefing
         │
-   本地 WorkBuddy：读 briefing，填今日看点 / 作品动态 / 互动 / 每人一句
+   本地 V2：base → preflight → plan → 基础层答题 → gate base
+        → 一次全局主编 → gate editorial → assemble → check
+        └─ 产出 out/<期号>/answer/all.json（四段内容齐全）
         │
    本地：confirm 定稿 → publish 搬到 data/daily/<期号>/report.json
         │
@@ -331,6 +333,9 @@ DAILY_PROXY=http://127.0.0.1:7897 python scripts/daily_prepare.py --kind galgame
 | 3 | 抓取仓库拉取失败 | 检查网络/代理，同样不要写 |
 | 5 | 这一天**只抓到一半**（最后一条距 24:00 超过 2 小时） | 先 `trigger_fetch.py` 补抓再重跑；确认要出残稿才加 `--allow-partial` |
 
+> `daily_prepare.py` 末尾仍会打印旧链路的 `prompt --flat` 提示；它在日报保护集里，暂未改。
+> **以本指南步骤 2 的 V2 命令为准**，不要照脚本末尾那两行操作。
+
 ### 步骤 1 — 组装日报草稿（确定性、无 LLM）
 
 ```bash
@@ -362,42 +367,89 @@ python scripts/daily_digest.py build --kind galgame --items-dir ".xreader/data-g
 - 产出：
   - `out/<期号>/report.json` —— 站点内容的**正本骨架**：`accounts` 已按名单序排好，`highlights` / `interactions` 是空数组、`works` 是空串，`people` 每人一条 `summary: ""`（主号一行、其余号进 `via`），`issue.status` 是 `draft`。
   - `out/<期号>.briefing.txt` —— 喂给 LLM 的事实摘要（推文原文 + 互动数都在这里，已被 `.gitignore` 忽略，属本地中间产物）。
-  - `out/<期号>.generate.json` —— M3 的题库（分类与条目 key），`prompt` / `apply` 用它。
+  - `out/<期号>.generate.json` —— 分类与条目 key；V2 的 `base` 用它建索引（旧链路的 `prompt` / `apply` 也用它）。
 - **注意：脚本不再把推文原文写进正本**，只写骨架。要写摘要必须看 `briefing.txt`。
 - **站点读的不是这个文件。** 站点读 `data/daily/<期号>/report.json`，由步骤 2.6 的 `publish` 搬过去。草稿留在 `out/`，构建永远看不到它。
 - **空跑预览（无真实数据）：** 直接 `./scripts/daily.sh 2026-10-24`，会用仓库内的 `scripts/sample_items/` 样例数据生成一份预览，方便测试流程。补一期过去的用 `AT="2026-10-24 21:00" ./scripts/daily.sh 2026-10-24`。
 
-### 步骤 2 — 出题、答题、判卷合并（唯一需要 LLM 的地方）
+### 步骤 2 — V2 出稿：基础层 → 一次全局主编 → 装配（唯一需要 LLM 的地方）
 
-对 WorkBuddy 说：**"填写今天的日报"**。从 M3.9 起，这条路不再是「直接改正本」，
-而是三步，中间那一步才是模型：
+2026-12-07 起，正文不再走「一整份题面 → 一整份回答」。改走 `scripts/v2/`：
+**基础工作分片，编辑判断全局；程序负责验证，主编负责取舍；失败只修一格，不整批重做。**
+
+对 WorkBuddy 说：**"按 V2 出今天的日报"**。三期通用的一组命令：
 
 ```bash
-python scripts/daily_digest.py prompt --issue <期号> --flat   # 出题
-#   …读 out/<期号>/prompt/all.md，把回答写成 out/<期号>/answer/all.json…
-python scripts/daily_digest.py apply --issue <期号> --answer out/<期号>/answer/all.json   # 判卷 + 合并
+python scripts/daily_v2.py base <期号>          # 1. 基础索引（不调模型）
+python scripts/daily_v2.py preflight <期号>     # 2. 隔离敏感原文（不调模型）
+python scripts/daily_v2.py plan <期号>          # 3. 基础层题面 + dispatch.json
+#    模型按 dispatch.json 逐单元作答，写 out/<期号>/v2/answers/<栏目>/<单元>.json
+python scripts/daily_v2.py merge <期号> detailed
+python scripts/daily_v2.py merge <期号> new_works
+python scripts/daily_v2.py gate <期号> base      # 4. 基础层闸门；不过不出精选层题
+python scripts/daily_v2.py editorial-input <期号>
+python scripts/daily_v2.py editor-prompt <期号>  # 5. 一次全局主编题面
+#    模型写一份主编答案，例如 out/<期号>/v2/editor-answer.json
+python scripts/daily_v2.py editor-apply <期号> --answer out/<期号>/v2/editor-answer.json
+python scripts/daily_v2.py gate <期号> editorial # 6. 精选层闸门
+python scripts/daily_v2.py assemble <期号>       # 7. 装配成 out/<期号>/answer/all.json
+python scripts/daily_v2.py check <期号>          # 8. 发布前总检查
 ```
 
-**为什么绕这一圈。** 以前是直接改 `report.json`，`apply` 的判卷完全不生效——
-七期已发布的正本里 `people[].sources` 全是空数组，没有一处能被机器验证。
-现在题面里每条材料都带来源 key（`[x:2113…]`），回答里的每句话都要指回一个 key，
-`apply` 逐条核对：来源不存在、handle 不在名单里、长度超限，都会**整份拒收**并指出是哪一句。
+`scripts/daily_v2.py` 只是入口薄壳：`v2` 是包，直接 `python -m v2` 要求当前目录是
+`scripts/`，而文档与自动化都在仓库根目录执行。用这个入口，`out/`、`data/` 始终相对仓库根解析。
 
-**题面 `prompt/all.md` 里有什么**：本期全部条目，按账号分组，每条前面是 `[key] @账号 · 时间 · 类型`，
-外加本期的 handles 清单和回答模板。它是**唯一的事实来源**——只写里面有的东西。
+**为什么换。** 旧链路把全天素材塞进一份 `prompt/all.md`（实测 146–180 KB），模型既要逐人归纳、
+又要挑头条、还要判新作；任何一处拒答或格式错，整份重来，题面越大越容易触发内容过滤。
+V2 把「事实整理」和「编辑判断」拆开：
 
-**回答 `answer/all.json` 的形状**（`category` 固定 `"all"`）：
+| 层 | 栏目 | 谁做 | 产物 |
+| --- | --- | --- | --- |
+| 基础层 | `detailed`（详细）/ `new_works`（新作） | 按账号/作品动态分片，可并行 | 每单元一份答案 |
+| 精选层 | `highlights`（今日要点）/ `insights`（Gplus）/ `interactions`（互动） | **一次全局主编**，看全量结构化事实 | 一份主编答案 |
 
-```json
-{
-  "category": "all",
-  "summary": "今日看点的简报，≤70 字，会直接当页面副标题",
-  "works": ["作品动态：一条一个作品，写清作品名 + 制作中／发售／预约／销量里程碑，不加链接"],
-  "highlights": [{"text": "…", "sources": ["x:2113…"]}],
-  "interactions": [{"text": "…", "sources": ["x:2114…"]}],
-  "people": [{"handle": "…", "summary": "…", "sources": ["x:2115…"]}]
-}
-```
+精选层的题面在基础层闸门通过前**不会生成**（`dispatch.json` 的 `editorial_blocked=true`）；
+即使提前写了，`gate editorial` 也会拦下。
+
+**每一步的文件在哪：**
+
+| 步骤 | 读 | 写 |
+| --- | --- | --- |
+| `base` | `data/xreader/<kind>/<YYYY-MM-DD>.jsonl`、`out/<期号>.generate.json`（Gplus 直接读切片） | `out/<期号>/v2/base-index.json` |
+| `preflight` | base-index | `out/<期号>/v2/quarantine.json` |
+| `plan` | base-index + 隔离清单 | `out/<期号>/v2/prompts/<栏目>/<单元>.md`、`dispatch.json` |
+| 答题 | 题面 `.md` | `out/<期号>/v2/answers/<栏目>/<单元>.json` |
+| `merge` | 该栏目全部单元答案 | `out/<期号>/v2/answers/<栏目>-merged.json` |
+| `gate base` | 两份 merged | `out/<期号>/v2/gates/base.json`；通过后回填 `enriched-index.json` |
+| `editor-*` | enriched-index + 候选 + 事件关联 | `editorial-input.json`、`prompts/editorial/GLOBAL.md`、四份 merged |
+| `gate editorial` | 四份 merged | `gates/editorial.json`（含 `production_ready`） |
+| `assemble` | 全部 merged | `out/<期号>/answer/all.json`；Gplus 是 `out/gplus/reports/<Gplus_NNN>.json` |
+| `check` | state + 两道 gate | 只读；不全就退出 1 |
+
+**答题口径**（题面末尾有 JSON 模板，结构照抄）：
+
+- `detailed`：一个单元一组，`summary` 覆盖本单元全部有效素材；`item_ids` 必须指向题面里真实存在的 key。
+- `new_works`：只做**候选确认**（合并同作品、剔除误识别、确认 `status` 与日期），不写最终文案；
+  最终新作条目由主编统一生成。
+- 一次主编：`summary`（≤70 字）、`headline` + `decision`（没有头条也要写理由）、`works`、
+  `highlights`、`insights`（Gplus）、`interactions`。`highlights` 超过 3 条必须带 `rank`；
+  `interactions` 必须有 `topic / participants / why`；每条都要挂 `sources`。
+- **隔离行不许猜写**：`quarantine.json` 里的 id 只在 `unresolved_ids` 里交回，等人工裁决；
+  不能凭空归纳，也不能假装已覆盖。
+- **拒答按单元处理**：`python scripts/daily_v2.py refuse <期号> <stage> <unit> "<原因>"` 记账；
+  修完隔离清单后只重跑该单元，不 reset 整期。
+- **只返工一个栏目**：
+  ```bash
+  python scripts/daily_v2.py repair <期号> interactions --answer <单栏目答案.json>
+  ```
+  可选栏目：`new_works` / `highlights` / `insights` / `interactions`。
+
+**装配之后仍走既有闸门**：
+`daily_digest.py apply --answer out/<期号>/answer/all.json` → `audit` / `confirm` / `ja`（声优版）/
+`publish`。V2 不碰 `report.json`，也不改发布接口；来源、长度、语言检查一条没少。
+
+**回退。** 旧链路没有删：`daily_digest.py prompt --issue <期号> --flat` → 写 `answer/all.json`
+→ `apply`。V2 出问题就把自动化切回这一段；不要同时改两条链路。
 
 编辑口径（这部分是人的决定，判卷管不了）：
 
@@ -435,6 +487,9 @@ python scripts/daily_digest.py apply --issue <期号> --answer out/<期号>/answ
 > `apply` 之后可以直接构建预览：`npm run dev` 看 `/daily/<期号>/`。
 
 ### 步骤 2.5 — 判卷（随时可跑，也能查已发布的期）
+
+> V2 的两道 `gate` 是**出稿闸门**（覆盖、来源、结构、重复）；这里的 `audit` 是**落盘闸门**
+> （正本 schema、语言、长度、handle）。两者不互相替代：`apply` 与 `confirm` 时仍会自动跑。
 
 ```bash
 python scripts/daily_digest.py audit --issue <期号>                 # 查工作区
@@ -478,9 +533,11 @@ python scripts/daily_digest.py audit --issue <期号> --published     # 查 data
 `scripts/daily_repair_language.py`（对照表 `README/reports/_archive-2026-11/daily-language-repair-2026-11-06.json`），
 它只改文案字符串，`sources`／`handle`／数组顺序一个字节都不动。
 
-### 步骤 2.6 — 分类出稿（可选，暂未启用）
+### 附 — 分类出稿（旧链路，V2 不使用）
 
-现在一期就是一篇（`category="all"`），所以用 `--flat`。等真要按「聊人 / 聊音声 / 聊事情」分栏时，
+V2 的「基础层 / 精选层」已经按栏目拆开，不再走下面的分类题面；这一段只留作旧链路参考。
+
+现在一期就是一篇（`category="all"`），所以旧链路用 `--flat`。等真要按「聊人 / 聊音声 / 聊事情」分栏时，
 改用分类链路，判卷完全通用：
 
 ```bash
@@ -577,7 +634,9 @@ commit（2026-10-26 就把一篇 496 行的新访谈卷进了「docs: 抓取侧�
 | `.xreader/` 整个不见了 | 不影响出稿：`daily_prepare` 会自动改用 `data/xreader/` 的切片（最近 14 天）。要更早的数据再重建 checkout：`git clone --depth 1 https://github.com/EpsilonGG/X-Reader .xreader` |
 | 想补过去的某天 | 用 `--date YYYY-MM-DD` 选数据（这一天就是期号），`--at` 只写真实发布时间；数据 append-only 会保留历史 |
 | 想换 Python 解释器 | `daily.sh` 顶部 `PY="${PYTHON:-python3}"`，可改为本机 Python 路径；或直接用 `PY=... bash scripts/daily.sh` |
-| `apply` 报「来源不存在」 | 回答里的 key 抄错了。题面 `prompt/all.md` 里每条材料前面的 `[x:…]` 才是合法值，不要自己拼 |
+| `apply` 报「来源不存在」 | 回答里的 key 抄错了。合法值是 `out/<期号>/v2/base-index.json` 里的 `id`（旧链路看 `prompt/all.md` 的 `[x:…]`），不要自己拼 |
+| V2 `gate base` 报「required rows uncovered」 | 有单元漏答或 `item_ids` 写错；按 `problems` 指出的 id 补对应单元，再 `merge` → `gate` |
+| V2 `gate editorial` 报「no headline / rank」 | 主编答案缺 `headline` 或超过 3 条没写 `rank`；补 `decision` 说明或调整条数，不要删真实事件凑数 |
 | `confirm` 说判卷没过 | 按输出的路径改正本/回答；真要让缺来源的稿子过去才用 `--no-audit`（会记一笔） |
 | 构建日志出现「N 行不是合法 JSON，已跳过」 | 抓取文件里有坏行。先看是哪几行（脚本会打印 `文件名#行号`），再看 X-Reader 那边是不是写到一半被杀 |
 | 金文件红了（`check:daily` 报 diff） | 先看 diff 是「版式真的变了」还是「内容真的改了」。确认是有意的，再 `npm run golden:daily:switch` 换基准；**不要为了让它变绿而无脑重抓** |
@@ -590,13 +649,16 @@ commit（2026-10-26 就把一篇 496 行的新访谈卷进了「docs: 抓取侧�
 
 | 文件 | 作用 |
 | --- | --- |
-| `scripts/daily_digest.py` | ★ **规范、唯一的组装脚本**（无 LLM 的一半）。**不要再改 `X-rss-workspace/daily-report/digest.py`**，那是被取代的旧原型 |
+| `scripts/daily_digest.py` | ★ **骨架 + 既有闸门的命令门面**：`build` 出骨架，`apply` / `audit` / `confirm` / `ja` / `publish` 仍是定稿与发布入口。**不要再改 `X-rss-workspace/daily-report/digest.py`**，那是被取代的旧原型 |
+| `scripts/daily_v2.py` | ★ **V2 出稿入口**：把 `scripts/` 放进导入路径后转给 `v2.cli`，让 `python scripts/daily_v2.py <命令>` 能在仓库根目录直接跑 |
+| `scripts/v2/` | ★ V2 流水线：`base_index` / `prompts` / `stages` / `global_editor` / `work_candidates` / `refusal` / `assemble` / `priority` / `replay` / `cli`。只写 `out/<期号>/v2/`，最后交既有 `apply` / `confirm` / `publish` |
+| `out/<期号>/v2/` | V2 中间产物：`base-index.json`、`quarantine.json`、`prompts/`、`answers/`、`gates/`、`editorial-input.json`、`state.json`、`calls.jsonl` |
 | `scripts/daily_prepare.py` | ★ **自动化入口**：`git pull` 抓取仓库 → 数目标日条数（0 条退 2，只抓到一半退 5）→ 调 digest 出骨架。`--kind voice/galgame` 选哪一版（决定期号后缀、名单、读 `data/` 还是 `data-galgame/`）。确定性、无 LLM |
 | `scripts/trigger_fetch.py` | ★ 用 `workflow_dispatch` **立刻**触发 X-Reader 抓取（两版），等 run 完成 → `git pull` → 验目标日覆盖到几点。`--report` 复核 cron 延迟，`--verify-only` 只查本地数据。需要 `XREADER_TOKEN` |
 | `scripts/xreader_slice.py` | 把 `.xreader/` 的全量库切成 `data/xreader/<kind>/YYYY-MM-DD.jsonl`（按 JST 分日、按 `identity_key` 去重、滚存 14 天）。`daily_prepare` 拉完数据自动调它；`--date` 补单天，`--keep` 改窗口 |
 | `data/xreader/` | 上面那份切片。**日报原料，不进 `dist/`**——`data/` 不在 `public/` 里，`deploy.yml` 也对它设了 `paths-ignore`。见目录内 `README.md` |
 | `scripts/daily_condense.py` | 把 briefing 压成编辑视图（去 URL／互动数／纯转发，关键词优先）。5.2 万 → 1.5 万 token |
-| `scripts/daily/` | M1–M4 的包：`build` / `window` / `incremental` / `dedupe` / `order` / `export` / `prompt` / `apply` / `validate` / `audit` / `confirm` / `publish` / `migrate` |
+| `scripts/daily/` | M1–M4 的包：`build` / `window` / `incremental` / `dedupe` / `order` / `export` / `prompt` / `apply` / `validate` / `audit` / `confirm` / `publish` / `migrate`。V2 只复用后半段闸门；`prompt` 留给旧链路回退 |
 | `scripts/daily/audit.py` | ★ M3.9 事后判卷：来源 key 是否真实、handle 是否名单内且本期有条目、长度。`confirm` 定稿前自动跑 |
 | `scripts/daily_golden.py` | M4.8 金文件：抓 `.prose` 纯文本比对；基准期在 `tests/golden/current.json`，`--switch` 换基准 |
 | `scripts/check_daily_site.py` | M4 出口闸门：三种产物齐全、JSON 与正本逐字节相同、两个 Feed 不混、跑金文件 |
@@ -606,7 +668,7 @@ commit（2026-10-26 就把一篇 496 行的新访谈卷进了「docs: 抓取侧�
 | `README/reports/_archive-2026-11/daily-m5-m6-options.html` | M5（图片）/ M6（视频稿）的选型比较、代价与顺序。开工前先读 |
 | `scripts/push_site.py` | 提交并推送，绕开本机 `git push` 被 SIGTERM 的问题（GCM 取 token → 临时 askpass → 推完即删）。**日报要带 `--path data/daily/ --path data/xreader/`**，否则 `git add -A` 会卷进无关改动 |
 | `scripts/sync_xreader_accounts.py` | 站点名单 → `X-Reader/accounts.yaml` + `accounts.galgame.yaml`（两版分开写，只收 `active != false`）。`--check` 只比对 |
-| `scripts/daily.sh` | 一键流程包装：组装 → 提示用 WorkBuddy 填摘要 → 打印 git 命令（第二个参数之外还可给 `voice` / `galgame`） |
+| `scripts/daily.sh` | 一键流程包装：组装骨架 → 打印 V2 出稿命令（`base` / `plan` / `merge` / `gate` / `editor-*` / `assemble`）→ 打印定稿与 git 命令 |
 | `scripts/build_roster_overview.py` | 两版名单合并成一张只读总表 `README/reports/_archive-2026-11/daily-roster-2026-10.html`（四个大类 + 未入册候选） |
 | `scripts/rss_to_items.py` | 把 X-rss-main 的**真实** RSS feeds（`output/feeds_processed/*.xml`）转成 NormalizedItem JSONL（账号/原文链接/内容均为真实；该 RSS 源不含媒体与互动数） |
 | `scripts/sample_items/x.jsonl` | 预览/测试数据。现由 `rss_to_items.py` 从 X-rss-main 真实 feeds 生成（**真实推文**，非编造） |
@@ -768,13 +830,13 @@ npm run golden:daily:switch -- --id 261025
 ### 2.9 可能的改进（非必须）
 
 1. 给 `daily_digest.py` 加 `--source x` 过滤，避免以后混入 RSS/YouTube 数据。
-2. 把"步骤 2 填摘要"也脚本化，进一步减少手动步骤（权衡见 §2.6）。
+2. V2 已取代「步骤 2 填摘要」的旧链路；下一步是用 `out/<期号>/v2/calls.jsonl` 统计端到端耗时与拒答，再决定是否继续压缩单元数。
 3. 给 `daily.sh` 增加自动 `git add/commit/push`（目前只打印命令，避免误提交）。
 4. `counts.items` 在迁移的七期里是 0（原始条目库已清）。只有 `261025` 的真值还能从
    `out/261025.generate.json` 里读回来（342 条），其余六期补不了——要么接受，要么在
    JSON 出口里加一句说明。
-5. `report.json` 的 `categories` / `insights` 两个字段现在是空的（分类出稿还没启用），
-   页面整节不渲染。这是给 M4 之后留的口子，不是 bug。
+5. `report.json` 的 `categories` 仍为空（分类出稿没启用）；`insights` 只有 Gplus 用。
+   页面空节不渲染，这是给分类视图留的口子，不是 bug。
 
 ### 2.10 账号级降噪（名单里的 `filter` 段）
 
@@ -824,31 +886,46 @@ npm run golden:daily:switch -- --id 261025
 ## 三、一句话速查
 
 ```
-每天两期，一版一期；两版走同一套工序，声优版多一道 Ci-en：
+每天三期，一版一期；三期都走 V2，声优版多一道 Ci-en：
 
-  0) 两版各出一份骨架（--kind 决定期号后缀、名单、数据目录）
+  0) 出骨架（--kind 决定期号后缀、名单、数据目录）
      python scripts/daily_prepare.py --kind voice      # 声优版 → 261031
      python scripts/daily_prepare.py --kind galgame    # Galgame 版 → 261031-g
+     （Gplus 先 gplus_fetch → gplus_replies → gplus_slice，期号 261031-gp）
      （退出码 2 = 那天没数据 / 该版还没开始抓，跳过这一版，不要写空稿）
 
-  1) python scripts/daily_digest.py prompt --issue <期号> --flat
-     让 WorkBuddy 读 out/<期号>/prompt/all.md，把回答写成 out/<期号>/answer/all.json
-     （summary ≤70 字 / works / highlights / interactions / people[].summary，每条带 sources）
-     python scripts/daily_digest.py apply --issue <期号> --answer out/<期号>/answer/all.json
-  2) python scripts/daily_digest.py confirm --issue <期号>   # 定稿（会再判一次卷）
-  3) python scripts/daily_digest.py ja --issue <期号>        # 只有声优版；Galgame 版跳过
+  1) V2 出稿（三期同一组命令）
+     python scripts/daily_v2.py base <期号>
+     python scripts/daily_v2.py preflight <期号>
+     python scripts/daily_v2.py plan <期号>
+     → 模型按 out/<期号>/v2/dispatch.json 写 answers/<栏目>/<单元>.json
+     python scripts/daily_v2.py merge <期号> detailed
+     python scripts/daily_v2.py merge <期号> new_works
+     python scripts/daily_v2.py gate <期号> base
+     python scripts/daily_v2.py editorial-input <期号>
+     python scripts/daily_v2.py editor-prompt <期号>
+     → 模型写主编答案 out/<期号>/v2/editor-answer.json
+     python scripts/daily_v2.py editor-apply <期号> --answer out/<期号>/v2/editor-answer.json
+     python scripts/daily_v2.py gate <期号> editorial
+     python scripts/daily_v2.py assemble <期号>       # Gplus 加 --gplus-id Gplus_NNN
+     python scripts/daily_v2.py check <期号>
+
+  2) python scripts/daily_digest.py apply --issue <期号> --answer out/<期号>/answer/all.json
+  3) python scripts/daily_digest.py confirm --issue <期号>   # 定稿（会再判一次卷）
+  4) python scripts/daily_digest.py ja --issue <期号>        # 只有声优版；Galgame 版跳过
      让 WorkBuddy 按 out/<期号>.ja-task.md 翻好，存成 out/<期号>.ja.json
      python scripts/daily_digest.py ja --issue <期号> --answer out/<期号>.ja.json
-  4) python scripts/daily_digest.py publish --issue <期号>   # 搬到 data/daily/（声优版连 ja 一起）
-  5) python scripts/push_site.py -m "daily: <期号>" --path data/daily/
+  5) python scripts/daily_digest.py publish --issue <期号>   # 搬到 data/daily/（声优版连 ja 一起）
+  6) python scripts/push_site.py -m "daily: <期号>" --path data/daily/ --path data/xreader/
 
-期号：YYMMDD = 声优版，YYMMDD-g = Galgame 版（都是 JST 被覆盖的那一天）。
-      2026-10-31 → 261031 / 261031-g → /daily/261031/ · /daily/261031-g/
-同日第二期：261031-2 / 261031-g2（用 --new 排号）
+期号：YYMMDD = 声优版，YYMMDD-g = Galgame 版，YYMMDD-gp = Gplus 版（都是 JST 被覆盖的那一天）。
+      2026-10-31 → 261031 / 261031-g / 261031-gp → /daily/261031/ · /daily/261031-g/ · /daily/261031-gp/
+同日第二期：261031-2 / 261031-g2 / 261031-gp2（用 --new 排号）
 存档：/daily/（按月分组） 订阅：/daily/rss.xml
 出口：/daily/<期号>.json（正本逐字节相同） · /daily/<期号>.txt（纯文字版，GFM Markdown）
       · /daily/<期号>.ja.txt（Ci-en，需 report.ja.json，只有声优版有）
 判卷：python scripts/daily_digest.py audit --issue <期号> [--published]
+回退：python scripts/daily_digest.py prompt --issue <期号> --flat（旧链路，仅 V2 故障时）
 ```
 
 ### 为什么同一天可以有多期

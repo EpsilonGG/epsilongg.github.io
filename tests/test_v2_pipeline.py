@@ -827,5 +827,22 @@ class TestV2GlobalEditor(unittest.TestCase):
             self.assertEqual(before, after)
 
 
+class RootEntrypointTest(unittest.TestCase):
+    """文档与自动化都在仓库根目录执行，入口必须能从根目录直接跑。"""
+
+    def test_help_runs_from_repo_root(self):
+        import subprocess
+
+        proc = subprocess.run(
+            [sys.executable, str(ROOT / "scripts" / "daily_v2.py"), "--help"],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+        )
+        self.assertEqual(0, proc.returncode, proc.stderr)
+        self.assertIn("base", proc.stdout)
+
+
 if __name__ == "__main__":
     unittest.main()
