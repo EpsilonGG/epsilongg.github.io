@@ -659,9 +659,11 @@ class TestV2Assembly(unittest.TestCase):
             answer = assemble.assemble_daily(ISSUE, root)
             alice = next(p for p in answer["people"] if p["handle"] == "alice")
             self.assertEqual(alice["sources"], ["x:1", "x:4"])
-            self.assertIn("甲", alice["summary"])
-            self.assertIn("乙", alice["summary"])
-            self.assertLessEqual(len(alice["summary"]), 60)
+            self.assertIn("甲内容", alice["summary"])
+            self.assertIn("乙内容", alice["summary"])
+            self.assertIn("①", alice["summary"])
+            self.assertIn("②", alice["summary"])
+            self.assertNotIn("等", alice["summary"])
             warns = json.loads(
                 (root / "out" / ISSUE / "v2" / "assembled" / "warnings.json").read_text(encoding="utf-8")
             )["warnings"]
@@ -692,13 +694,26 @@ class TestV2Assembly(unittest.TestCase):
             draft = assemble.assemble_gplus(ISSUE, "Gplus_901", root)
             alice = next(p for p in draft["people"] if p["handle"] == "alice")
             self.assertEqual(alice["sources"], ["x:1", "x:4"])
-            self.assertIn("甲", alice["summary"])
-            self.assertIn("乙", alice["summary"])
-            self.assertLessEqual(len(alice["summary"]), assemble.MAX_PERSON_SUMMARY)
+            self.assertIn("甲内容", alice["summary"])
+            self.assertIn("乙内容", alice["summary"])
+            self.assertIn("①", alice["summary"])
+            self.assertIn("②", alice["summary"])
+            self.assertNotIn("等", alice["summary"])
             self.assertEqual(
                 list(alice.keys()),
                 ["handle", "name", "category", "summary", "via", "sources"],
             )
+
+    def test_sixteen_item_summaries_are_all_kept_without_compression(self):
+        parts = [f"第{i}条素材的简要内容" for i in range(1, 17)]
+        summary = assemble._combine_summaries(parts)
+        for part in parts:
+            self.assertIn(part, summary)
+        self.assertIn("①", summary)
+        self.assertIn("⑯", summary)
+        self.assertNotIn("等", summary)
+        self.assertNotIn("…", summary)
+        self.assertGreater(len(summary), 16 * 10)
 
 
 class TestV2Priority(unittest.TestCase):

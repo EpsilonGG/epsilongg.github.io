@@ -42,7 +42,8 @@
         "required": ["handle", "summary"],
         "properties": {
           "handle": { "type": "string", "minLength": 1 },
-          "summary": { "type": "string", "maxLength": 60 },
+          "summary": { "type": "string", "maxLength": 6000,
+            "description": "单条素材简要内容不超过 100 字；同一账号多条按 handle 归并后逐条编号展示，整行不设总上限（2026-12-07 用户裁决）" },
           "sources": { "type": "array", "items": { "type": "string" } }
         }
       }

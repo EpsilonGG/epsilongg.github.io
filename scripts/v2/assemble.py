@@ -21,8 +21,7 @@ from . import PROMPT_VERSION, base_index as bi, kind_of_issue, prompts
 
 MAX_WORKS = 24
 MAX_SUMMARY = 60  # generation.schema.json 的硬上限，published description 是 70
-MAX_PERSON_SUMMARY = 100  # Gplus 走 gplus_publish，不受 generation.schema.json 的 60 字限制
-MAX_PERSON_SUMMARY_DAILY = 60  # 声优 / Galgame 的 answer 要过 generation.schema.json
+MAX_ITEM_SUMMARY = 100  # 单条素材的简要内容上限；整行不再设总上限（2026-12-07 用户裁决）
 
 
 def _root(root: Path | None = None) -> Path:
@@ -92,41 +91,44 @@ def _handle_for(group: dict, base: dict, names: dict) -> tuple[str, str]:
     return key, key
 
 
-def _combine_summaries(parts: list[str], cap: int) -> str:
-    """多组同账号时拼成一句：优先全收，放不下就标明还有几项，避免「只写了第一条」。"""
-    texts = [str(p or "").strip() for p in parts if str(p or "").strip()]
+_CIRCLED = "①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳"
+
+
+def _index_label(index: int) -> str:
+    return _CIRCLED[index - 1] if 1 <= index <= 20 else f"({index})"
+
+
+def _combine_summaries(parts: list[str], cap: int | None = None) -> str:
+    """逐条保留简要内容：每条带序号，不再压成「等 N 项」。
+
+    2026-12-07 用户裁决：详细栏要每条都写出简要内容，前后相关（转发后又自己
+    补充）由题面写在对应那条里；总字数可以多几倍，但不能用「等 N 项」把
+    十几条压成零信息。单条仍按 MAX_ITEM_SUMMARY 收口，整行不设总上限。
+    """
+    texts: list[str] = []
+    for part in parts or []:
+        text = str(part or "").strip().rstrip("。；; ")
+        if text:
+            texts.append(_clip(text, cap or MAX_ITEM_SUMMARY))
     if not texts:
         return ""
     if len(texts) == 1:
-        return _clip(texts[0], cap)
-    full = "；".join(texts)
-    if len(full) <= cap:
-        return full
-    rest = len(texts) - 1
-    suffix = f"等{rest}项" if rest > 1 else "等"
-    budget = max(1, cap - len(suffix))
-    joined = _clip(texts[0], budget)
-    for part in texts[1:]:
-        candidate = joined + "；" + part
-        if len(candidate) <= budget:
-            joined = candidate
-        else:
-            break
-    return _clip(joined + suffix, cap)
+        return texts[0] + "。"
+    return "；".join(
+        f"{_index_label(i)} {text}" for i, text in enumerate(texts, 1)
+    ) + "。"
 
 
 def merged_groups(
     groups: list[dict],
     base: dict,
     names: dict | None = None,
-    *,
-    cap: int = MAX_PERSON_SUMMARY,
 ) -> list[dict]:
-    """把 detailed groups 按最终 people 行归并：一行一个 handle，来源一条不丢。
+    """把 detailed groups 按最终 people 行归并：一行一个 handle，每条简要全留。
 
-    旧装配只保留每个 handle 的第一组，同账号的其它主题组连同 item_ids 一起
-    被静默丢弃（261206-gp 的 akibablog 16 组只留 1 组）。这里保留全部来源，
-    summary 压到一句话；页面「详细」仍然简洁，出处不再缺。
+    旧装配只保留每个 handle 的第一组，同账号的其它组连同 item_ids 一起被
+    静默丢弃（261206-gp 的 akibablog 16 组只留 1 组）。现在逐条保留
+    summary 与来源；页面「详细」的一行会变长，但不再丢信息。
     """
     names = names or {}
     by_handle: OrderedDict[str, list[dict]] = OrderedDict()
@@ -152,9 +154,7 @@ def merged_groups(
                 "handle": handle,
                 "display": displays.get(handle, handle),
                 "sources": sources,
-                "summary": _combine_summaries(
-                    [g.get("summary") for g in members], cap
-                ),
+                "summary": _combine_summaries([g.get("summary") for g in members]),
                 "merged_count": len(members),
             }
         )
@@ -239,10 +239,7 @@ def assemble_daily(
         if text:
             ia.append({"text": text, "sources": sources})
 
-    merged = merged_groups(
-        detailed.get("groups") or [], base, names,
-        cap=MAX_PERSON_SUMMARY_DAILY,
-    )
+    merged = merged_groups(detailed.get("groups") or [], base, names)
     people: list[dict] = []
     for row in merged:
         handle, display = row["handle"], row["display"]
@@ -301,7 +298,7 @@ def assemble_gplus(
     names = {str(g.get("handle", "")).lower(): g.get("name", "") for g in
              (roster.get("groups") or roster.get("accounts") or [])}
 
-    merged = merged_groups(detailed.get("groups") or [], base, {}, cap=MAX_PERSON_SUMMARY)
+    merged = merged_groups(detailed.get("groups") or [], base, {})
     people = []
     for row in merged:
         handle = row["handle"]

@@ -5,40 +5,16 @@
   "cleared_reason": "melu_mechie 入册与 Ayumi. 人名订正已 commit（2594979），保护集 diff 归零，豁免按设计失效。空列表才是正常状态。",
   "waivers": [
     {
-      "path": "src/pages/daily/[id].json.ts",
+      "path": "schemas/generation.schema.json",
       "authorized_on": "2026-12-07",
-      "authorized_by": "用户（2026-12-07：出口与正本必须逐字节相同，不许补默认值）",
-      "reason": "JSON 出口改为直接读 data/daily/<期号>/report.json 原文件原样输出，剥掉 Astro schema 解析时补出的 categories 默认字段。"
+      "authorized_by": "用户（2026-12-07：详细栏每条素材都要写出简要内容，不许「等N项」压缩）",
+      "reason": "people[].summary 上限 60 → 6000：同一账号多条素材按 handle 归并为一行、逐条编号展示，整行不设总字数上限；全局 summary（description）仍保持 60。"
     },
     {
-      "path": "scripts/daily/validate.py",
-      "authorized_on": "2026-11-29",
-      "authorized_by": "用户（2026-11-29 周报专项优化：事实保真与第二轮复核）",
-      "reason": "新增第二轮原文对照：请求改事实、元描述代翻译、人名替换、否定丢失、日期漂移写复核队列；clauses 结构错误整份作废。"
-    },
-    {
-      "path": "scripts/daily/cache.py",
-      "authorized_on": "2026-11-29",
-      "authorized_by": "用户（题面规则变更必须递增版本）",
-      "reason": "PROMPT_VERSION 11 → 12，记录事实保真条款与分句级出处变更，触发题面重生成。"
-    },
-    {
-      "path": "scripts/daily/cli.py",
-      "authorized_on": "2026-11-29",
-      "authorized_by": "用户（2026-11-29 周报专项优化：校验失败进入人工复核）",
-      "reason": "apply 传入原文与第二轮复核队列；confirm 增加 --accept-fidelity-review 闸门，未复核不得定稿。"
-    },
-    {
-      "path": "scripts/daily/apply.py",
-      "authorized_on": "2026-11-29",
-      "authorized_by": "用户（2026-11-29 周报专项优化：版本与哈希追踪）",
-      "reason": "provenance.prompt_version 不再硬编码 1，改为读取真实题面版本；同时写入题面/输入/Schema/Rules 哈希。"
-    },
-    {
-      "path": "scripts/daily/confirm.py",
+      "path": "data/daily/261206-gp/report.json",
       "authorized_on": "2026-12-07",
-      "authorized_by": "用户（2026-12-07：修改系统定稿后退出的故障点，允许显式替换已定稿一期）",
-      "reason": "reopen() 增加 reason 参数，apply --replace 以 replace 存档旧稿；默认确认锁不放宽，旧版整份进 history/。"
+      "authorized_by": "用户（2026-12-07：「等15项」不是要的结果，每条都要在详细栏写出简要内容）",
+      "reason": "用已确认的 V2 主编答案离线重装配 261206-gp：people 仍一行一账号，但每条素材的简要内容全部编号写出、来源全部保留；替换这一期正本先看页面效果。"
     },
     {
       "path": "scripts/daily/compact.py",
