@@ -189,7 +189,7 @@ Galgame 版 = `261031-g`。
 - **日期只写在标题里**（2026-11-06 起）。标题已有 `M/D`，所以 `# 中文版` 之后**不再有独立日期行**（原来的 `2026-10-27（日本时间）` 已去掉）；日文版当然也没有。**时刻两版都不写**：这是 1 天份的总结，几点发的对读者没有信息量。`## 出处 / 出典` 里的 `00:00〜24:00 JST` 是「投稿的采集窗口」，不是日期签名，保留。
 - **顺序与人数跟中文版走**。输出时按中文版 `people` 的顺序排，日语版缺的人在中日两版里都不出现，日语版里多出来的 handle（写错了）也不会出现。缺人不会让构建失败，但 `DailyLayout` 会在构建日志里报「日语版缺 N 人」——漏翻是允许的，漏了不知道不行。
 - **单独一份文件，不进 `report.json`**：正本由 `daily publish` 从 `out/` 搬过来，手写内容放进去会被下次重发冲掉；而且正本要过判卷（`apply` / `confirm`），翻译不该走那道闸门。
-- **翻译是固定的一道工序**（`daily ja`，不跑 API——模型只在本机）：`prompt --flat` 的题目里没有日语字段，别去 `answer/all.json` 里找。**每期都要做**，`confirm` 之后、`push` 之前补这份文件，否则那期就没有 Ci-en 出口。`scripts/daily.sh` 和「日报：23:15 抓取 → 等 5 分钟 → 出稿 → 发布」那条自动化都把它列进了流程；Galgame 版（`-g`）没有这一步，`daily ja` 会直接拒绝。
+- **翻译是固定的一道工序**（`daily ja`，不跑 API——模型只在本机）：V2 的题面与 `answer/all.json` 里都没有日语字段，别去那里找。**每期都要做**，`apply` 之后、`confirm` 之前补这份文件，否则那期就没有 Ci-en 出口。`scripts/daily.sh` 和日报自动化都把它列进了流程；Galgame 版（`-g`）没有这一步，`daily ja` 会直接拒绝。
 
 ### Ci-en 的记法
 
@@ -445,8 +445,8 @@ V2 把「事实整理」和「编辑判断」拆开：
   可选栏目：`new_works` / `highlights` / `insights` / `interactions`。
 
 **装配之后仍走既有闸门**：
-`daily_digest.py apply --answer out/<期号>/answer/all.json` → `audit` / `confirm` / `ja`（声优版）/
-`publish`。V2 不碰 `report.json`，也不改发布接口；来源、长度、语言检查一条没少。
+`daily_digest.py apply --answer out/<期号>/answer/all.json` → `ja`（声优版）→ `confirm` / `audit`
+→ `publish`。V2 不碰 `report.json`，也不改发布接口；来源、长度、语言检查一条没少。
 
 **回退。** 旧链路没有删：`daily_digest.py prompt --issue <期号> --flat` → 写 `answer/all.json`
 → `apply`。V2 出问题就把自动化切回这一段；不要同时改两条链路。
@@ -568,8 +568,8 @@ python scripts/daily_digest.py publish --issue <期号>
 
 ### 步骤 2.7 — 出 Ci-en 版（每期都要做，M5 起有命令）
 
-**排在 `confirm` 之后、`publish` 之前**：日文版是正本的翻译，正本还没定稿就翻，等于翻一份
-明天还会变的东西。
+**排在 `apply` 之后、`confirm` 之前**：日文版按已通过 `apply` 的中文正本翻译，翻译完再一起定稿。
+先 `confirm` 再翻会多一次重开正本，也会让 Ci-en 版错过定稿前的检查。
 
 ```bash
 python scripts/daily_digest.py ja --issue <期号>                              # 出题
@@ -600,12 +600,18 @@ python scripts/daily_digest.py ja --issue <期号> --answer out/<期号>.ja.json
 ### 步骤 3 — 提交并推送站点仓库
 
 ```bash
-python scripts/push_site.py -m "daily: <期号>" --path data/daily/ --path data/xreader/
+# 声优版 / Galgame 版
+python scripts/push_site.py -m "daily: <期号>" \
+  --path data/daily/ --path data/xreader/ --path public/images/daily/ --path data/bilibili/
+# Gplus 版
+python scripts/push_site.py -m "gplus: <YYMMDD-gp>" \
+  --path data/daily/ --path data/xreader/gplus/ --path public/images/gplus/ --path data/gplus-author-names.json
 ```
 
 `--path data/xreader/` 是 2026-11-01 起加上的：那天新增的切片（`daily_prepare`
 在 `git pull` 之后自动写）要跟着这一期一起进仓库，否则它只留在本机，换台机器
-就退回「没有数据」。
+就退回「没有数据」。长图在 `public/images/daily|gplus/`，B 站动态正本在 `data/bilibili/`，
+都是这一期的产物，要同批提交；否则页面/图会 404。
 
 **必须带 `--path`**：不带时脚本是 `git add -A`，工作区里任何未提交的改动都会卷进这一期日报的
 commit（2026-10-26 就把一篇 496 行的新访谈卷进了「docs: 抓取侧改成每天两跑」，提交信息与内容对不上）。
@@ -911,10 +917,10 @@ npm run golden:daily:switch -- --id 261025
      python scripts/daily_v2.py check <期号>
 
   2) python scripts/daily_digest.py apply --issue <期号> --answer out/<期号>/answer/all.json
-  3) python scripts/daily_digest.py confirm --issue <期号>   # 定稿（会再判一次卷）
-  4) python scripts/daily_digest.py ja --issue <期号>        # 只有声优版；Galgame 版跳过
+  3) python scripts/daily_digest.py ja --issue <期号>        # 只有声优版；Galgame 版跳过
      让 WorkBuddy 按 out/<期号>.ja-task.md 翻好，存成 out/<期号>.ja.json
      python scripts/daily_digest.py ja --issue <期号> --answer out/<期号>.ja.json
+  4) python scripts/daily_digest.py confirm --issue <期号>   # 定稿（会再判一次卷）
   5) python scripts/daily_digest.py publish --issue <期号>   # 搬到 data/daily/（声优版连 ja 一起）
   6) python scripts/push_site.py -m "daily: <期号>" --path data/daily/ --path data/xreader/
 
