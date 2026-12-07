@@ -144,6 +144,27 @@ def fixture(root: Path, issue: str = ISSUE, *, gplus: bool = False) -> None:
         )
 
 
+def add_second_alice_item(root: Path, issue: str = ISSUE) -> None:
+    """fixture 里 alice 只有一条有效素材；补一条用来测同账号多组归并。"""
+    path = root / "out" / issue / "prompt" / "all.json"
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    payload["items"].append(
+        {
+            "key": "x:4",
+            "account": "alice",
+            "category": payload["items"][0]["category"],
+            "published_at": "2026-12-05T15:30:00+00:00",
+            "kind": "post",
+            "text": "补充了一条新消息。",
+            "url": "https://x.com/alice/status/4",
+            "amplifiers": ["alice"],
+            "low_value": False,
+            "low_value_reason": "",
+        }
+    )
+    _write(path, payload)
+
+
 def base_answers(root: Path, issue: str = ISSUE) -> None:
     _write(
         root / "out" / issue / "v2" / "answers" / "detailed-merged.json",
@@ -612,6 +633,72 @@ class TestV2Assembly(unittest.TestCase):
                 ["handle", "name", "category", "summary", "via", "sources"],
             )
             self.assertEqual(draft["issue"]["window"]["start"], "2026-12-05T00:00:00+09:00")
+
+    def test_multi_group_same_handle_keeps_every_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            fixture(root)
+            add_second_alice_item(root)
+            base_index.build(ISSUE, root=root)
+            base_answers(root)
+            _write(
+                root / "out" / ISSUE / "v2" / "answers" / "detailed-merged.json",
+                {
+                    "groups": [
+                        {"unit": "d-01", "type": "theme", "key": "甲主题",
+                         "summary": "甲内容", "item_ids": ["x:1"]},
+                        {"unit": "d-01", "type": "theme", "key": "乙主题",
+                         "summary": "乙内容", "item_ids": ["x:4"]},
+                        {"unit": "d-02", "type": "account", "key": "bob",
+                         "summary": "鲍勃转发", "item_ids": ["x:2"]},
+                    ]
+                },
+            )
+            stages.base_gate(ISSUE, root)
+            editorial_answers(root)
+            answer = assemble.assemble_daily(ISSUE, root)
+            alice = next(p for p in answer["people"] if p["handle"] == "alice")
+            self.assertEqual(alice["sources"], ["x:1", "x:4"])
+            self.assertIn("甲", alice["summary"])
+            self.assertIn("乙", alice["summary"])
+            self.assertLessEqual(len(alice["summary"]), 60)
+            warns = json.loads(
+                (root / "out" / ISSUE / "v2" / "assembled" / "warnings.json").read_text(encoding="utf-8")
+            )["warnings"]
+            self.assertTrue(any("merged" in w for w in warns))
+
+    def test_gplus_multi_group_same_handle_keeps_every_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            fixture(root, gplus=True)
+            add_second_alice_item(root)
+            base_index.build(ISSUE, "gplus", root)
+            base_answers(root)
+            _write(
+                root / "out" / ISSUE / "v2" / "answers" / "detailed-merged.json",
+                {
+                    "groups": [
+                        {"unit": "d-01", "type": "theme", "key": "甲主题",
+                         "summary": "甲内容", "item_ids": ["x:1"]},
+                        {"unit": "d-01", "type": "theme", "key": "乙主题",
+                         "summary": "乙内容", "item_ids": ["x:4"]},
+                        {"unit": "d-02", "type": "account", "key": "bob",
+                         "summary": "鲍勃转发", "item_ids": ["x:2"]},
+                    ]
+                },
+            )
+            stages.base_gate(ISSUE, root)
+            editorial_answers(root)
+            draft = assemble.assemble_gplus(ISSUE, "Gplus_901", root)
+            alice = next(p for p in draft["people"] if p["handle"] == "alice")
+            self.assertEqual(alice["sources"], ["x:1", "x:4"])
+            self.assertIn("甲", alice["summary"])
+            self.assertIn("乙", alice["summary"])
+            self.assertLessEqual(len(alice["summary"]), assemble.MAX_PERSON_SUMMARY)
+            self.assertEqual(
+                list(alice.keys()),
+                ["handle", "name", "category", "summary", "via", "sources"],
+            )
 
 
 class TestV2Priority(unittest.TestCase):

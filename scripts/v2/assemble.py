@@ -21,7 +21,8 @@ from . import PROMPT_VERSION, base_index as bi, kind_of_issue, prompts
 
 MAX_WORKS = 24
 MAX_SUMMARY = 60  # generation.schema.json 的硬上限，published description 是 70
-MAX_PERSON_SUMMARY = 100
+MAX_PERSON_SUMMARY = 100  # Gplus 走 gplus_publish，不受 generation.schema.json 的 60 字限制
+MAX_PERSON_SUMMARY_DAILY = 60  # 声优 / Galgame 的 answer 要过 generation.schema.json
 
 
 def _root(root: Path | None = None) -> Path:
@@ -91,6 +92,86 @@ def _handle_for(group: dict, base: dict, names: dict) -> tuple[str, str]:
     return key, key
 
 
+def _combine_summaries(parts: list[str], cap: int) -> str:
+    """多组同账号时拼成一句：优先全收，放不下就标明还有几项，避免「只写了第一条」。"""
+    texts = [str(p or "").strip() for p in parts if str(p or "").strip()]
+    if not texts:
+        return ""
+    if len(texts) == 1:
+        return _clip(texts[0], cap)
+    full = "；".join(texts)
+    if len(full) <= cap:
+        return full
+    rest = len(texts) - 1
+    suffix = f"等{rest}项" if rest > 1 else "等"
+    budget = max(1, cap - len(suffix))
+    joined = _clip(texts[0], budget)
+    for part in texts[1:]:
+        candidate = joined + "；" + part
+        if len(candidate) <= budget:
+            joined = candidate
+        else:
+            break
+    return _clip(joined + suffix, cap)
+
+
+def merged_groups(
+    groups: list[dict],
+    base: dict,
+    names: dict | None = None,
+    *,
+    cap: int = MAX_PERSON_SUMMARY,
+) -> list[dict]:
+    """把 detailed groups 按最终 people 行归并：一行一个 handle，来源一条不丢。
+
+    旧装配只保留每个 handle 的第一组，同账号的其它主题组连同 item_ids 一起
+    被静默丢弃（261206-gp 的 akibablog 16 组只留 1 组）。这里保留全部来源，
+    summary 压到一句话；页面「详细」仍然简洁，出处不再缺。
+    """
+    names = names or {}
+    by_handle: OrderedDict[str, list[dict]] = OrderedDict()
+    displays: dict[str, str] = {}
+    for group in groups or []:
+        handle, display = _handle_for(group, base, names)
+        handle = str(handle or "").strip().lower()
+        if not handle:
+            continue
+        by_handle.setdefault(handle, []).append(group)
+        displays.setdefault(handle, display or handle)
+    allowed = {row["id"] for row in base.get("rows") or []}
+    merged: list[dict] = []
+    for handle, members in by_handle.items():
+        sources: list[str] = []
+        for group in members:
+            for item_id in group.get("item_ids") or []:
+                key = str(item_id)
+                if key in allowed and key not in sources:
+                    sources.append(key)
+        merged.append(
+            {
+                "handle": handle,
+                "display": displays.get(handle, handle),
+                "sources": sources,
+                "summary": _combine_summaries(
+                    [g.get("summary") for g in members], cap
+                ),
+                "merged_count": len(members),
+            }
+        )
+    return merged
+
+
+def _merge_warning(merged: list[dict]) -> str | None:
+    multi = [m for m in merged if m.get("merged_count", 1) > 1]
+    if not multi:
+        return None
+    detail = ", ".join(
+        f"{m['handle']}({m['merged_count']})" for m in multi[:8]
+    )
+    more = "" if len(multi) <= 8 else f" 等 {len(multi)} 个账号"
+    return f"detailed groups merged: {sum(m['merged_count'] for m in merged)} -> {len(merged)}; {detail}{more}"
+
+
 def assemble_daily(
     issue: str,
     root: Path | None = None,
@@ -158,26 +239,23 @@ def assemble_daily(
         if text:
             ia.append({"text": text, "sources": sources})
 
+    merged = merged_groups(
+        detailed.get("groups") or [], base, names,
+        cap=MAX_PERSON_SUMMARY_DAILY,
+    )
     people: list[dict] = []
-    seen_handles: set[str] = set()
-    by_id = {row["id"]: row for row in base["rows"]}
-    for group in detailed.get("groups") or []:
-        handle, display = _handle_for(group, base, names)
-        if not handle or handle in seen_handles:
-            continue
-        seen_handles.add(handle)
-        sources = []
-        for item_id in group.get("item_ids") or []:
-            key = str(item_id)
-            if key in allowed and key not in sources:
-                sources.append(key)
-        summary = _clip(group.get("summary") or display, MAX_PERSON_SUMMARY)
+    for row in merged:
+        handle, display = row["handle"], row["display"]
+        summary = row["summary"] or display
         person: OrderedDict[str, Any] = OrderedDict(
-            [("handle", handle), ("summary", summary), ("sources", sources)]
+            [("handle", handle), ("summary", summary), ("sources", row["sources"])]
         )
         if display and display != handle:
             person["name"] = display
         people.append(dict(person))
+    warning = _merge_warning(merged)
+    if warning:
+        warnings.append(warning)
 
     answer = {
         "category": "all",
@@ -223,33 +301,29 @@ def assemble_gplus(
     names = {str(g.get("handle", "")).lower(): g.get("name", "") for g in
              (roster.get("groups") or roster.get("accounts") or [])}
 
+    merged = merged_groups(detailed.get("groups") or [], base, {}, cap=MAX_PERSON_SUMMARY)
     people = []
-    seen: set[tuple[str, str]] = set()
-    for group in detailed.get("groups") or []:
-        handle, display = _handle_for(group, base, {})
-        handle = str(handle).lower()
+    for row in merged:
+        handle = row["handle"]
         meta = groups_meta.get(handle) or {}
-        name = str(meta.get("name") or display or "")
+        name = str(meta.get("name") or row["display"] or "")
         category = str(meta.get("group") or "creator")
-        key = (handle, name)
-        if key in seen:
-            continue
-        seen.add(key)
-        sources = [
-            str(i) for i in group.get("item_ids") or [] if str(i) in allowed
-        ]
         people.append(
             OrderedDict(
                 [
                     ("handle", handle),
                     ("name", name),
                     ("category", category),
-                    ("summary", _clip(group.get("summary") or name, MAX_PERSON_SUMMARY)),
+                    ("summary", row["summary"] or name),
                     ("via", []),
-                    ("sources", sources),
+                    ("sources", row["sources"]),
                 ]
             )
         )
+    gplus_warnings: list[str] = []
+    warning = _merge_warning(merged)
+    if warning:
+        gplus_warnings.append(warning)
 
     hl = []
     for item in highlights.get("highlights") or []:
@@ -358,4 +432,8 @@ def assemble_gplus(
     )
     final_target = target or (root / "out" / "gplus" / "reports" / f"{draft_id}.json")
     _write(final_target, draft)
+    _write(
+        root / "out" / issue / "v2" / "assembled" / "warnings.json",
+        {"issue": issue, "kind": "gplus", "warnings": gplus_warnings, "at": _now()},
+    )
     return draft
