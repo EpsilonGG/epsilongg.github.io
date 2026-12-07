@@ -95,8 +95,8 @@ X-Reader CI（每日两次抓取）→ data/items/*.jsonl
 data/xreader/{voice,galgame}/YYYY-MM-DD.jsonl
         ↓ 确定性组装（无 LLM）
 out/<期号>/report.json 骨架 + briefing
-        ↓ 出题 → 答题 → 判卷合并（唯一需要 LLM 的一步）
-confirm → [Ci-en 版] → publish
+        ↓ V2：base/plan → 单元答题 → gate → 一次主编 → gate → assemble（唯一需要 LLM 的一步）
+apply → confirm → [Ci-en 版] → publish
         ↓
 data/daily/<期号>/report.json  ← 站点只读这里
         ↓ push
