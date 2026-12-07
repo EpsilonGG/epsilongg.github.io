@@ -117,3 +117,5 @@ python scripts/daily_digest.py apply --issue <期号> --answer out/<期号>/answ
 - `python -m pytest -q tests/test_v2_pipeline.py` → **32 passed**。
 - `bash -n scripts/daily.sh` → 通过。
 - `python scripts/daily_v2.py --help` / `status 261206` / `editor-prompt 261206` → 均从仓库根目录执行成功。
+- 推送 commit `6e12862`（仅 5 个文件，其余 160 处工作区改动未提交）；Actions run
+  [47808415459](https://github.com/EpsilonGG/epsilongg.github.io/actions/runs/47808415459) → **success**。
