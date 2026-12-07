@@ -8,7 +8,7 @@
       "end": "2026-12-07T00:00:00+09:00"
     },
     "status": "confirmed",
-    "confirmed_at": "2026-12-07T04:11:48Z"
+    "confirmed_at": "2026-12-07T04:13:07Z"
   },
   "counts": {
     "items": 485,
@@ -16,7 +16,7 @@
     "late": 0,
     "skipped_duplicate": 0
   },
-  "description": "",
+  "description": "新作定档与年末活动密集，玩家围绕旧作与投票展开互动。",
   "highlights": [],
   "insights": [
     {
@@ -3099,7 +3099,7 @@
     "generator": "gplus/1",
     "prompt_version": 3,
     "cache_key": "v2:261206-gp",
-    "generated_at": "2026-12-07T04:11:48Z",
+    "generated_at": "2026-12-07T04:13:07Z",
     "versions": {
       "generator": "v2/2.0.0",
       "prompt_version": 1
