@@ -5,10 +5,10 @@
   "cleared_reason": "melu_mechie 入册与 Ayumi. 人名订正已 commit（2594979），保护集 diff 归零，豁免按设计失效。空列表才是正常状态。",
   "waivers": [
     {
-      "path": "scripts/daily/prompt.py",
-      "authorized_on": "2026-11-29",
-      "authorized_by": "用户（2026-11-29 周报专项优化：事实保真与分句级出处）",
-      "reason": "题面新增事实保真规则（主体/动作/否定/条件/时间/数量/不确定/请求语气）与可选 people[].clauses 逐字分句出处。"
+      "path": "src/pages/daily/[id].json.ts",
+      "authorized_on": "2026-12-07",
+      "authorized_by": "用户（2026-12-07：出口与正本必须逐字节相同，不许补默认值）",
+      "reason": "JSON 出口改为直接读 data/daily/<期号>/report.json 原文件原样输出，剥掉 Astro schema 解析时补出的 categories 默认字段。"
     },
     {
       "path": "scripts/daily/validate.py",
@@ -35,16 +35,46 @@
       "reason": "provenance.prompt_version 不再硬编码 1，改为读取真实题面版本；同时写入题面/输入/Schema/Rules 哈希。"
     },
     {
-      "path": "data/daily/261128-g/report.json",
-      "authorized_on": "2026-11-29",
-      "authorized_by": "用户（2026-11-29：虹彩都市不得混入 Summer Pockets Sunnyside Stories）",
-      "reason": "把 key_official 与 bili_39471072 两条混合概括按作品/事件拆开，来源逐条归位；不删事实、只消除跨作品误归属与误判非新作。"
+      "path": "scripts/daily/confirm.py",
+      "authorized_on": "2026-12-07",
+      "authorized_by": "用户（2026-12-07：修改系统定稿后退出的故障点，允许显式替换已定稿一期）",
+      "reason": "reopen() 增加 reason 参数，apply --replace 以 replace 存档旧稿；默认确认锁不放宽，旧版整份进 history/。"
     },
     {
-      "path": "data/daily/261127-g/report.json",
-      "authorized_on": "2026-11-29",
-      "authorized_by": "用户（2026-11-29：Summer Pockets Sunnyside Stories 应判新作）",
-      "reason": "把 Sunnyside Stories 下载版预约与无关 anemoi 电台直播拆成两行，避免整组被强制词压进非新作栏目。"
+      "path": "scripts/daily/compact.py",
+      "authorized_on": "2026-11-30",
+      "authorized_by": "用户（2026-11-30 Phase 1 明确要求新建 scripts/daily/compact.py）",
+      "reason": "证据保留型紧凑题面生成器与逐条 verify；只读 all.json/all.md，写独立 compact/ 产物，不改正式题面。"
+    },
+    {
+      "path": "scripts/daily/batches.py",
+      "authorized_on": "2026-11-30",
+      "authorized_by": "用户（2026-11-30 Phase 2 专项授权）",
+      "reason": "按字节/行数把 Phase 1 紧凑题面切成可校验批次，覆盖 manifest 保证每条 row 恰好出现一次。"
+    },
+    {
+      "path": "scripts/daily/ledger.py",
+      "authorized_on": "2026-11-30",
+      "authorized_by": "用户（2026-11-30 Phase 2 专项授权）",
+      "reason": "事实账本结构校验与合并；只检查结构和 source key 可追溯，不替代选题与事实判断。"
+    },
+    {
+      "path": "scripts/daily/main_prompt.py",
+      "authorized_on": "2026-11-30",
+      "authorized_by": "用户（2026-11-30 Phase 3 专项授权）",
+      "reason": "从事实账本而非全量原始题面生成主编输入；支持按需按 key 追加原文证据。"
+    },
+    {
+      "path": "scripts/daily/batch_cache.py",
+      "authorized_on": "2026-11-30",
+      "authorized_by": "用户（2026-11-30 Phase 4 专项授权）",
+      "reason": "批次级指纹缓存；命中也必须重新过账本校验，不跳过来源判卷。"
+    },
+    {
+      "path": "scripts/daily/cost.py",
+      "authorized_on": "2026-11-30",
+      "authorized_by": "用户（2026-11-30 Phase 4 专项授权）",
+      "reason": "从 providerData.rawUsage 生成真实积分/token 报告；prompt_tokens 只作为上下文水位，绝不求和解作输入量。"
     }
   ],
   "batches": [

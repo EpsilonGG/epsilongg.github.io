@@ -1,6 +1,7 @@
 import type { APIContext } from 'astro';
+import { readFileSync } from 'node:fs';
 
-import { getDailyReports, type Daily } from '../../lib/daily';
+import { getDailyReports } from '../../lib/daily';
 
 /**
  * JSON 出口：`/daily/<期号>.json`。
@@ -8,30 +9,28 @@ import { getDailyReports, type Daily } from '../../lib/daily';
  * 和 HTML 页读的是**同一份** `data/daily/<期号>/report.json`，不另存一份数据——
  * 「一份数据多种 encoding」。给第三方、以后的 App、以及自己写脚本用。
  *
- * 输出的就是正本本身（去掉渲染时派生的 `title` / `pubDate` / `covered` / `seq`），
- * 包括 `sources`：页面不显示来源，但对外输出必须带，否则「这句话是从哪条推来的」就没法追。
- *
- * `schema_version` 也一并给出，外部消费方可以据此判断能不能读。
+ * 这里刻意不走 Astro 的内容集合对象：schema 里带 `.default([])` / `.default('')`
+ * 的字段会在解析时补进对象，出口一旦序列化就会凭空多出正本没有的键
+ * （2026-12-07 的 `categories[].summary/highlights/interactions` 就是这么来的）。
+ * 闸门要求 `/daily/<期号>.json` 与正本**逐字节相同**，所以直接读原文件、原样输出：
+ * 不增删字段、不补默认值、不改缩进与换行。
  */
 export async function getStaticPaths() {
   const reports = await getDailyReports();
-  return reports.map((report) => ({ params: { id: report.id }, props: { report } }));
+  return reports.map((report) => ({
+    params: { id: report.id },
+    props: {
+      canonical: readFileSync(
+        new URL(`../../../data/daily/${report.id}/report.json`, import.meta.url),
+        'utf8'
+      ),
+    },
+  }));
 }
 
 export function GET({ props }: APIContext) {
-  const { report } = props as { report: Daily };
-  // 派生字段不进 JSON：它们由期号算出来，多存一份就多一处能和 issue 对不上的地方。
-  // 出口必须与正本逐字节相同，所以新增派生字段时**这里也要加**——`check:daily` 盯着。
-  const {
-    title: _title,
-    pubDate: _pubDate,
-    covered: _covered,
-    kind: _kind,
-    seq: _seq,
-    ...canonical
-  } = report.data;
-
-  return new Response(JSON.stringify(canonical, null, 2) + '\n', {
+  const { canonical } = props as { canonical: string };
+  return new Response(canonical, {
     headers: {
       'Content-Type': 'application/json; charset=utf-8',
     },
