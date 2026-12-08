@@ -111,8 +111,25 @@ def _shared_rules(issue: str, stage: str, root: Path, kind: str) -> tuple[str, s
             names = source.get("account_names") or {}
             previous = source.get("previous_issues") or []
     if names:
-        lines += ["", "## 账号显示名（叙述写右列，句柄只进 handle 字段）", ""]
-        lines += [f"- {handle}: {name}" for handle, name in sorted(names.items())]
+        # 2026-12-08：右列必须是叙述可用的显示名，不能是原始 RT @… 串或句柄。
+        # 本表由 base-index 的 account_names 生成，那里已按名单/缓存重建；这里
+        # 再归一化一次并丢弃无效值，避免历史产物把脏名字带进题面。
+        import account_names  # noqa: E402  (scripts/ 在 sys.path 上)
+
+        clean = {}
+        for handle, value in names.items():
+            key = str(handle).lower().lstrip("@")
+            # 优先按名单/缓存重新解析：历史 base-index.json 里的 account_names
+            # 可能是错配的（kisaragiyu -> あまみね🐈3日目西1ふ12b），单纯归一化
+            # 只会把脏名字截短，仍然是错的人。
+            label = account_names.display_for(key, kind, root)
+            if not label:
+                label = account_names.normalize_display_name(value)
+            if label and label.lower() != key:
+                clean[str(handle)] = label
+        if clean:
+            lines += ["", "## 账号显示名（叙述写右列，句柄只进 handle 字段）", ""]
+            lines += [f"- {handle}: {name}" for handle, name in sorted(clean.items())]
     if previous:
         lines += ["", "## 上两期头条与看点（今天一律降级）", ""]
         for item in previous:

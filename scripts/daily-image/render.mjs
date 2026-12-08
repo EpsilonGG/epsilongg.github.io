@@ -28,6 +28,11 @@ import { pathToFileURL } from 'node:url';
 const ROOT = 'C:/Users/lenovo/Desktop/github page work';
 const ISSUE = process.argv[2] && !process.argv[2].startsWith('--') ? process.argv[2] : '261101';
 const ONLY = (process.argv.find((a) => a.startsWith('--only=')) || '').replace('--only=', '');
+const REPORT_ARG = (process.argv.find((a) => a.startsWith('--report=')) || '').replace('--report=', '');
+const MEASURE_ONLY = process.argv.includes('--measure-only');
+// libwebp 14-bit dimension field: 16383 px per side. Keep a small safety margin.
+const WEBP_MAX_HEIGHT = 16383;
+const HEIGHT_MARGIN = 64;
 const OUT = path.join(ROOT, 'pic', 'daily2');
 
 const pw = await import(
@@ -41,7 +46,9 @@ const GEO = `Georgia,"Times New Roman","STSong",serif`;
 
 /* ------------------------------------------------------------------ 数据 */
 
-const report = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/daily', ISSUE, 'report.json'), 'utf8'));
+// --report 只用于临时渲染快照（放在 out/ 下）；默认仍读正式报告，且只读。
+const reportPath = REPORT_ARG ? path.resolve(REPORT_ARG) : path.join(ROOT, 'data/daily', ISSUE, 'report.json');
+const report = JSON.parse(fs.readFileSync(reportPath, 'utf8'));
 const issue = report.issue || {};
 const dateISO = (issue.window?.start || '2026-11-01T00:00:00+09:00').slice(0, 10);
 const [Y, M, D] = dateISO.split('-');
@@ -310,19 +317,44 @@ if (isFinal) {
   await page.goto('file://' + tmp.replace(/\\/g, '/'));
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(150);
-  // Playwright 只会截 PNG / JPEG，所以先拿 PNG 缓冲，再压成 WebP：
-  // 同尺寸 q92 约 660KB，直出 PNG 是 1.6–1.8MB，一天两张、一年就是 1.2GB。
-  const png = await page.screenshot({ fullPage: true });
+  // 2026-12-07 Galgame 长图的失败发生在 sharp 编码阶段：先截了整页 PNG，
+  // WebP 才报「image too large」。把已有的高度测量挪到截图前，先算实际像素高度。
   const h = await page.evaluate(() =>
     Math.round(document.querySelector('.page').getBoundingClientRect().height)
   );
+  const rasterHeight = h * 2;
+  const fits = rasterHeight <= WEBP_MAX_HEIGHT - HEIGHT_MARGIN;
+  const info = {
+    issue: issue.id || ISSUE,
+    cssHeight: h,
+    deviceScaleFactor: 2,
+    rasterHeight,
+    webpMaxHeight: WEBP_MAX_HEIGHT,
+    fits,
+  };
+  if (MEASURE_ONLY || !fits) {
+    await browser.close();
+    fs.unlinkSync(tmp);
+    if (MEASURE_ONLY) {
+      console.log(JSON.stringify(info));
+      process.exit(fits ? 0 : 3);
+    }
+    console.error(
+      `WebP height preflight failed: ${info.rasterHeight}px exceeds ` +
+      `${WEBP_MAX_HEIGHT - HEIGHT_MARGIN}px (CSS ${h}px x 2). ` +
+      'Render a temporary snapshot with --report= and split content; never trim the formal report.'
+    );
+    process.exit(3);
+  }
+  // Playwright 只会截 PNG / JPEG，所以先拿 PNG 缓冲，再压成 WebP：
+  // 同尺寸 q92 约 660KB，直出 PNG 是 1.6–1.8MB，一天两张、一年就是 1.2GB。
+  const png = await page.screenshot({ fullPage: true });
   await browser.close();
   fs.unlinkSync(tmp);
-
   const sharp = (await import('sharp')).default;
   await sharp(png).webp({ quality: 92, effort: 6 }).toFile(dest);
   const kb = Math.round(fs.statSync(dest).size / 1024);
-  console.log(`${dest}  (${h}px @2x, ${kb}KB)`);
+  console.log(`${dest}  (css ${h}px / raster ${rasterHeight}px, ${kb}KB)`);
   process.exit(0);
 }
 

@@ -26,10 +26,15 @@ const ROOT = 'C:/Users/lenovo/Desktop/github page work';
 const ISSUE = process.argv[2] && !process.argv[2].startsWith('--') ? process.argv[2] : '261119-gp';
 const ONLY = (process.argv.find((a) => a.startsWith('--only=')) || '').replace('--only=', '');
 const OUT_ARG = (process.argv.find((a) => a.startsWith('--out=')) || '').replace('--out=', '');
+const REPORT_ARG = (process.argv.find((a) => a.startsWith('--report=')) || '').replace('--report=', '');
+const MEASURE_ONLY = process.argv.includes('--measure-only');
+const WEBP_MAX_HEIGHT = 16383;
+const HEIGHT_MARGIN = 64;
 const isFinal = process.argv.includes('--final');
 const OUT_DRAFT = path.join(ROOT, 'pic', 'gplus-image');
 
-const report = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/daily', ISSUE, 'report.json'), 'utf8'));
+const reportPath = REPORT_ARG ? path.resolve(REPORT_ARG) : path.join(ROOT, 'data/daily', ISSUE, 'report.json');
+const report = JSON.parse(fs.readFileSync(reportPath, 'utf8'));
 const issue = report.issue || {};
 const dateISO = (issue.window?.start || '2026-11-19T00:00:00+09:00').slice(0, 10);
 const [Y, M, D] = dateISO.split('-');
@@ -295,10 +300,30 @@ if (isFinal) {
   await page.goto('file://' + tmp.replace(/\\/g, '/'));
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(150);
-  const png = await page.screenshot({ fullPage: true });
   const h = await page.evaluate(() =>
     Math.round(document.querySelector('.page').getBoundingClientRect().height)
   );
+  const rasterHeight = h * 2;
+  const fits = rasterHeight <= WEBP_MAX_HEIGHT - HEIGHT_MARGIN;
+  const info = {
+    issue: issue.id || ISSUE, cssHeight: h, deviceScaleFactor: 2,
+    rasterHeight, webpMaxHeight: WEBP_MAX_HEIGHT, fits,
+  };
+  if (MEASURE_ONLY || !fits) {
+    await browser.close();
+    fs.unlinkSync(tmp);
+    if (MEASURE_ONLY) {
+      console.log(JSON.stringify(info));
+      process.exit(fits ? 0 : 3);
+    }
+    console.error(
+      `WebP height preflight failed: ${info.rasterHeight}px exceeds ` +
+      `${WEBP_MAX_HEIGHT - HEIGHT_MARGIN}px. Use a temporary --report= snapshot; ` +
+      'never trim the formal report.'
+    );
+    process.exit(3);
+  }
+  const png = await page.screenshot({ fullPage: true });
   await browser.close();
   fs.unlinkSync(tmp);
 
@@ -308,7 +333,8 @@ if (isFinal) {
   await sharp(png).webp({ quality: 92, effort: 6 }).toFile(dest);
   const kb = Math.round(fs.statSync(dest).size / 1024);
   console.log(
-    `${dest}  (${h}px @2x, ${kb}KB, 洞察 ${insights.length} 条 / 互动 ${interactions.length} 条)`
+    `${dest}  (css ${h}px / raster ${rasterHeight}px, ${kb}KB, ` +
+    `洞察 ${insights.length} 条 / 互动 ${interactions.length} 条)`
   );
   process.exit(0);
 }

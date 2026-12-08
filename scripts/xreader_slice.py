@@ -49,6 +49,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from daily_prepare import KINDS, default_xreader  # noqa: E402
+from slice_guard import merge_referenced, protected_files, referenced_keys  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -120,17 +121,31 @@ def write_day(dest_dir: Path, day: date, bucket: dict[str, tuple[str, str]], *, 
     return len(ordered), len(payload)
 
 
-def prune(dest_dir: Path, keep_from: date, keep_to: date, *, dry_run: bool) -> list[str]:
-    """删掉窗口外的旧片。返回被删的文件名（`--dry-run` 时是「将要删」）。"""
+def prune(
+    dest_dir: Path,
+    keep_from: date,
+    keep_to: date,
+    *,
+    dry_run: bool,
+    protected: set[Path] | None = None,
+) -> list[str]:
+    """删掉窗口外的旧片；被历史日报引用、删后会悬空的文件一律保留。
+
+    这是 2026-12-01/03/05/07 连续 CI 失败后的硬闸门：**只少删，不放宽检查**。
+    """
     removed: list[str] = []
     if not dest_dir.exists():
         return removed
+    protected = {p.resolve() for p in (protected or set())}
     for path in sorted(dest_dir.glob("*.jsonl")):
         try:
             day = date.fromisoformat(path.stem)
         except ValueError:
             continue
         if keep_from <= day <= keep_to:
+            continue
+        if path.resolve() in protected:
+            print(f"  保留被引用的旧片：{path.name}", file=sys.stderr)
             continue
         removed.append(path.name)
         if not dry_run:
@@ -177,15 +192,33 @@ def refresh(
             print(f"{label}: {only_day} 没有条目，什么都没写", file=sys.stderr)
         return 0
 
+    # 引用守卫：重写整天时保留仍被历史日报引用的旧行；删旧片前模拟删除，
+    # 只要会造成新的 unresolved 就保留该文件。root 由 dest 推，测试可换临时目录。
+    root = dest.parent.parent
+    needed = referenced_keys(root) if only_day is None else set()
     total_items = total_bytes = 0
     for day in window:
-        count, size = write_day(dest_dir, day, days[day], dry_run=dry_run)
+        safe_bucket = merge_referenced(dest_dir / f"{day.isoformat()}.jsonl", days[day], needed)
+        count, size = write_day(dest_dir, day, safe_bucket, dry_run=dry_run)
         total_items += count
         total_bytes += size
         if not quiet:
             print(f"  {day.isoformat()}  {count:>4d} 条  {size / 1024:>7.0f} KB")
 
-    removed = [] if only_day is not None else prune(dest_dir, keep_from, keep_to, dry_run=dry_run)
+    protected: set[Path] = set()
+    if only_day is None and dest_dir.exists():
+        candidates: list[Path] = []
+        for path in sorted(dest_dir.glob("*.jsonl")):
+            try:
+                day = date.fromisoformat(path.stem)
+            except ValueError:
+                continue
+            if not (keep_from <= day <= keep_to):
+                candidates.append(path)
+        protected = set(protected_files(dest.parent, candidates, root=root))
+    removed = [] if only_day is not None else prune(
+        dest_dir, keep_from, keep_to, dry_run=dry_run, protected=protected,
+    )
     if removed and not quiet:
         verb = "将删除" if dry_run else "已删除"
         print(f"  {verb}窗口外旧片 {len(removed)} 个：{', '.join(removed[:3])}"

@@ -18,12 +18,15 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 JST = timezone(timedelta(hours=9))
+sys.path.insert(0, str(ROOT / "scripts"))
+from slice_guard import protected_files  # noqa: E402
 
 
 def parse_dt(s: str) -> datetime | None:
@@ -52,7 +55,10 @@ def load_items(directory: Path) -> dict[str, dict[str, dict]]:
             payload = json.loads(f.read_text(encoding="utf-8"))
         except Exception:
             continue
-        if payload.get("status") != "ok":
+        # "reused" files are pre-seeded from the already-fetched X-Reader
+        # store by gplus_reuse.py. They carry verbatim items and must be
+        # sliced exactly like a fresh RSS fetch.
+        if payload.get("status") not in ("ok", "reused"):
             continue
         for item in payload.get("items") or []:
             dt = parse_dt(item.get("published_at", ""))
@@ -155,9 +161,15 @@ def main(argv: list[str] | None = None) -> int:
     for day, items in by_day.items():
         written[day] = write_day(args.dest / f"{day}.jsonl", items)
 
-    # Rolling retention, keep the newest N days by filename.
+    # Rolling retention, keep the newest N days by filename. A still-referenced
+    # slice is never deleted: published reports must keep resolving in CI.
     files = sorted(args.dest.glob("????-??-??.jsonl"))
-    for old in files[: max(0, len(files) - args.keep)]:
+    stale = files[: max(0, len(files) - args.keep)]
+    protected = set(protected_files(args.dest.parent, stale, ROOT))
+    for old in stale:
+        if old in protected:
+            print(f"keeping referenced slice: {old.name}", file=sys.stderr)
+            continue
         old.unlink()
 
     for day in sorted(written):

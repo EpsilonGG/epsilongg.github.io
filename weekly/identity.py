@@ -9,7 +9,14 @@
 from __future__ import annotations
 
 import re
+import sys
 from pathlib import Path
+
+# 显示名归一化与 Gplus / V2 共用同一份实现，避免规则漂移。
+_SCRIPTS = str(Path(__file__).resolve().parents[1] / "scripts")
+if _SCRIPTS not in sys.path:
+    sys.path.insert(0, _SCRIPTS)
+from account_names import normalize_display_name  # noqa: E402
 
 from .config import (CLASS_PRIORITY, DISPLAY_NAMES, PROMOTION_CLASSES, ROSTER,
                      read_json)
@@ -31,7 +38,9 @@ class Identity:
         self.brands: dict[str, str] = {}
         self.names: dict[str, str] = {}
         for handle, account in self.accounts.items():
-            label = str(account.get("name") or "").split("／")[0].strip()
+            label = normalize_display_name(account.get("name")) or str(
+                account.get("name") or ""
+            ).split("／")[0].strip()
             if label:
                 self.names[handle] = label
             if account.get("role") in REPRESENTATIVE_ROLES:
@@ -44,7 +53,7 @@ class Identity:
         if DISPLAY_NAMES.is_file():
             for handle, name in (read_json(DISPLAY_NAMES).get("names") or {}).items():
                 h = str(handle or "").lower().lstrip("@")
-                label = str(name or "").strip()
+                label = normalize_display_name(name) or str(name or "").strip()
                 if h and label and h not in self.names:
                     self.names[h] = label
         self.priority = {name: i for i, name in enumerate(CLASS_PRIORITY)}

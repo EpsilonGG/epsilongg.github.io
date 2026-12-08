@@ -40,7 +40,26 @@ def _now() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def _stable_payload(payload: dict) -> dict:
+    """去掉每次重算都会变的时间戳，让「同一输入」得到同一 sha。"""
+    return {k: v for k, v in payload.items() if k != "generated_at"}
+
+
 def _sha(payload: Any) -> str:
+    value = _stable_payload(payload) if isinstance(payload, dict) else payload
+    text = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return "sha256:" + hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def _input_fingerprint(base: dict, detailed: dict, candidates: dict, quarantined: set[str]) -> str:
+    """主编输入只在这些来源变化时重建；两次调用之间不应反复读 530KB 文件。"""
+    payload = {
+        "base": bi.fingerprint(base),
+        "detailed": _sha(detailed),
+        "candidates": _sha(candidates),
+        "quarantined": sorted(quarantined),
+        "prompt_version": 2,
+    }
     text = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     return "sha256:" + hashlib.sha256(text.encode("utf-8")).hexdigest()
 
@@ -149,6 +168,28 @@ def build_input(issue: str, root: Path | None = None) -> dict:
     candidates_path = v2 / "work-candidates.json"
     candidates = _existing(candidates_path)
     quarantined = refusal.quarantine_ids(issue, root)
+    fingerprint = _input_fingerprint(base, detailed, candidates, quarantined)
+
+    path = v2 / "editorial-input.json"
+    if path.exists():
+        try:
+            existing = _read(path)
+        except (OSError, json.JSONDecodeError):
+            existing = {}
+        if existing.get("fingerprint") == fingerprint:
+            # 同一批基础结果不问第二遍磁盘；editorial-input 与 editor-prompt
+            # 以及 plan(highlights/interactions) 现在共用这一份产物。
+            return existing
+
+    # 共享规则文件必须真实存在：旧产物里 highlights/interactions 两条路径
+    # 指向从未生成的文件，主编题面因此完全没有归属/显示名约束。
+    from . import prompts
+
+    kind = kind_of_issue(issue)
+    rule_paths = {
+        stage: prompts._shared_rules(issue, stage, root, kind)[0]
+        for stage in ("new_works", "highlights", "interactions")
+    }
 
     source_index = [
         {
@@ -189,6 +230,7 @@ def build_input(issue: str, root: Path | None = None) -> dict:
         "issue": issue,
         "kind": kind_of_issue(issue),
         "generated_at": _now(),
+        "fingerprint": fingerprint,
         "provenance": "program",
         "source_index_path": f"out/{issue}/v2/base-index.json",
         "work_candidates_path": f"out/{issue}/v2/work-candidates.json",
@@ -207,13 +249,8 @@ def build_input(issue: str, root: Path | None = None) -> dict:
         "event_links": _clean(_links(base), keys=("key", "kind")),
         "ambiguous_items": _clean(_ambiguous(base, candidates, quarantined)),
         "unresolved_ids": sorted(quarantined),
-        "rules": {
-            "new_works": f"out/{issue}/v2/prompts/shared/new_works-rules.md",
-            "highlights": f"out/{issue}/v2/prompts/shared/highlights-rules.md",
-            "interactions": f"out/{issue}/v2/prompts/shared/interactions-rules.md",
-        },
+        "rules": rule_paths,
     }
-    path = v2 / "editorial-input.json"
     _write(path, payload)
     return payload
 
@@ -245,7 +282,15 @@ def build_prompt(issue: str, root: Path | None = None) -> dict:
             "5. 先决定整体报道结构，再生成内容；四个栏目职责不同，不得互相堆砌。",
             "   Gplus 必须分别写 highlights（今日看点）与 insights（跨账号总结），不得互相顶替。",
             "6. 被隔离的原文不要猜写；其 id 只在 unresolved_ids 中保留。",
-            "7. 只输出 JSON，不加代码围栏、不加解释。",
+            "7. 发布硬规则（publisher 会再查一遍，不要等它拒绝）："
+            "转发必须写成「A 转发了 B 的消息，内容是……」，transcript 里要有「转发」或「引用」；"
+            "people 里只转发的行必须用原作者的**显示名**点名，不能写 handle；"
+            "**裸 handle（英文/数字账号名）也不是显示名**：kisaragiyu 写 如月 ゆう、"
+            "ac______ 写 泉彩；有中日文名时去掉后面的罗马字别名与 @状态/赶稿中 尾巴；"
+            "description / 各栏目 text / people summary 一律不得出现 @handle 或裸 handle；"
+            "Gplus 的 works 必须为空。规则文件见 "
+            + "、".join(f"`{p}`" for p in payload.get("rules", {}).values()) + "。",
+            "8. 只输出 JSON，不加代码围栏、不加解释。",
             "",
             "## 结构化输入摘要",
             "",

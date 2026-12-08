@@ -102,8 +102,39 @@ def read_token(token_env: str, token_file: str | None) -> tuple[str, str]:
     return "", ""
 
 
+def _opener(proxy: str | None) -> urllib.request.OpenerDirector:
+    """建一个明确的 opener。
+
+    - `None`：沿用环境里的 https_proxy/http_proxy（urllib 默认行为）
+    - 空串：**不用任何代理**，即使环境里注入了内部代理
+    - URL：只走这个代理
+
+    会话注入的内部代理（56083/55049 等）对 GitHub 的 CONNECT 会失败，而
+    `DAILY_PROXY` 是流水线明确指定的 7897。以前 `urlopen()` 只看环境变量，
+    DAILY_PROXY 形同虚设，2026-12-07 23:12 的抓取就是这样 abort 的。
+    """
+    if proxy is None:
+        return urllib.request.build_opener()
+    if not proxy:
+        return urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    return urllib.request.build_opener(
+        urllib.request.ProxyHandler({"http": proxy, "https": proxy})
+    )
+
+
+def api_routes() -> list[tuple[str, urllib.request.OpenerDirector]]:
+    """优先 DAILY_PROXY，失败再直连；没有 DAILY_PROXY 时先环境代理、再直连。"""
+    proxy = (os.environ.get("DAILY_PROXY") or "").strip()
+    if proxy:
+        return [("DAILY_PROXY", _opener(proxy)), ("直连", _opener(""))]
+    return [("环境代理", _opener(None)), ("直连", _opener(""))]
+
+
 def _api(method: str, path: str, token: str, payload: dict | None = None) -> tuple[int, dict | list | None]:
-    """打一次 GitHub REST。返回 (状态码, 解析后的 JSON)。不抛网络异常以外的错。"""
+    """打一次 GitHub REST。返回 (状态码, 解析后的 JSON)。
+
+    401/403/404 是业务响应，原样返回；只有连接层失败才换路由重试一次。
+    """
     url = path if path.startswith("http") else API + path
     data = json.dumps(payload).encode("utf-8") if payload is not None else None
     req = urllib.request.Request(url, data=data, method=method)
@@ -115,16 +146,22 @@ def _api(method: str, path: str, token: str, payload: dict | None = None) -> tup
     req.add_header("X-GitHub-Api-Version", "2022-11-28")
     if data:
         req.add_header("Content-Type", "application/json")
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            body = resp.read().decode("utf-8")
-            return resp.status, (json.loads(body) if body.strip() else None)
-    except urllib.error.HTTPError as exc:
-        body = exc.read().decode("utf-8", "replace")
+    last_exc: Exception | None = None
+    for label, opener in api_routes():
         try:
-            return exc.code, json.loads(body)
-        except json.JSONDecodeError:
-            return exc.code, {"message": body[:300]}
+            with opener.open(req, timeout=30) as resp:
+                body = resp.read().decode("utf-8")
+                return resp.status, (json.loads(body) if body.strip() else None)
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode("utf-8", "replace")
+            try:
+                return exc.code, json.loads(body)
+            except json.JSONDecodeError:
+                return exc.code, {"message": body[:300]}
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            last_exc = exc
+            print(f"GitHub API 经{label}失败（{exc}），换下一条路由", file=sys.stderr)
+    raise SystemExit(f"GitHub API 请求失败：{last_exc}")
 
 
 def _parse(ts: str | None) -> datetime | None:

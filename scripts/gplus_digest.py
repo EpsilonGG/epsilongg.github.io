@@ -85,7 +85,10 @@ def display(handle: str, roster: dict[str, dict], names: dict[str, str] | None =
     name = str(account.get("name") or "").strip()
     if not name and names:
         name = names.get(handle, "")
-    return name or f"@{handle}"
+    # 2026-12-08：与 V2 / publisher 共用同一套显示名口径，避免回退链路
+    # 又写出「泉彩　SAI　IZUMI」这类带罗马字别名的名字。
+    import account_names  # noqa: E402  (scripts/ 在 sys.path 上)
+    return account_names.normalize_display_name(name) or name or f"@{handle}"
 
 
 def attribution(item: dict) -> tuple[str, str]:

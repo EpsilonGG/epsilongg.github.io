@@ -141,7 +141,29 @@ def rebase_onto_remote(env: dict[str, str]) -> None:
         raise SystemExit("rebase 失败：先手动处理冲突，再重新提交推送")
 
 
-def push(proxy: str | None) -> None:
+class PushTransportError(RuntimeError):
+    """连接层失败（代理 502、握手失败、连接重置），值得换路由重试。"""
+
+
+TRANSPORT_MARKERS = (
+    "could not resolve host", "connect tunnel failed", "couldn't connect",
+    "could not connect", "timed out", "connection was reset", "recv failure",
+    "schannel", "ssl", "unexpected eof", "fetch-pack: invalid index-pack output",
+    "early eof", "http/2 stream", "broken pipe",
+)
+
+
+def is_transport_error(text: str) -> bool:
+    low = (text or "").lower()
+    return any(marker in low for marker in TRANSPORT_MARKERS)
+
+
+def push_attempts(proxy: str | None) -> list[str | None]:
+    """文档一直写着「代理不通退回直连」，以前代码没做；现在按顺序试。"""
+    return [proxy, None] if proxy else [None]
+
+
+def _push_once(proxy: str | None) -> None:
     username, password = git_credentials()
     askpass = write_askpass(username, password)
     try:
@@ -155,11 +177,27 @@ def push(proxy: str | None) -> None:
             cwd=str(REPO_ROOT), capture_output=True, text=True, env=env,
         )
         if result.returncode != 0:
-            print((result.stderr or result.stdout).strip(), file=sys.stderr)
+            detail = (result.stderr or result.stdout).strip()
+            print(detail, file=sys.stderr)
+            if is_transport_error(detail):
+                raise PushTransportError(detail)
             raise SystemExit("推送失败")
-        print((result.stderr or result.stdout).strip().splitlines()[-1] if (result.stderr or result.stdout).strip() else "已推送")
+        print(detail.splitlines()[-1] if (detail := (result.stderr or result.stdout).strip()) else "已推送")
     finally:
         askpass.unlink(missing_ok=True)
+
+
+def push(proxy: str | None) -> None:
+    last: Exception | None = None
+    for candidate in push_attempts(proxy):
+        label = candidate or "直连"
+        try:
+            _push_once(candidate)
+            return
+        except PushTransportError as exc:
+            last = exc
+            print(f"{label} 推送遇到连接层问题，换下一条路由", file=sys.stderr)
+    raise SystemExit(f"推送失败：{last}")
 
 
 def _under_any(path: str, prefixes: list[str]) -> bool:

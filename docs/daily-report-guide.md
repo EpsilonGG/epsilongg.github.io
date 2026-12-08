@@ -266,6 +266,20 @@ digest 读取的目录是 **X-Reader checkout 的两个库之一**：声优版 `
 - **方式 B（本地现抓）：** 在 `.xreader/` 里执行 `python main.py --json`（声优版）或
   `python main.py --json --config config/config.galgame.yaml --accounts accounts.galgame.yaml`（Galgame 版，需要该仓库的依赖与凭证）。
 
+> **远端抓取失败就立刻本机兜底（2026-12-08）。** `trigger_fetch.py` 非 0 时不要先等到
+> 23:40，直接跑 `python scripts/xreader_local_fetch.py --kind both`。它复用
+> `out/xreader-local/repo` + venv，先从站点名单重新生成账号表，voice/galgame 各拆 8 片
+> 并行执行 `main.py --json --no-rss --no-youtube`，按 `identity_key` 去重并入
+> `.xreader/data*/items/x.jsonl`，最后报新增条数和失败分片。只写抓取侧条目库，不碰
+> `data/daily/**` / `data/xreader/**` / 任何 report.json。实测 4 个账号 8.4 秒（约 2 秒/号），
+> 8 片并行全量约数分钟，快过「等到 23:40 再 dispatch 一次」半小时。抓完用
+> `python scripts/trigger_fetch.py --verify-only --kind both` 复核覆盖；本机兜底也失败
+> （退出 1/2）或覆盖不全时，再按原流程等到 23:40 补抓一次，仍失败就照实报告、不出残稿。
+>
+> **代理**：`DAILY_PROXY` 现在会覆盖会话注入的内部代理（56083/55049），`trigger_fetch.py`
+> 与 `daily_prepare.py` 都用它；连接层失败会改直连重试一次。推送的 `push_site.py` 也改成
+> 代理不通时自动退回直连，权限/拒绝类错误不重试。
+
 > **`.xreader/` 不在了也能出稿。** 拉完数据会顺手把最近 14 天切成
 > `data/xreader/voice/YYYY-MM-DD.jsonl`（`scripts/xreader_slice.py`，`daily_prepare`
 > 自动调用），这份切片**随站点仓库版本化**，克隆下来就有。`daily_prepare` 挑数据源
@@ -396,6 +410,26 @@ python scripts/daily_v2.py assemble <期号>       # 7. 装配成 out/<期号>/a
 python scripts/daily_v2.py check <期号>          # 8. 发布前总检查
 ```
 
+**并发批次（2026-12-08 新增，默认 3）**：`plan` 之后先生成批次清单，再把同一批次内互不依赖的单元并行派发；批次之间串行等待，`merge` 必须等该 stage 全部单元完成。已成功且答案文件仍在的单元自动跳过，失败单元单独恢复：
+
+```bash
+python scripts/daily_v2.py batch <期号> --max-concurrency 3
+#   产物：out/<期号>/v2/batches.json（含每单元答案路径、超时、重试上限）
+```
+
+**发布前一次性预检**：publisher 的三类硬性规则（转发归因、原作者显示名、正文 @handle）已可在写正本前一次列全；这是只读检查，不替代最终 publisher：
+
+```bash
+python scripts/preflight_publish.py <期号>
+python scripts/preflight_publish.py <期号> --gplus-id Gplus_<NNN>
+```
+
+**严格 source key 检查**：本地 `out/*.generate.json` 会让 `npm test` 假通过；推送前用「只认切片」口径复算：
+
+```bash
+python scripts/check_source_keys.py
+```
+
 `scripts/daily_v2.py` 只是入口薄壳：`v2` 是包，直接 `python -m v2` 要求当前目录是
 `scripts/`，而文档与自动化都在仓库根目录执行。用这个入口，`out/`、`data/` 始终相对仓库根解析。
 
@@ -464,6 +498,7 @@ V2 把「事实整理」和「编辑判断」拆开：
   右列就是写法；`bili_138256` 这类句柄只能出现在 `people[].handle`。`apply` 会拦住
   漏进 `summary` / `highlights` / `interactions` / `works` / `people[].summary` 的
   `bili_<uid>`（2026-11-19：261118-g 两条互动因此被重出）。
+- **显示名已归一化（2026-12-08）**：`scripts/account_names.py` 统一处理三期与周报的显示名，题面右列已是短名，照抄即可，不要还原成原始别名或句柄。中日混排只留 CJK 部分（`泉彩　SAI　IZUMI` → `泉彩`、`泉彩@C109日曜日` → `泉彩`、`まさん masanlive` → `まさん`）；纯罗马字名（`YURiKA`、`47NEWS`）与 `SMEE／スミー` 这类并列名照写。转发句里的真正作者也写显示名（`kisaragiyu` → `如月 ゆう`），不写推特链接里的英数字名。URL 与 `@handle` 不参与替换；装配层做兜底，`gplus_publish` 会把「有更好显示名却写裸 handle」判为错误。
 - 不要改 `accounts` / `people[].handle` / `people[].via`——脚本推导的。标题与发布时间由期号推导，不在数据里。
 
 **一人一行，不管他今天用了几个号。** 名单里同 `name` 的主号、小号、社团号在
@@ -616,6 +651,12 @@ python scripts/push_site.py -m "gplus: <YYMMDD-gp>" \
 **必须带 `--path`**：不带时脚本是 `git add -A`，工作区里任何未提交的改动都会卷进这一期日报的
 commit（2026-10-26 就把一篇 496 行的新访谈卷进了「docs: 抓取侧改成每天两跑」，提交信息与内容对不上）。
 带上之后只提交该路径，其余改动留在工作区并打印出来。
+
+**2026-12-08 补充（避免跨期误提交与部署盲等）**：
+- 推送前跑 `python scripts/check_source_keys.py`；unresolved 必须 0，且不要用本地 `out/` 兜底解释通过。
+- 声优/Galgame 的切片尽量分别用 `--path data/xreader/voice/`、`--path data/xreader/gplus/` 等更窄路径；宽泛的 `data/xreader/` 会把另一版正在 prune 的切片变更扫进本期 commit（12-07 的 471 unresolved 就是这样被放大且误判成「声优必须等 Galgame」）。
+- 长图生成前先做尺寸预检：`export PATH="/c/Program Files/nodejs:$PATH" && node scripts/daily-image/render.mjs <期号> --final --measure-only`；返回 `fits:false` 时用 `--report=<out/ 下的临时快照>` 分段渲染，绝不裁剪正式 `report.json`。
+- 推完后用 `python scripts/deploy_status.py --sha <commit> --wait --timeout 600` 按状态等待，不要按「1–2 分钟」猜部署时间；纯 `data/xreader/**` 修复 commit 会被 `paths-ignore` 跳过，需要手动 dispatch 或跑只含 source key 检查的校验工作流。
 
 **不要直接 `git push`**：这台机器上它会在走到 `git-credential-manager.exe` 时被 SIGTERM 掉，
 连 `--dry-run` 都过不去。`push_site.py` 换成「GCM 取 token → 临时 askpass 脚本 → 推完立刻删」，

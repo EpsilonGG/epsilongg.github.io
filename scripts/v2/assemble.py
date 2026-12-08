@@ -17,6 +17,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+import account_names  # noqa: E402  (scripts/ 在 sys.path 上；见 scripts/daily_v2.py)
+
 from . import PROMPT_VERSION, base_index as bi, kind_of_issue, prompts
 
 MAX_WORKS = 24
@@ -230,7 +232,10 @@ def assemble_daily(
         sources = [str(s) for s in item.get("sources") or [] if str(s) in allowed]
         if not sources:
             continue
-        hl.append({"text": str(item.get("text") or ""), "sources": sources})
+        hl.append({
+            "text": account_names.rewrite_prose(item.get("text"), kind, root),
+            "sources": sources,
+        })
 
     ia = []
     for item in interactions.get("interactions") or []:
@@ -242,7 +247,7 @@ def assemble_daily(
             parts.insert(0, f"【{item['topic']}】")
         if item.get("why"):
             parts.append(f"（值得关注：{item['why']}）")
-        text = "".join(parts).strip()
+        text = account_names.rewrite_prose("".join(parts).strip(), kind, root)
         if text:
             ia.append({"text": text, "sources": sources})
 
@@ -250,7 +255,8 @@ def assemble_daily(
     people: list[dict] = []
     for row in merged:
         handle, display = row["handle"], row["display"]
-        summary = row["summary"] or display
+        display = account_names.normalize_display_name(display) or display
+        summary = account_names.rewrite_prose(row["summary"] or display, kind, root)
         person: OrderedDict[str, Any] = OrderedDict(
             [("handle", handle), ("summary", summary), ("sources", row["sources"])]
         )
@@ -263,7 +269,10 @@ def assemble_daily(
 
     answer = {
         "category": "all",
-        "summary": _clip(highlights.get("summary") or "", MAX_SUMMARY),
+        "summary": _clip(
+            account_names.rewrite_prose(highlights.get("summary"), kind, root),
+            MAX_SUMMARY,
+        ),
         "works": works,
         "highlights": hl,
         "interactions": ia,
@@ -310,7 +319,9 @@ def assemble_gplus(
     for row in merged:
         handle = row["handle"]
         meta = groups_meta.get(handle) or {}
-        name = str(meta.get("name") or row["display"] or "")
+        name = account_names.normalize_display_name(
+            meta.get("name") or row["display"]
+        ) or str(meta.get("name") or row["display"] or "")
         category = str(meta.get("group") or "creator")
         people.append(
             OrderedDict(
@@ -318,7 +329,7 @@ def assemble_gplus(
                     ("handle", handle),
                     ("name", name),
                     ("category", category),
-                    ("summary", row["summary"] or name),
+                    ("summary", account_names.rewrite_prose(row["summary"] or name, "gplus", root)),
                     ("via", []),
                     ("sources", row["sources"]),
                 ]
@@ -333,7 +344,10 @@ def assemble_gplus(
     for item in highlights.get("highlights") or []:
         sources = [str(s) for s in item.get("sources") or [] if str(s) in allowed]
         if sources:
-            hl.append({"text": str(item.get("text") or ""), "sources": sources})
+            hl.append({
+                "text": account_names.rewrite_prose(item.get("text"), "gplus", root),
+                "sources": sources,
+            })
 
     # Gplus 的「总结」是跨账号洞察，不是今日看点数组；字段语义不能互换。
     insights_answer = _answer_of(issue, "insights", root)
@@ -341,7 +355,10 @@ def assemble_gplus(
     for item in insights_answer.get("insights") or []:
         sources = [str(s) for s in item.get("sources") or [] if str(s) in allowed]
         if sources:
-            insights.append({"text": str(item.get("text") or ""), "sources": sources})
+            insights.append({
+                "text": account_names.rewrite_prose(item.get("text"), "gplus", root),
+                "sources": sources,
+            })
 
     ia = []
     for item in interactions.get("interactions") or []:
@@ -353,7 +370,10 @@ def assemble_gplus(
             text = f"【{item['topic']}】{text}"
         if item.get("why"):
             text += f"（值得关注：{item['why']}）"
-        ia.append({"text": text, "sources": sources})
+        ia.append({
+            "text": account_names.rewrite_prose(text, "gplus", root),
+            "sources": sources,
+        })
 
     generate = root / "out" / f"{issue}.generate.json"
     start = None
@@ -401,7 +421,10 @@ def assemble_gplus(
                     ]
                 ),
             ),
-            ("description", _clip(highlights.get("summary") or "", MAX_SUMMARY)),
+            ("description", _clip(
+                account_names.rewrite_prose(highlights.get("summary"), "gplus", root),
+                MAX_SUMMARY,
+            )),
             ("highlights", hl),
             ("insights", insights),
             ("interactions", ia),

@@ -44,8 +44,18 @@ def image_path(issue_id: str, *, dest_root: str | Path = DEFAULT_DEST) -> Path:
     return Path(dest_root) / f"{issue_id}.webp"
 
 
-def render(issue_id: str, *, dest_root: str | Path = DEFAULT_DEST) -> Path:
-    """出图，返回落盘路径。失败抛 `ImageError`。"""
+def render(
+    issue_id: str,
+    *,
+    dest_root: str | Path = DEFAULT_DEST,
+    report_path: str | Path | None = None,
+    measure_only: bool = False,
+) -> Path:
+    """出图，返回落盘路径。失败抛 `ImageError`。
+
+    `report_path` 只应指向 out/ 下的临时渲染快照，正式报告始终只读。
+    `measure_only` 在截图前返回尺寸预检结果，避免 WebP 编码到一半才失败。
+    """
     node = _node()
     if node is None:
         raise ImageError("找不到 node。装 Node 或把 node 加进 PATH 后重跑。")
@@ -53,8 +63,13 @@ def render(issue_id: str, *, dest_root: str | Path = DEFAULT_DEST) -> Path:
     dest = image_path(issue_id, dest_root=dest_root)
     dest.parent.mkdir(parents=True, exist_ok=True)
 
+    cmd = [node, str(SCRIPT), issue_id, "--final", f"--out={dest}"]
+    if report_path:
+        cmd.append(f"--report={Path(report_path).resolve()}")
+    if measure_only:
+        cmd.append("--measure-only")
     proc = subprocess.run(
-        [node, str(SCRIPT), issue_id, "--final", f"--out={dest}"],
+        cmd,
         cwd=str(REPO_ROOT),
         capture_output=True,
         text=True,

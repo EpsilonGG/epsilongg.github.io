@@ -17,6 +17,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+import account_names  # noqa: E402  (scripts/ 在 sys.path 上；见 scripts/daily_v2.py)
+
 from . import FORMAT_BASE, SCHEMA_VERSION, kind_of_issue
 from .config import DEFAULT_BUDGET, TITLE_RE, is_sensitive
 
@@ -108,8 +110,22 @@ def _source_items(root: Path, issue: str) -> tuple[list[dict], dict]:
                 md = raw.get("metadata") or {}
                 account = str(md.get("account") or raw.get("publisher") or "")
                 handles.add(account)
-                if md.get("author_name"):
-                    names[account] = str(md["author_name"])
+                # 2026-12-08：旧代码把 metadata.author_name（图片 alt 里的**原作者**
+                # 名字）挂到 account（时间线账号）上，题面显示名表整张是错的，例如
+                # kisaragiyu -> あまみね🐈3日目西1ふ12b。显示名只能从名单 / 缓存查，
+                # 绝不能拿 author_name 顶替；原作者另按 publisher 单独查。
+                label = account_names.display_for(account, "gplus", root)
+                if label:
+                    names[account] = label
+                for original in (
+                    str(raw.get("publisher") or ""),
+                    str(md.get("quoted_author") or ""),
+                ):
+                    if not original:
+                        continue
+                    original_label = account_names.display_for(original, "gplus", root)
+                    if original_label:
+                        names[original] = original_label
                 items.append(
                     {
                         "key": str(raw.get("identity_key") or raw.get("item_id") or ""),

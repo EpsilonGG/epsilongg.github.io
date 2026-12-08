@@ -63,6 +63,18 @@
       "authorized_on": "2026-11-30",
       "authorized_by": "用户（2026-11-30 Phase 4 专项授权）",
       "reason": "从 providerData.rawUsage 生成真实积分/token 报告；prompt_tokens 只作为上下文水位，绝不求和解作输入量。"
+    },
+    {
+      "path": "scripts/daily/image.py",
+      "authorized_on": "2026-12-08",
+      "authorized_by": "用户（2026-12-08 性能优化任务：长图生成前高度预估与渲染数据隔离）",
+      "reason": "render() 增加可选 --report= 临时快照与 --measure-only 预检参数；默认仍只读正式 report.json、不传任何覆盖参数，出图流程与质量闸门不变。"
+    },
+    {
+      "path": "scripts/daily_prepare.py",
+      "authorized_on": "2026-12-08",
+      "authorized_by": "用户（2026-12-08：修复开始阶段代理卡点，DAILY_PROXY 必须真正生效）",
+      "reason": "pull() 把 DAILY_PROXY 从 setdefault 改为覆盖环境代理：会话注入的 56083/55049 对 GitHub CONNECT 失败，2026-12-07 23:12 抓取中断即由此而来。只改 git pull 的代理环境变量，不改取数、切片、覆盖闸门或任何报告内容。"
     }
   ],
   "batches": [

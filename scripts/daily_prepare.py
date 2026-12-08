@@ -194,8 +194,10 @@ def pull(xreader: Path) -> int:
     # 本机直连 GitHub 会 schannel 握手失败，走本地代理；CI 里没有这个变量就跳过。
     proxy = os.environ.get("DAILY_PROXY")
     if proxy:
-        env.setdefault("https_proxy", proxy)
-        env.setdefault("http_proxy", proxy)
+        # 必须覆盖而不是 setdefault：会话可能注入了内部代理（例：56083/55049），
+        # 它对 GitHub 的 CONNECT 会失败；2026-12-07 23:12 的抓取中断就是这么来的。
+        env["https_proxy"] = proxy
+        env["http_proxy"] = proxy
     # 先记下 HEAD：`pull --quiet` 成功时 stdout 是空的，光看它分不出
     # 「拉到了新数据」和「本来就是最新」——2026-11-01 之前这里一直打印
     # 假的 "up to date"，而实际上确实拉到了 83 条新条目。

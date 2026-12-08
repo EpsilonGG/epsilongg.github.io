@@ -21,6 +21,8 @@ import json
 import re
 from pathlib import Path
 
+import account_names  # noqa: E402  (scripts/ 在 sys.path 上)
+
 ROOT = Path(__file__).resolve().parents[1]
 DRAFTS = ROOT / "out" / "gplus" / "reports"
 DEST = ROOT / "data" / "daily"
@@ -105,22 +107,28 @@ def check(report: dict, sources: dict[str, dict], roster: set[str], names: dict[
             summary = str(person.get("summary") or "")
             if not re.search(r"转发|引用", summary):
                 errors.append(f"{h}: repost sources need 转发/引用 wording in people summary: {summary[:48]}")
-            if not any(author_of(item) == h for item in attached):
-                labels: set[str] = set()
-                for item in forwarded:
-                    label = (
-                        names.get(author_of(item), "")
-                        or str((item.get("metadata") or {}).get("author_name") or "").strip()
-                        or author_of(item)
-                    )
-                    if not label:
-                        continue
-                    labels.add(label)
-                    # fxtwitter 的名字常带「＠接稿中」「 配信版」等尾巴；写稿用短名也算点名。
+            # 2026-12-08：旧代码只在「整行都是转发」时查点名，261207-gp 的
+            # people[54] 混了 1 条本人原创 + 9 条转发，于是整行跳过检查，
+            # summary 里 9 次裸 handle 全部漏过。有转发就必须点原作者。
+            labels: set[str] = set()
+            for item in forwarded:
+                author = author_of(item)
+                raw = (
+                    names.get(author, "")
+                    or str((item.get("metadata") or {}).get("author_name") or "").strip()
+                )
+                label = account_names.normalize_display_name(raw) or raw or author
+                if not label:
+                    continue
+                labels.add(label)
+                if label != author:
+                    # fxtwitter 的名字常带「＠接稿中」「 配信版」等尾巴；短名也算点名。
                     labels.add(re.split(r"[\s＠@]", label)[0])
-                labels.discard("")
-                if not any(label and label in summary for label in labels):
-                    errors.append(f"{h}: repost-only people row must name the original author: {sorted(labels)}")
+            labels.discard("")
+            # 只有确实拿不到显示名时才允许裸 handle 兜底（名单外作者尚未缓存）。
+            if labels and not any(label and label in summary for label in labels):
+                errors.append(f"{h}: repost sources must name the original author by display name: {sorted(labels)}")
+
     narrative = [report.get("description", "")]
     for claim in report.get("highlights", []) + report.get("insights", []) + report.get("interactions", []):
         narrative.append(claim.get("text", ""))
@@ -128,6 +136,39 @@ def check(report: dict, sources: dict[str, dict], roster: set[str], names: dict[
     for text in narrative:
         if re.search(r"@[A-Za-z0-9_]+", text or ""):
             errors.append(f"@handle in narrative: {(text or '')[:60]}")
+
+    # 裸 handle 检查：只看本期实际挂到来源上的 handle，不拿全库 1443 个名字
+    # 去正文里瞎匹配；@handle 已由上面的规则拦下，这里只管「kisaragiyu」这种。
+    # 只有在确实查得到**不同**的显示名时才报错；名单外且没有缓存名字的账号
+    # 无法自动点名，不把这种客观缺数据的情况算成稿件违规。
+    known_names = account_names.load_author_names(ROOT)
+    known_names.update(account_names.load_roster_names("gplus", ROOT))
+    known_names.update(names)
+    used_keys = set()
+    for claim in report.get("highlights", []) + report.get("insights", []) + report.get("interactions", []):
+        used_keys.update(str(k) for k in claim.get("sources", []))
+    for person in report.get("people", []):
+        used_keys.update(str(k) for k in person.get("sources", []))
+    used_handles: set[str] = set()
+    for key in used_keys:
+        item = sources.get(key) or {}
+        md = item.get("metadata") or {}
+        for value in (item.get("publisher"), md.get("account"), md.get("quoted_author")):
+            if value:
+                used_handles.add(str(value).lower().lstrip("@"))
+    for handle in sorted(used_handles, key=len, reverse=True):
+        if not re.fullmatch(r"[A-Za-z0-9_]{4,20}", handle) or handle.isdigit():
+            continue
+        label = account_names.normalize_display_name(known_names.get(handle, ""))
+        if not label or label.lower() == handle.lower():
+            continue  # 没有比 handle 更好的显示名，不算违规
+        pattern = re.compile(
+            r"(?<![A-Za-z0-9_@/])" + re.escape(handle) + r"(?![A-Za-z0-9_])", re.I
+        )
+        for text in narrative:
+            if pattern.search(text or ""):
+                errors.append(f"bare handle in narrative ({handle}): {(text or '')[:60]}")
+                break
     if report.get("works"):
         errors.append("works must be empty for Gplus")
     return errors
@@ -155,11 +196,11 @@ def main(argv: list[str] | None = None) -> int:
         issue_id = report["issue"]["id"]
         if errors:
             failed = True
-            print(f"{issue_id}: FAIL")
-            for e in errors[:12]:
+            # 2026-12-07 三轮返工的直接原因：这里只印前 12 条，23+16 条错误
+            # 被迫分批发现。publisher 检查能力不变，但一次列全。
+            print(f"{issue_id}: FAIL ({len(errors)} errors)")
+            for e in errors:
                 print(f"  - {e}")
-            if len(errors) > 12:
-                print(f"  ... {len(errors) - 12} more")
             continue
         print(f"{issue_id}: OK  highlights={len(report['highlights'])} people={len(report['people'])} sources={len(sources)}")
         if not args.check_only:

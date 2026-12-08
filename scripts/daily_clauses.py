@@ -186,7 +186,8 @@ def issue_keys(report: dict) -> list[str]:
 
     for person in report.get("people") or []:
         add(person.get("sources") or [])
-    for group in ("highlights", "interactions"):
+    # Gplus 的 insights 也是带 sources 的正式栏目，必须同等参与源键完整性检查。
+    for group in ("highlights", "insights", "interactions"):
         for claim in report.get(group) or []:
             if isinstance(claim, dict):
                 add(claim.get("sources") or [])
@@ -215,14 +216,22 @@ class SourceResolver:
         needed: Iterable[str],
         *,
         root: Path = ROOT,
+        include_generate: bool = True,
     ) -> None:
+        """`include_generate=False` 是 CI 等价的严格口径：只认版本化切片。
+
+        默认值保持原样，避免改变既有调用；删除切片前的引用守卫与
+        `check_source_keys.py` 显式关掉本地兜底，防止「本地假通过」。
+        """
         self.needed = set(needed)
         self.records: dict[str, dict] = {}
         self._text_origin: dict[str, str] = {}
         self.slice_files = 0
         self.generate_files = 0
+        self.include_generate = include_generate
         self._read_xreader(paths_for(root)["xreader"])
-        self._read_generate(paths_for(root)["out"])
+        if include_generate:
+            self._read_generate(paths_for(root)["out"])
 
     @staticmethod
     def empty(key: str) -> dict:

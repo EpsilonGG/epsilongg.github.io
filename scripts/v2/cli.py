@@ -21,7 +21,7 @@ import json
 from pathlib import Path
 
 from . import (
-    STAGES, assemble, base_index, global_editor, kind_of_issue, priority,
+    STAGES, assemble, base_index, batching, global_editor, kind_of_issue, priority,
     prompts, refusal, replay, stages, work_candidates,
 )
 
@@ -40,6 +40,10 @@ def main(argv: list[str] | None = None) -> int:
 
     p = sub.add_parser("plan", help="生成调度清单（精选层在基础层通过前被拦住）")
     p.add_argument("issue")
+
+    p = sub.add_parser("batch", help="生成受控并发的单元批次清单（默认 3，不调模型）")
+    p.add_argument("issue")
+    p.add_argument("--max-concurrency", type=int, default=batching.DEFAULT_MAX_CONCURRENCY)
 
     p = sub.add_parser("prompt", help="为某一栏目出题")
     p.add_argument("issue")
@@ -165,6 +169,18 @@ def main(argv: list[str] | None = None) -> int:
                 "counts": manifest["counts"],
             }
         )
+        return 0
+
+    if args.cmd == "batch":
+        payload = batching.build(args.issue, max_concurrency=args.max_concurrency)
+        _print({
+            "issue": args.issue,
+            "max_concurrency": payload["max_concurrency"],
+            "total_units": payload["total_units"],
+            "batch_count": len(payload["batches"]),
+            "skipped_done": len(payload["skipped_done"]),
+            "path": f"out/{args.issue}/v2/batches.json",
+        })
         return 0
 
     if args.cmd == "prompt":
