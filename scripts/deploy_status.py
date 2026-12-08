@@ -12,6 +12,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
+import subprocess
 import sys
 import time
 import urllib.error
@@ -30,14 +32,48 @@ def load_token() -> str:
     return TOKEN_FILE.read_text(encoding="utf-8").strip()
 
 
-def api_get(url: str, token: str) -> dict:
+def resolve_sha(sha: str) -> str:
+    """GitHub 的 `head_sha` 过滤只接受完整 40 位 SHA；短 SHA 先在本地解析。
+
+    解析失败（不在 git 仓库、传入的是分支名等）就原样交给 API，不猜。
+    """
+    try:
+        result = subprocess.run(
+            ["git", "rev-parse", "--verify", f"{sha}^{{commit}}"],
+            cwd=str(ROOT), capture_output=True, text=True, timeout=10,
+        )
+    except (OSError, subprocess.TimeoutExpired):
+        return sha
+    value = result.stdout.strip().lower()
+    if result.returncode == 0 and len(value) == 40 and all(c in "0123456789abcdef" for c in value):
+        return value
+    return sha
+
+
+def _opener(proxy: str | None) -> urllib.request.OpenerDirector:
+    # 显式给 ProxyHandler({}) 才会屏蔽会话注入的内部代理；urlopen 只认环境变量。
+    handler = urllib.request.ProxyHandler(
+        {"https": proxy, "http": proxy} if proxy else {}
+    )
+    return urllib.request.build_opener(handler)
+
+
+def api_get(url: str, token: str, proxy: str | None = None) -> dict:
     request = urllib.request.Request(
         url,
         headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
                  "User-Agent": "epsilongg-deploy-status"},
     )
-    with urllib.request.urlopen(request, timeout=30) as response:
-        return json.loads(response.read().decode("utf-8"))
+    try:
+        with _opener(proxy).open(request, timeout=30) as response:
+            return json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError:
+        raise  # 401/403 等业务错误不换路由重试
+    except urllib.error.URLError:
+        if not proxy:
+            raise
+        with _opener(None).open(request, timeout=30) as response:
+            return json.loads(response.read().decode("utf-8"))
 
 
 def runs_url(sha: str) -> str:
@@ -62,11 +98,12 @@ def status_of(run: dict | None) -> dict:
     }
 
 
-def wait_for(sha: str, token: str, *, timeout: int = 600, interval: int = 20) -> dict:
+def wait_for(sha: str, token: str, *, proxy: str | None = None,
+             timeout: int = 600, interval: int = 20) -> dict:
     deadline = time.monotonic() + max(0, timeout)
     last = status_of(None)
     while True:
-        last = status_of(select_run(api_get(runs_url(sha), token)))
+        last = status_of(select_run(api_get(runs_url(sha), token, proxy=proxy)))
         if last["status"] == "completed" or last["status"] == "not_found" and time.monotonic() >= deadline:
             return last
         if time.monotonic() >= deadline:
@@ -85,9 +122,11 @@ def main(argv: list[str] | None = None) -> int:
 
     try:
         token = load_token()
+        proxy = os.environ.get("DAILY_PROXY")
+        sha = resolve_sha(args.sha)
         result = (
-            wait_for(args.sha, token, timeout=args.timeout, interval=args.interval)
-            if args.wait else status_of(select_run(api_get(runs_url(args.sha), token)))
+            wait_for(sha, token, proxy=proxy, timeout=args.timeout, interval=args.interval)
+            if args.wait else status_of(select_run(api_get(runs_url(sha), token, proxy=proxy)))
         )
     except (OSError, RuntimeError, urllib.error.URLError, json.JSONDecodeError) as exc:
         print(f"deploy status error: {exc}", file=sys.stderr)

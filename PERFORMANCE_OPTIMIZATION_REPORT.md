@@ -153,3 +153,19 @@
 启动链路（代理配置 → 覆盖检查 → GitHub API → V2 check → 严格源键）在本机逐条实跑通过；完整三期模型出稿**未在本轮重跑**，因此不能宣称端到端已验收。全量测试 `python -m unittest discover -s tests` → **912 OK**（新增 15 项）。
 
 剩余未验证：全量 455 个账号的本机兜底没有实跑（只跑了 1 + 4 个账号的冒烟）；真实 `git push`（非 dry-run）与真实 dispatch 未执行；三轮独立上传 A–G 实验仍未做。
+
+## 6. 回退存档、日报/周报接线与 GitHub 同步（2026-12-08 13:xx）
+
+### 6.1 可回退存档
+- 改动前基线 `693dd9c`（12-07 Gplus 正式推送）已打本地与远端 tag：`archive/pre-2026-12-08-improvements`（tag 对象 `f8eaf3d`）。
+- 回退命令：`git reset --hard archive/pre-2026-12-08-improvements`。该 tag 只指向旧提交，不携带本轮任何改动；远端也保留同一 tag。
+- 本轮改进提交 `e3a0393` 只含 45 个明确列出的文件；工作区原有的 6 个 staged 文件（`scripts/daily/{batch_cache,batches,compact,cost,ledger,main_prompt}.py`）与其它 155 处未提交改动保持原样，未被覆盖或卷入。
+
+### 6.2 日报 / 周报接线
+- 日报自动化 `f1fe582b…`、周报自动化 `7e015ff2…` 与 `docs/daily-report-guide.md` 同步加入显示名归一化口径：叙述不写裸 handle，混排别名只留 CJK 部分，转发句中的原作者写显示名；Gplus 的「不限条数」裁决未改，`GPLUS_HIGHLIGHTS_REPORT.md` 的精简方案仍待确认。
+- 实测：`python -m weekly.cli check` 与 `check-site` 均 OK（113 品牌中标题 / 178 游戏小标题 / 267 小条目 / 7 期 / 955 源键）；三期 `daily_v2.py check` 均退 0；全量测试 926 OK；严格源键 15705 keys / unresolved 0。
+
+### 6.3 GitHub 同步与本轮补修
+- `e3a0393` 已真实推送到 `main`，远端 HEAD 与本地一致；Actions run `47993303673` → **completed / success**。
+- 同步后发现 `scripts/deploy_status.py` 两个真实缺陷：短 SHA 直接传给 GitHub `head_sha` 过滤会查不到 run；urllib 不读 `DAILY_PROXY`，与脚本头部约定不一致。已修：本地 `git rev-parse` 解析完整 SHA、显式 ProxyHandler(7897) + 连接层失败退回直连（HTTPError 不重试），新增 3 项回归测试（现 6 项）。真实短 SHA 查询已返回 run `47993303673`。
+- 仍未验证：全量账号本机兜底、真实 dispatch、三轮独立上传 A–G 实验、真实模型重跑后的耗时收益。
