@@ -16,6 +16,8 @@ source: ai
 
 美少女游戏品牌 Key 的最新作《Summer Pockets》[^1]终于公布！预告网站从今天起上线。原案由麻枝准担纲，故事以离岛上的乡村小镇为舞台，编织出一个充满怀旧气息的夏天。编剧请来新岛夕与ハサマ，原画则由和泉つばす与永山ゆうのん担纲——为 Key 作品吹进新风的制作阵容同样引人注目。企划的来龙去脉、作品的概念是什么？起用这批制作人的决定因素又是什么？下面带来以兼任导演与编剧的魁为首，对编剧新岛夕与ハサマ的独家采访。此外还公开麻枝准、Na-Ga、和泉つばす、永山ゆうのん的独家留言！
 
+![《Summer Pockets》主视觉图](/images/blog/summer-pockets-2016-dengeki-interview/01.jpg)
+
 ## 原案是麻枝准！《Summer Pockets》的企划缘起
 
 ——继《Angel Beats! -1st beat-》[^2]之后，全价全新作终于发表了。企划大概什么时候开始启动的？
@@ -54,17 +56,25 @@ source: ai
 
 鸣濑白羽（なるせ しろは）
 
+![鸣濑白羽的角色草图](/images/blog/summer-pockets-2016-dengeki-interview/02.jpg)
+
 「追寻岛上传承的少女」
 
 空门苍（そらかど あお）
+
+![空门苍的角色草图](/images/blog/summer-pockets-2016-dengeki-interview/03.jpg)
 
 「寻找海盗船的大小姐」
 
 久岛鸥（くしま かもめ）
 
+![久岛鸥的角色草图](/images/blog/summer-pockets-2016-dengeki-interview/04.jpg)
+
 「寻找自我的学妹」
 
 紬 ヴェンダース（つむぎ う゛ぇんだーす）
+
+![紬 ヴェンダース的角色草图](/images/blog/summer-pockets-2016-dengeki-interview/05.jpg)
 
 ## 因缘促成的制作人选
 

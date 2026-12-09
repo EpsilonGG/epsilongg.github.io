@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-09T00:44:09.834Z",
+  "generatedAt": "2026-12-09T13:22:53.640Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -12281,6 +12281,66 @@
           "w": 1230,
           "src": "/images/blog/solutions-2-go-asia-seven-interviews/28-1230.webp",
           "bytes": 88534
+        }
+      ]
+    },
+    "/images/blog/summer-pockets-2016-dengeki-interview/01.jpg": {
+      "w": 500,
+      "h": 281,
+      "bytes": 63230,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/summer-pockets-2016-dengeki-interview/01-500.webp",
+          "bytes": 21716
+        }
+      ]
+    },
+    "/images/blog/summer-pockets-2016-dengeki-interview/02.jpg": {
+      "w": 300,
+      "h": 800,
+      "bytes": 43794,
+      "variants": [
+        {
+          "w": 300,
+          "src": "/images/blog/summer-pockets-2016-dengeki-interview/02-300.webp",
+          "bytes": 17600
+        }
+      ]
+    },
+    "/images/blog/summer-pockets-2016-dengeki-interview/03.jpg": {
+      "w": 300,
+      "h": 800,
+      "bytes": 50397,
+      "variants": [
+        {
+          "w": 300,
+          "src": "/images/blog/summer-pockets-2016-dengeki-interview/03-300.webp",
+          "bytes": 21532
+        }
+      ]
+    },
+    "/images/blog/summer-pockets-2016-dengeki-interview/04.jpg": {
+      "w": 300,
+      "h": 800,
+      "bytes": 42309,
+      "variants": [
+        {
+          "w": 300,
+          "src": "/images/blog/summer-pockets-2016-dengeki-interview/04-300.webp",
+          "bytes": 16636
+        }
+      ]
+    },
+    "/images/blog/summer-pockets-2016-dengeki-interview/05.jpg": {
+      "w": 300,
+      "h": 800,
+      "bytes": 45290,
+      "variants": [
+        {
+          "w": 300,
+          "src": "/images/blog/summer-pockets-2016-dengeki-interview/05-300.webp",
+          "bytes": 19166
         }
       ]
     },
