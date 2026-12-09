@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-07T08:19:46.995Z",
+  "generatedAt": "2026-12-09T00:44:09.834Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -11810,6 +11810,477 @@
           "w": 1000,
           "src": "/images/blog/soflen-30th-roundtable/13-1000.webp",
           "bytes": 52436
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/01.jpg": {
+      "w": 1400,
+      "h": 933,
+      "bytes": 235597,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/01-600.webp",
+          "bytes": 39022
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/01-960.webp",
+          "bytes": 79116
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/01-1400.webp",
+          "bytes": 141536
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/02.jpg": {
+      "w": 1400,
+      "h": 933,
+      "bytes": 184036,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/02-600.webp",
+          "bytes": 30170
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/02-960.webp",
+          "bytes": 59442
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/02-1400.webp",
+          "bytes": 101476
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/03.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 275175,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/03-600.webp",
+          "bytes": 46716
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/03-960.webp",
+          "bytes": 118918
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/03-1280.webp",
+          "bytes": 242288
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/04.jpg": {
+      "w": 1400,
+      "h": 933,
+      "bytes": 132528,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/04-600.webp",
+          "bytes": 18280
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/04-960.webp",
+          "bytes": 34626
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/04-1400.webp",
+          "bytes": 58510
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/05.jpg": {
+      "w": 1400,
+      "h": 933,
+      "bytes": 161902,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/05-600.webp",
+          "bytes": 24708
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/05-960.webp",
+          "bytes": 45288
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/05-1400.webp",
+          "bytes": 77044
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/06.jpg": {
+      "w": 1400,
+      "h": 934,
+      "bytes": 171980,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/06-600.webp",
+          "bytes": 24292
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/06-960.webp",
+          "bytes": 46254
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/06-1400.webp",
+          "bytes": 83182
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/07.jpg": {
+      "w": 1400,
+      "h": 933,
+      "bytes": 188930,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/07-600.webp",
+          "bytes": 26492
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/07-960.webp",
+          "bytes": 55186
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/07-1400.webp",
+          "bytes": 104018
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/08.jpg": {
+      "w": 480,
+      "h": 269,
+      "bytes": 38113,
+      "variants": [
+        {
+          "w": 480,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/08-480.webp",
+          "bytes": 27030
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/09.jpg": {
+      "w": 480,
+      "h": 270,
+      "bytes": 30825,
+      "variants": [
+        {
+          "w": 480,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/09-480.webp",
+          "bytes": 21420
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/10.jpg": {
+      "w": 480,
+      "h": 270,
+      "bytes": 36347,
+      "variants": [
+        {
+          "w": 480,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/10-480.webp",
+          "bytes": 26154
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/11.jpg": {
+      "w": 480,
+      "h": 360,
+      "bytes": 49881,
+      "variants": [
+        {
+          "w": 480,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/11-480.webp",
+          "bytes": 36408
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/12.jpg": {
+      "w": 1400,
+      "h": 931,
+      "bytes": 229776,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/12-600.webp",
+          "bytes": 36156
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/12-960.webp",
+          "bytes": 73964
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/12-1400.webp",
+          "bytes": 132256
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/13.jpg": {
+      "w": 512,
+      "h": 341,
+      "bytes": 30461,
+      "variants": [
+        {
+          "w": 512,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/13-512.webp",
+          "bytes": 17762
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/14.jpg": {
+      "w": 512,
+      "h": 341,
+      "bytes": 30525,
+      "variants": [
+        {
+          "w": 512,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/14-512.webp",
+          "bytes": 18652
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/15.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 248738,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/15-600.webp",
+          "bytes": 57900
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/15-960.webp",
+          "bytes": 110236
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/15-1280.webp",
+          "bytes": 166702
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/16.jpg": {
+      "w": 1391,
+      "h": 740,
+      "bytes": 84482,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/16-600.webp",
+          "bytes": 10946
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/16-960.webp",
+          "bytes": 19698
+        },
+        {
+          "w": 1391,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/16-1391.webp",
+          "bytes": 35342
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/17.jpg": {
+      "w": 670,
+      "h": 502,
+      "bytes": 73524,
+      "variants": [
+        {
+          "w": 670,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/17-670.webp",
+          "bytes": 50822
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/18.jpg": {
+      "w": 670,
+      "h": 376,
+      "bytes": 65254,
+      "variants": [
+        {
+          "w": 670,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/18-670.webp",
+          "bytes": 47748
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/19.jpg": {
+      "w": 670,
+      "h": 376,
+      "bytes": 77243,
+      "variants": [
+        {
+          "w": 670,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/19-670.webp",
+          "bytes": 60388
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/20.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 198243,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/20-600.webp",
+          "bytes": 39536
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/20-960.webp",
+          "bytes": 77740
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/20-1280.webp",
+          "bytes": 122164
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/21.jpg": {
+      "w": 767,
+      "h": 511,
+      "bytes": 69635,
+      "variants": [
+        {
+          "w": 767,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/21-767.webp",
+          "bytes": 48320
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/22.jpg": {
+      "w": 767,
+      "h": 511,
+      "bytes": 41612,
+      "variants": [
+        {
+          "w": 767,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/22-767.webp",
+          "bytes": 20504
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/23.jpg": {
+      "w": 767,
+      "h": 511,
+      "bytes": 56146,
+      "variants": [
+        {
+          "w": 767,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/23-767.webp",
+          "bytes": 33210
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/24.jpg": {
+      "w": 767,
+      "h": 511,
+      "bytes": 69209,
+      "variants": [
+        {
+          "w": 767,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/24-767.webp",
+          "bytes": 50590
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/25.jpg": {
+      "w": 1230,
+      "h": 923,
+      "bytes": 185427,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/25-600.webp",
+          "bytes": 39934
+        },
+        {
+          "w": 1230,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/25-1230.webp",
+          "bytes": 108612
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/26.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 177707,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/26-600.webp",
+          "bytes": 31876
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/26-960.webp",
+          "bytes": 67506
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/26-1280.webp",
+          "bytes": 107054
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/27.jpg": {
+      "w": 1230,
+      "h": 923,
+      "bytes": 145710,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/27-600.webp",
+          "bytes": 23414
+        },
+        {
+          "w": 1230,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/27-1230.webp",
+          "bytes": 68024
+        }
+      ]
+    },
+    "/images/blog/solutions-2-go-asia-seven-interviews/28.jpg": {
+      "w": 1230,
+      "h": 923,
+      "bytes": 167130,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/28-600.webp",
+          "bytes": 34896
+        },
+        {
+          "w": 1230,
+          "src": "/images/blog/solutions-2-go-asia-seven-interviews/28-1230.webp",
+          "bytes": 88534
         }
       ]
     },
