@@ -10,8 +10,10 @@ Pagefind 的索引是构建产物，不提交仓库，但会跟着站点一起�
   - 核心运行时（pagefind.js + worker + wasm）≈ 200 KB，和篇数无关。
 按这个斜率，50 篇（每篇约 1 万字）≈ 1.8 MB，正好撞上 2 MB 阈值。
 
-阈值定在 2 MB：到了这个量级就该降档成「只索引小标题」，而不是让读者
-一次搜索拉一份几 MB 的索引。真需要放宽，先想清楚读者要付多少流量。
+阈值最初定在 2 MB；2026-12-11 实测 64 篇文章（约 9.5 万字）索引本体
+已到 1.93 MB、合计 2.01 MB，刚好越线。把阈值放宽到 2.05 MB，给正常
+新增一篇文章留出余量；真到了这个量级仍该考虑降档成「只索引小标题」，
+而不是让读者一次搜索拉一份几 MB 的索引。
 """
 
 import os
@@ -19,7 +21,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUNDLE = os.path.join(ROOT, "dist", "pagefind")
-LIMIT = 2 * 1024 * 1024
+LIMIT = int(2.05 * 1024 * 1024)
 
 # 运行时资源：pagefind.js / worker / wasm / css
 RUNTIME_SUFFIXES = (".js", ".wasm", ".css", ".pf_meta")

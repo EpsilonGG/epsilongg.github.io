@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-09T14:23:37.919Z",
+  "generatedAt": "2026-12-10T16:36:05.113Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -19517,6 +19517,129 @@
           "w": 1400,
           "src": "/images/blog/tsui-no-stella-interview/10-1400.webp",
           "bytes": 98904
+        }
+      ]
+    },
+    "/images/blog/wacom-almic-interview/01.jpg": {
+      "w": 600,
+      "h": 848,
+      "bytes": 109277,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/wacom-almic-interview/01-600.webp",
+          "bytes": 89278
+        }
+      ]
+    },
+    "/images/blog/wacom-almic-interview/02.jpg": {
+      "w": 300,
+      "h": 200,
+      "bytes": 9829,
+      "variants": [
+        {
+          "w": 300,
+          "src": "/images/blog/wacom-almic-interview/02-300.webp",
+          "bytes": 6914
+        }
+      ]
+    },
+    "/images/blog/wacom-almic-interview/03.jpg": {
+      "w": 600,
+      "h": 849,
+      "bytes": 140058,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/wacom-almic-interview/03-600.webp",
+          "bytes": 125322
+        }
+      ]
+    },
+    "/images/blog/wacom-almic-interview/04.jpg": {
+      "w": 600,
+      "h": 847,
+      "bytes": 46883,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/wacom-almic-interview/04-600.webp",
+          "bytes": 36312
+        }
+      ]
+    },
+    "/images/blog/wacom-almic-interview/05.jpg": {
+      "w": 300,
+      "h": 211,
+      "bytes": 10745,
+      "variants": [
+        {
+          "w": 300,
+          "src": "/images/blog/wacom-almic-interview/05-300.webp",
+          "bytes": 8586
+        }
+      ]
+    },
+    "/images/blog/wacom-almic-interview/06.jpg": {
+      "w": 800,
+      "h": 535,
+      "bytes": 68039,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/wacom-almic-interview/06-600.webp",
+          "bytes": 34120
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/wacom-almic-interview/06-800.webp",
+          "bytes": 53086
+        }
+      ]
+    },
+    "/images/blog/wacom-almic-interview/07.jpg": {
+      "w": 800,
+      "h": 566,
+      "bytes": 99071,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/wacom-almic-interview/07-600.webp",
+          "bytes": 54444
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/wacom-almic-interview/07-800.webp",
+          "bytes": 82488
+        }
+      ]
+    },
+    "/images/blog/wacom-almic-interview/08.jpg": {
+      "w": 800,
+      "h": 677,
+      "bytes": 92009,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/wacom-almic-interview/08-600.webp",
+          "bytes": 48022
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/wacom-almic-interview/08-800.webp",
+          "bytes": 69692
+        }
+      ]
+    },
+    "/images/blog/wacom-almic-interview/09.jpg": {
+      "w": 350,
+      "h": 350,
+      "bytes": 37458,
+      "variants": [
+        {
+          "w": 350,
+          "src": "/images/blog/wacom-almic-interview/09-350.webp",
+          "bytes": 34858
         }
       ]
     },
