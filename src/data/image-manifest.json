@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-11T10:06:14.872Z",
+  "generatedAt": "2026-12-11T11:39:44.116Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -16224,6 +16224,268 @@
           "w": 1374,
           "src": "/images/blog/ichinose-rito-asmr-book-contributions/09-1374.webp",
           "bytes": 171364
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/01.jpg": {
+      "w": 500,
+      "h": 705,
+      "bytes": 131606,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/01-500.webp",
+          "bytes": 100988
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/02.jpg": {
+      "w": 706,
+      "h": 1000,
+      "bytes": 92987,
+      "variants": [
+        {
+          "w": 706,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/02-706.webp",
+          "bytes": 50256
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/03.jpg": {
+      "w": 352,
+      "h": 500,
+      "bytes": 64821,
+      "variants": [
+        {
+          "w": 352,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/03-352.webp",
+          "bytes": 44866
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/04.jpg": {
+      "w": 2048,
+      "h": 1366,
+      "bytes": 333077,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/04-600.webp",
+          "bytes": 37684
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/04-960.webp",
+          "bytes": 75338
+        },
+        {
+          "w": 2048,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/04-2048.webp",
+          "bytes": 192108
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/05.jpg": {
+      "w": 1000,
+      "h": 563,
+      "bytes": 68237,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/05-600.webp",
+          "bytes": 19188
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/05-1000.webp",
+          "bytes": 42428
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/06.jpg": {
+      "w": 1000,
+      "h": 563,
+      "bytes": 54185,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/06-600.webp",
+          "bytes": 13526
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/06-1000.webp",
+          "bytes": 30876
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/07.jpg": {
+      "w": 919,
+      "h": 611,
+      "bytes": 76271,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/07-600.webp",
+          "bytes": 24876
+        },
+        {
+          "w": 919,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/07-919.webp",
+          "bytes": 44264
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/08.jpg": {
+      "w": 1000,
+      "h": 794,
+      "bytes": 93689,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/08-600.webp",
+          "bytes": 28692
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/08-1000.webp",
+          "bytes": 57506
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/09.jpg": {
+      "w": 1000,
+      "h": 563,
+      "bytes": 134856,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/09-600.webp",
+          "bytes": 40774
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/09-1000.webp",
+          "bytes": 93066
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/10.jpg": {
+      "w": 1000,
+      "h": 631,
+      "bytes": 132445,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/10-600.webp",
+          "bytes": 40180
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/10-1000.webp",
+          "bytes": 84786
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/11.jpg": {
+      "w": 1000,
+      "h": 595,
+      "bytes": 78120,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/11-600.webp",
+          "bytes": 22176
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/11-1000.webp",
+          "bytes": 47954
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/12.jpg": {
+      "w": 1000,
+      "h": 678,
+      "bytes": 79841,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/12-600.webp",
+          "bytes": 22960
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/12-1000.webp",
+          "bytes": 44626
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/13.jpg": {
+      "w": 1000,
+      "h": 644,
+      "bytes": 61749,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/13-600.webp",
+          "bytes": 16978
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/13-1000.webp",
+          "bytes": 32250
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/14.jpg": {
+      "w": 1000,
+      "h": 847,
+      "bytes": 111252,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/14-600.webp",
+          "bytes": 29726
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/14-1000.webp",
+          "bytes": 58018
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/15.jpg": {
+      "w": 1000,
+      "h": 644,
+      "bytes": 70068,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/15-600.webp",
+          "bytes": 21122
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/15-1000.webp",
+          "bytes": 36938
+        }
+      ]
+    },
+    "/images/blog/kaiyou-bilibili-interviews-series/16.jpg": {
+      "w": 1000,
+      "h": 652,
+      "bytes": 71906,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/16-600.webp",
+          "bytes": 21846
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-bilibili-interviews-series/16-1000.webp",
+          "bytes": 37668
         }
       ]
     },
