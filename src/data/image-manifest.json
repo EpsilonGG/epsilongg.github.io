@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-11T14:46:55.027Z",
+  "generatedAt": "2026-12-11T15:10:20.217Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -17634,6 +17634,45 @@
           "w": 1000,
           "src": "/images/blog/kaiyou-aogiri-koukou/02-1000.webp",
           "bytes": 36808
+        }
+      ]
+    },
+    "/images/blog/kaiyou-aogiri-koukou/03.jpg": {
+      "w": 1056,
+      "h": 594,
+      "bytes": 138519,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-aogiri-koukou/03-600.webp",
+          "bytes": 36774
+        },
+        {
+          "w": 1056,
+          "src": "/images/blog/kaiyou-aogiri-koukou/03-1056.webp",
+          "bytes": 90560
+        }
+      ]
+    },
+    "/images/blog/kaiyou-aogiri-koukou/04.jpg": {
+      "w": 2167,
+      "h": 1500,
+      "bytes": 357359,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-aogiri-koukou/04-600.webp",
+          "bytes": 40408
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-aogiri-koukou/04-960.webp",
+          "bytes": 78494
+        },
+        {
+          "w": 2167,
+          "src": "/images/blog/kaiyou-aogiri-koukou/04-2167.webp",
+          "bytes": 246444
         }
       ]
     },
