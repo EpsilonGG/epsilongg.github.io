@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-11T13:11:21.436Z",
+  "generatedAt": "2026-12-11T14:46:55.027Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -17608,6 +17608,168 @@
         }
       ]
     },
+    "/images/blog/kaiyou-aogiri-koukou/01.jpg": {
+      "w": 700,
+      "h": 990,
+      "bytes": 63753,
+      "variants": [
+        {
+          "w": 700,
+          "src": "/images/blog/kaiyou-aogiri-koukou/01-700.webp",
+          "bytes": 33748
+        }
+      ]
+    },
+    "/images/blog/kaiyou-aogiri-koukou/02.jpg": {
+      "w": 1000,
+      "h": 706,
+      "bytes": 80057,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-aogiri-koukou/02-600.webp",
+          "bytes": 20244
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-aogiri-koukou/02-1000.webp",
+          "bytes": 36808
+        }
+      ]
+    },
+    "/images/blog/kaiyou-avtuber-sensitive/01.jpg": {
+      "w": 1104,
+      "h": 552,
+      "bytes": 78686,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-avtuber-sensitive/01-600.webp",
+          "bytes": 19282
+        },
+        {
+          "w": 1104,
+          "src": "/images/blog/kaiyou-avtuber-sensitive/01-1104.webp",
+          "bytes": 41150
+        }
+      ]
+    },
+    "/images/blog/kaiyou-avtuber-sensitive/02.jpg": {
+      "w": 1104,
+      "h": 624,
+      "bytes": 78042,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-avtuber-sensitive/02-600.webp",
+          "bytes": 16688
+        },
+        {
+          "w": 1104,
+          "src": "/images/blog/kaiyou-avtuber-sensitive/02-1104.webp",
+          "bytes": 38020
+        }
+      ]
+    },
+    "/images/blog/kaiyou-avtuber-sensitive/03.jpg": {
+      "w": 1200,
+      "h": 675,
+      "bytes": 164358,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-avtuber-sensitive/03-600.webp",
+          "bytes": 34094
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-avtuber-sensitive/03-1200.webp",
+          "bytes": 97770
+        }
+      ]
+    },
+    "/images/blog/kaiyou-avtuber-sensitive/04.jpg": {
+      "w": 700,
+      "h": 1083,
+      "bytes": 140621,
+      "variants": [
+        {
+          "w": 700,
+          "src": "/images/blog/kaiyou-avtuber-sensitive/04-700.webp",
+          "bytes": 90948
+        }
+      ]
+    },
+    "/images/blog/kaiyou-avtuber-sensitive/05.jpg": {
+      "w": 620,
+      "h": 390,
+      "bytes": 47953,
+      "variants": [
+        {
+          "w": 620,
+          "src": "/images/blog/kaiyou-avtuber-sensitive/05-620.webp",
+          "bytes": 29178
+        }
+      ]
+    },
+    "/images/blog/kaiyou-avtuber-sensitive/06.jpg": {
+      "w": 440,
+      "h": 646,
+      "bytes": 87248,
+      "variants": [
+        {
+          "w": 440,
+          "src": "/images/blog/kaiyou-avtuber-sensitive/06-440.webp",
+          "bytes": 69448
+        }
+      ]
+    },
+    "/images/blog/kaiyou-avtuber-sensitive/07.jpg": {
+      "w": 1000,
+      "h": 708,
+      "bytes": 287801,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-avtuber-sensitive/07-600.webp",
+          "bytes": 72964
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-avtuber-sensitive/07-1000.webp",
+          "bytes": 189266
+        }
+      ]
+    },
+    "/images/blog/kaiyou-avtuber-sensitive/08.jpg": {
+      "w": 560,
+      "h": 420,
+      "bytes": 65568,
+      "variants": [
+        {
+          "w": 560,
+          "src": "/images/blog/kaiyou-avtuber-sensitive/08-560.webp",
+          "bytes": 41886
+        }
+      ]
+    },
+    "/images/blog/kaiyou-avtuber-sensitive/09.jpg": {
+      "w": 1200,
+      "h": 673,
+      "bytes": 147129,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-avtuber-sensitive/09-600.webp",
+          "bytes": 34248
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-avtuber-sensitive/09-1200.webp",
+          "bytes": 77754
+        }
+      ]
+    },
     "/images/blog/kaiyou-bilibili-interviews-series/01.jpg": {
       "w": 500,
       "h": 705,
@@ -17867,6 +18029,232 @@
           "w": 1000,
           "src": "/images/blog/kaiyou-bilibili-interviews-series/16-1000.webp",
           "bytes": 37668
+        }
+      ]
+    },
+    "/images/blog/kaiyou-kio-naochi-interview/01.jpg": {
+      "w": 620,
+      "h": 521,
+      "bytes": 126759,
+      "variants": [
+        {
+          "w": 620,
+          "src": "/images/blog/kaiyou-kio-naochi-interview/01-620.webp",
+          "bytes": 93948
+        }
+      ]
+    },
+    "/images/blog/kaiyou-kio-naochi-interview/02.jpg": {
+      "w": 1920,
+      "h": 1372,
+      "bytes": 263722,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-kio-naochi-interview/02-600.webp",
+          "bytes": 29700
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-kio-naochi-interview/02-960.webp",
+          "bytes": 62610
+        },
+        {
+          "w": 1920,
+          "src": "/images/blog/kaiyou-kio-naochi-interview/02-1920.webp",
+          "bytes": 136638
+        }
+      ]
+    },
+    "/images/blog/kaiyou-kio-naochi-interview/03.jpg": {
+      "w": 1800,
+      "h": 848,
+      "bytes": 430367,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-kio-naochi-interview/03-600.webp",
+          "bytes": 53466
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-kio-naochi-interview/03-960.webp",
+          "bytes": 110364
+        },
+        {
+          "w": 1800,
+          "src": "/images/blog/kaiyou-kio-naochi-interview/03-1800.webp",
+          "bytes": 275832
+        }
+      ]
+    },
+    "/images/blog/kaiyou-saitou-naoki-interview/01.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 160027,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/01-600.webp",
+          "bytes": 26838
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/01-1200.webp",
+          "bytes": 89498
+        }
+      ]
+    },
+    "/images/blog/kaiyou-saitou-naoki-interview/02.jpg": {
+      "w": 1200,
+      "h": 1630,
+      "bytes": 350741,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/02-600.webp",
+          "bytes": 78730
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/02-1200.webp",
+          "bytes": 199122
+        }
+      ]
+    },
+    "/images/blog/kaiyou-saitou-naoki-interview/03.jpg": {
+      "w": 1200,
+      "h": 573,
+      "bytes": 89532,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/03-600.webp",
+          "bytes": 16080
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/03-1200.webp",
+          "bytes": 35054
+        }
+      ]
+    },
+    "/images/blog/kaiyou-saitou-naoki-interview/04.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 116927,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/04-600.webp",
+          "bytes": 14510
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/04-1200.webp",
+          "bytes": 53068
+        }
+      ]
+    },
+    "/images/blog/kaiyou-saitou-naoki-interview/05.jpg": {
+      "w": 1800,
+      "h": 1800,
+      "bytes": 522670,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/05-600.webp",
+          "bytes": 60302
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/05-960.webp",
+          "bytes": 108952
+        },
+        {
+          "w": 1800,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/05-1800.webp",
+          "bytes": 234854
+        }
+      ]
+    },
+    "/images/blog/kaiyou-saitou-naoki-interview/06.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 153011,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/06-600.webp",
+          "bytes": 24774
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/06-1200.webp",
+          "bytes": 84392
+        }
+      ]
+    },
+    "/images/blog/kaiyou-saitou-naoki-interview/07.jpg": {
+      "w": 1200,
+      "h": 1200,
+      "bytes": 288646,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/07-600.webp",
+          "bytes": 60968
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/07-1200.webp",
+          "bytes": 149516
+        }
+      ]
+    },
+    "/images/blog/kaiyou-saitou-naoki-interview/08.jpg": {
+      "w": 1200,
+      "h": 1630,
+      "bytes": 364648,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/08-600.webp",
+          "bytes": 78442
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/08-1200.webp",
+          "bytes": 199652
+        }
+      ]
+    },
+    "/images/blog/kaiyou-saitou-naoki-interview/09.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 146409,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/09-600.webp",
+          "bytes": 24082
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-saitou-naoki-interview/09-1200.webp",
+          "bytes": 74966
+        }
+      ]
+    },
+    "/images/blog/kaiyou-shigureui-interview/01.jpg": {
+      "w": 660,
+      "h": 934,
+      "bytes": 103227,
+      "variants": [
+        {
+          "w": 660,
+          "src": "/images/blog/kaiyou-shigureui-interview/01-660.webp",
+          "bytes": 56344
         }
       ]
     },
@@ -18492,6 +18880,349 @@
         }
       ]
     },
+    "/images/blog/kaiyou-translation-interviews/01.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 173401,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/01-600.webp",
+          "bytes": 35842
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-translation-interviews/01-960.webp",
+          "bytes": 62420
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/kaiyou-translation-interviews/01-1280.webp",
+          "bytes": 86676
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/02.jpg": {
+      "w": 1206,
+      "h": 1506,
+      "bytes": 174290,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/02-600.webp",
+          "bytes": 30636
+        },
+        {
+          "w": 1206,
+          "src": "/images/blog/kaiyou-translation-interviews/02-1206.webp",
+          "bytes": 76560
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/03.jpg": {
+      "w": 2160,
+      "h": 2160,
+      "bytes": 1179842,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/03-600.webp",
+          "bytes": 73722
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-translation-interviews/03-960.webp",
+          "bytes": 156984
+        },
+        {
+          "w": 2160,
+          "src": "/images/blog/kaiyou-translation-interviews/03-2160.webp",
+          "bytes": 678076
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/04.jpg": {
+      "w": 1920,
+      "h": 884,
+      "bytes": 291714,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/04-600.webp",
+          "bytes": 30824
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-translation-interviews/04-960.webp",
+          "bytes": 55480
+        },
+        {
+          "w": 1920,
+          "src": "/images/blog/kaiyou-translation-interviews/04-1920.webp",
+          "bytes": 127614
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/05.jpg": {
+      "w": 1920,
+      "h": 884,
+      "bytes": 182756,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/05-600.webp",
+          "bytes": 20144
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-translation-interviews/05-960.webp",
+          "bytes": 34524
+        },
+        {
+          "w": 1920,
+          "src": "/images/blog/kaiyou-translation-interviews/05-1920.webp",
+          "bytes": 77580
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/06.jpg": {
+      "w": 1206,
+      "h": 1761,
+      "bytes": 220019,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/06-600.webp",
+          "bytes": 27028
+        },
+        {
+          "w": 1206,
+          "src": "/images/blog/kaiyou-translation-interviews/06-1206.webp",
+          "bytes": 71152
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/07.jpg": {
+      "w": 2048,
+      "h": 1536,
+      "bytes": 694086,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/07-600.webp",
+          "bytes": 52290
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-translation-interviews/07-960.webp",
+          "bytes": 119858
+        },
+        {
+          "w": 2048,
+          "src": "/images/blog/kaiyou-translation-interviews/07-2048.webp",
+          "bytes": 538606
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/08.jpg": {
+      "w": 2731,
+      "h": 4095,
+      "bytes": 1608912,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/08-600.webp",
+          "bytes": 64192
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-translation-interviews/08-960.webp",
+          "bytes": 119464
+        },
+        {
+          "w": 2731,
+          "src": "/images/blog/kaiyou-translation-interviews/08-2731.webp",
+          "bytes": 531616
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/09.jpg": {
+      "w": 314,
+      "h": 534,
+      "bytes": 31022,
+      "variants": [
+        {
+          "w": 314,
+          "src": "/images/blog/kaiyou-translation-interviews/09-314.webp",
+          "bytes": 18768
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/10.jpg": {
+      "w": 400,
+      "h": 534,
+      "bytes": 50772,
+      "variants": [
+        {
+          "w": 400,
+          "src": "/images/blog/kaiyou-translation-interviews/10-400.webp",
+          "bytes": 32756
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/11.jpg": {
+      "w": 1000,
+      "h": 666,
+      "bytes": 92383,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/11-600.webp",
+          "bytes": 19922
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-translation-interviews/11-1000.webp",
+          "bytes": 44684
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/12.jpg": {
+      "w": 1000,
+      "h": 666,
+      "bytes": 90752,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/12-600.webp",
+          "bytes": 17904
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-translation-interviews/12-1000.webp",
+          "bytes": 45858
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/13.jpg": {
+      "w": 1000,
+      "h": 666,
+      "bytes": 75343,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/13-600.webp",
+          "bytes": 15030
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-translation-interviews/13-1000.webp",
+          "bytes": 37448
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/14.jpg": {
+      "w": 1000,
+      "h": 597,
+      "bytes": 106257,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/14-600.webp",
+          "bytes": 22096
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-translation-interviews/14-1000.webp",
+          "bytes": 58020
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/15.jpg": {
+      "w": 1000,
+      "h": 666,
+      "bytes": 70611,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/15-600.webp",
+          "bytes": 13438
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-translation-interviews/15-1000.webp",
+          "bytes": 32752
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/16.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 86671,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/16-600.webp",
+          "bytes": 18552
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-translation-interviews/16-1000.webp",
+          "bytes": 43154
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/17.jpg": {
+      "w": 1024,
+      "h": 768,
+      "bytes": 93131,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/17-600.webp",
+          "bytes": 26960
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/kaiyou-translation-interviews/17-1024.webp",
+          "bytes": 52580
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/18.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 91026,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/18-600.webp",
+          "bytes": 17156
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-translation-interviews/18-1000.webp",
+          "bytes": 43272
+        }
+      ]
+    },
+    "/images/blog/kaiyou-translation-interviews/19.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 114436,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-translation-interviews/19-600.webp",
+          "bytes": 19820
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-translation-interviews/19-1000.webp",
+          "bytes": 45268
+        }
+      ]
+    },
     "/images/blog/kaiyou-yuuki-sakuna-interview/01.jpg": {
       "w": 1536,
       "h": 864,
@@ -18562,6 +19293,86 @@
           "w": 1200,
           "src": "/images/blog/kaiyou-yuuki-sakuna-interview/04-1200.webp",
           "bytes": 31564
+        }
+      ]
+    },
+    "/images/blog/kaiyou-yuzuriwa-honami/01.jpg": {
+      "w": 1200,
+      "h": 675,
+      "bytes": 73477,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-yuzuriwa-honami/01-600.webp",
+          "bytes": 14218
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-yuzuriwa-honami/01-1200.webp",
+          "bytes": 39092
+        }
+      ]
+    },
+    "/images/blog/kaiyou-yuzuriwa-honami/02.jpg": {
+      "w": 1200,
+      "h": 960,
+      "bytes": 91228,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-yuzuriwa-honami/02-600.webp",
+          "bytes": 17130
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-yuzuriwa-honami/02-1200.webp",
+          "bytes": 46566
+        }
+      ]
+    },
+    "/images/blog/kaiyou-yuzuriwa-honami/03.jpg": {
+      "w": 1200,
+      "h": 675,
+      "bytes": 71216,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-yuzuriwa-honami/03-600.webp",
+          "bytes": 13906
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-yuzuriwa-honami/03-1200.webp",
+          "bytes": 37402
+        }
+      ]
+    },
+    "/images/blog/kaiyou-yuzuriwa-honami/04.jpg": {
+      "w": 333,
+      "h": 534,
+      "bytes": 16103,
+      "variants": [
+        {
+          "w": 333,
+          "src": "/images/blog/kaiyou-yuzuriwa-honami/04-333.webp",
+          "bytes": 8326
+        }
+      ]
+    },
+    "/images/blog/kaiyou-yuzuriwa-honami/05.jpg": {
+      "w": 1200,
+      "h": 675,
+      "bytes": 80193,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-yuzuriwa-honami/05-600.webp",
+          "bytes": 15632
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-yuzuriwa-honami/05-1200.webp",
+          "bytes": 42632
         }
       ]
     },
