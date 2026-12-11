@@ -1,0 +1,469 @@
+{
+  "schema_version": 1,
+  "issue": {
+    "id": "261211-g",
+    "published_at": "2026-12-12T01:41:57.091293+09:00",
+    "window": {
+      "start": "2026-12-11T00:00:00+09:00",
+      "end": "2026-12-12T00:00:00+09:00"
+    },
+    "status": "confirmed",
+    "confirmed_at": "2026-12-11T16:52:05+00:00"
+  },
+  "counts": {
+    "items": 53,
+    "accounts": 27,
+    "late": 20,
+    "skipped_duplicate": 0
+  },
+  "description": "TGA2026揭晓年度游戏并公布多款新作，√ZOMBILiCA宣布停制，国内快闪、众筹与发售情报密集。",
+  "highlights": [
+    {
+      "subject": "The Game Awards 2026",
+      "text": "年度游戏大奖揭晓，《GTA6》夺冠；颁奖礼同场公布多款新作情报，成为当日行业关注焦点。",
+      "rank": "headline",
+      "sources": [
+        "bilibili:1280461537771782169",
+        "bilibili:1280528410410483721"
+      ]
+    },
+    {
+      "subject": "√ZOMBILiCA",
+      "text": "Black Cyc旗下品牌宣布12月底停止制作新作，转为继续支持既有作品，fanbook成为最终发行物。",
+      "rank": "major",
+      "sources": [
+        "x:2131073648845095178"
+      ]
+    },
+    {
+      "subject": "Ori",
+      "text": "euphoria与Maggot baits监督时隔8年推出首部VN，定档3月26日，2021年公布后曾因健康无限期延期。",
+      "rank": "major",
+      "sources": [
+        "x:2131096335386357834"
+      ]
+    },
+    {
+      "subject": "ErogameScape",
+      "text": "日本最大VN数据库遭DDoS攻击后启用Cloudflare防护并迁移新域名，旧域名继续跳转，部分用户需VPN访问。",
+      "rank": "major",
+      "sources": [
+        "x:2131089952092090611"
+      ]
+    },
+    {
+      "subject": "Road 96",
+      "text": "人气独立游戏确定改编长篇动画电影，原作开发者Yoan Fanise执导，聚焦大选前四天的搭车旅程。",
+      "rank": "major",
+      "sources": [
+        "x:2131056390693359892"
+      ]
+    },
+    {
+      "subject": "FORTUNE×WORLD～僕らがゲームを作る理由～",
+      "text": "GLOVETY公布该作将推出第5、6章续篇并有新角色，线下活动定在2027年初夏，顺利还有下一部新作。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1280489661202956292"
+      ]
+    },
+    {
+      "subject": "Comic Market 109「Muv-Luv系列」展位",
+      "text": "Comic Market 109专题网站更新并开启周边线上预售，吉宗钢纪签名会确定举办，光线级人偶也将登场。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1280506705788010496"
+      ]
+    },
+    {
+      "subject": "红楼梦：林黛玉与北静王",
+      "text": "宣布12月17日在Steam与Yoroll同步上线，并公开上海线下快闪的正版授权周边情报。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1280541514326343701"
+      ]
+    },
+    {
+      "subject": "缘起甜韵趣恋丛生！",
+      "text": "SMEE品牌15周年、累计销量破15万纪念作的官方周边众筹开启，4款单品7档套餐最低30元。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1280259317771010069"
+      ]
+    },
+    {
+      "subject": "天津罪 × 青鸟",
+      "text": "Purple Software与肉包文化联动快闪公开新绘插画与限定周边品书，2027年1月在上海举办。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1280502627685105682"
+      ]
+    },
+    {
+      "subject": "铁堡的灰烬之花",
+      "text": "VISUAL ARTS Scripts第二部视觉小说新作公开角色介绍PV，会泽纱弥出演，12月18日发售。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1280492349843046409"
+      ]
+    },
+    {
+      "subject": "深矿防线",
+      "text": "生存策略肉鸽1.0正式发布，新增战役模式、梦魇挑战、新英雄与重做天赋系统，并开启Steam折扣。",
+      "rank": "minor",
+      "sources": [
+        "bilibili:1280390752362299480"
+      ]
+    },
+    {
+      "subject": "CLANNAD 16bit Arrangements / Echo",
+      "text": "《CLANNAD》16bit改编专辑与《anemoi》角色歌专辑同在次日上午9时开订，分别含税3300与4400日元。",
+      "rank": "minor",
+      "sources": [
+        "bilibili:1280538842861928450",
+        "bilibili:1280554231719264261"
+      ]
+    }
+  ],
+  "insights": [],
+  "interactions": [
+    {
+      "text": "【窗社入驻B站与粉丝互动】窗社官方宣布入驻B站并抽选5名评论粉丝赠送《常轨脱离Creative》礼物，两个B站账号先后转发扩散。（值得关注：厂商入驻国内平台并直接设抽奖，是触达中文玩家的新渠道动作，两账号跟进显示传播意图。）",
+      "sources": [
+        "bilibili:1280472919409950760",
+        "bilibili:1280489515173019650"
+      ]
+    },
+    {
+      "text": "【Gary M年度Galgame大选投票议题】两个B站账号同日发起Gary M年度Galgame大选话题，讨论年度游戏归属，形成社区层面的年度评选讨论。（值得关注：反映玩家社区对年度作品的集中讨论，是观察当年Galgame口碑走向的窗口。）",
+      "sources": [
+        "bilibili:1280553205258780713",
+        "bilibili:1280553205258780832"
+      ]
+    }
+  ],
+  "works": [
+    "《CLANNAD 16bit Arrangements》公布新作：《CLANNAD》16bit曲风改编专辑开订，含税3300日元。",
+    "《Echo》公布新作：《anemoi》角色歌专辑开订，含税4400日元。",
+    "《Ori》公布新作：euphoria与Maggot baits监督时隔8年的首部VN，曾无限期延期。",
+    "《Road 96》公布新作：人气独立游戏改编长篇动画电影，原作开发者执导。",
+    "《丧尸围城 Wreckoning》公布新作：TGA 2026颁奖礼公布的新作情报。",
+    "《深渊传奇 重响》公布新作：TGA 2026颁奖礼公布的新作情报。",
+    "《生化奇兵 Memento Mori》公布新作：TGA 2026颁奖礼公布的新作情报。",
+    "《生化奇兵（完全重制）》公布新作：TGA 2026颁奖礼公布的重制新作情报。",
+    "《装甲核心 PRISONER’S VIGIL》公布新作：TGA 2026颁奖礼公布的新作情报。",
+    "《逆转裁判：新篇章》公布新作：TGA 2026颁奖礼公布的新作情报。",
+    "《铁堡的灰烬之花》公布新作：VAScripts第二部视觉小说新作公开角色介绍PV。",
+    "《深矿防线》正式发售/配信：生存策略肉鸽1.0发布，新增战役模式、梦魇挑战、新英雄。",
+    "《红楼梦：林黛玉与北静王》正式发售/配信：将于Steam与Yoroll同步上线，上海快闪周边情报公开。",
+    "《纸牌塔》正式发售/配信：一人开发四年半的作品已上架Steam。",
+    "《缘起甜韵趣恋丛生！》新进展：品牌15周年、累计销量破15万纪念作，B站周边众筹开启。",
+    "《FORTUNE×WORLD～僕らがゲームを作る理由～》新进展：公布续篇第5、6章并有新角色，线下活动定于2027年初夏。",
+    "《GTA6》新进展：获The Game Awards 2026年度游戏大奖。",
+    "《Muv-Luv》新进展：Comic Market 109展位专题网站更新、周边预售开启，签名会确定。",
+    "《√ZOMBILiCA》新进展：Black Cyc旗下品牌12月底停止制作新作，转为支持既有作品。",
+    "《マブラヴ：ディメンションズ》新进展：WEB小说第三章「3-16.黄昏世界　浮上」公开。",
+    "《天津罪》新进展：与《青鸟》联动快闪公开新绘插画与限定周边，上海举办。",
+    "《青鸟》新进展：与《天津罪》联动快闪公开新绘插画与限定周边。",
+    "《魔法少女的魔女审判》新进展：公布MV企划KOKORO NO CRY Episode Ex，角色与曲名待公开。",
+    "《常轨脱离Creative》既有作品再宣传：窗社入驻B站，抽选评论粉丝赠送该作精美礼物。"
+  ],
+  "categories": [],
+  "accounts": [
+    "Miel37319007",
+    "HOOKSOFT",
+    "sprite_fairys",
+    "Muvluv_Official",
+    "Overflow_staff",
+    "seiya_saiga",
+    "youtan0309",
+    "4GamerNews",
+    "erogeAreAlive",
+    "Nooksite",
+    "bili_3632310624717268",
+    "bili_1167135969",
+    "bili_3546777970018899",
+    "bili_298686071",
+    "bili_3546874040551694",
+    "bili_3546948824992722",
+    "bili_3546900143802616",
+    "bili_3546711607741131",
+    "bili_383969286",
+    "bili_3546560407275783",
+    "bili_3546727040682166",
+    "bili_41883712",
+    "bili_3493262406977667",
+    "bili_2072586344",
+    "bili_39471072",
+    "bili_3546814221388175",
+    "bili_3691008573311600"
+  ],
+  "people": [
+    {
+      "handle": "HOOKSOFT",
+      "category": "",
+      "summary": "HOOKSOFT转发了小鳥遊らら的消息，内容是其实况直播《ラブピカルポッピー!》并感谢观众、称希未的可爱桥段与吃饭场景很治愈。",
+      "via": [],
+      "sources": [
+        "x:2131049539587194988"
+      ]
+    },
+    {
+      "handle": "sprite_fairys",
+      "category": "",
+      "summary": "sprite 宣布截止并致谢。",
+      "via": [],
+      "sources": [
+        "x:2131042058429419594"
+      ]
+    },
+    {
+      "handle": "Muvluv_Official",
+      "category": "",
+      "summary": "aNTIQ 公开WEB小说《マブラヴ》第三章「3-16.黄昏世界　浮上」，讲述横滨基地防卫战与伊隅、速瀬的对话。",
+      "via": [],
+      "sources": [
+        "x:2131042514346086704"
+      ]
+    },
+    {
+      "handle": "Overflow_staff",
+      "category": "",
+      "summary": "① オーバーフロー转发了原作者的消息，内容是Comic Market新刊将首次公开桂姉妹未发表及雪藏作品与概念阶段印象板草稿；② オーバーフロー转发了原作者的消息，内容是希望Days系列特集插画本也能开通网购；③ オーバーフロー转发了原作者的消息，内容是很期待Days系列特集插画本，可惜已有安排，希望有通贩。",
+      "via": [],
+      "sources": [
+        "x:2131042753404641640",
+        "x:2131064384227336385",
+        "x:2131066488719290738"
+      ]
+    },
+    {
+      "handle": "seiya_saiga",
+      "category": "",
+      "summary": "誠也の部屋 发布《同僚の秘密がヤバい ～あまりに深すぎた性癖沼～ 攻略》相关链接。",
+      "via": [],
+      "sources": [
+        "x:2131068990726484243"
+      ]
+    },
+    {
+      "handle": "youtan0309",
+      "category": "",
+      "summary": "① ユウ 回顾33年前的12月11日是ALICESOFT《Rance IV 教団の遺産》发售日，为アリス首款HDD专用游戏， volumes与画质大幅提升，魔想志津香、かなみ由此走红；② ユウ 回顾17年前今日是eufonie《ひだまりバスケット》发售日，讲述留学归来的妹妹（CV佐本二厘）突然告白的寮生活学园ADV；③ ユウ 回顾16年前今日是PULLTOP《しろくまベルスターズ♪》发售日，称藤原々々等四位创作的圣诞老人故事温暖可爱，Winter Bells合唱版必听；④ ユウ 回顾17年前今日是Innocent Grey《クロウカシス 七憑キノ贄》发售日，为成立5周年纪念作、暴风雪孤岛洋馆的封闭空间ADV，杉菜水姫作画。",
+      "via": [],
+      "sources": [
+        "x:2131041245598294422",
+        "x:2131042504040411146",
+        "x:2131043761891246209",
+        "x:2131045020144742499"
+      ]
+    },
+    {
+      "handle": "4GamerNews",
+      "category": "",
+      "summary": "4Gamer 报道人气独立游戏《Road 96》将改编长篇动画电影，由原作开发者 Yoan Fanise 执导，描绘大选前四天。",
+      "via": [],
+      "sources": [
+        "x:2131056390693359892"
+      ]
+    },
+    {
+      "handle": "erogeAreAlive",
+      "category": "",
+      "summary": "① ErogeAreAlive 报道Black Cyc旗下品牌√ZOMBILiCA将于12月底停止新作制作，转为继续支持现有作品，fanbook为其最终发行物；② ErogeAreAlive 报道日本最大VN数据库EGS遭DDoS攻击后启用Cloudflare并启用新域名，旧域名继续跳转；③ ErogeAreAlive 报道《Ori》3月26日发售，为euphoria与Maggot baits监督Akutsu Ryou时隔8年首部VN，2021年公布后曾因健康无限期延期。",
+      "via": [],
+      "sources": [
+        "x:2131073648845095178",
+        "x:2131089952092090611",
+        "x:2131096335386357834"
+      ]
+    },
+    {
+      "handle": "Nooksite",
+      "category": "",
+      "summary": "Nooksite 援引评论推荐《Thief: The Dark Project Remastered》，称其是 Nightdive 重制系列的又一力作，并附评测链接。",
+      "via": [],
+      "sources": [
+        "x:2131058861205229782"
+      ]
+    },
+    {
+      "handle": "bili_3632310624717268",
+      "category": "",
+      "summary": "B站账号宣布SMEE为15周年及累计销量破15万推出的《缘起甜韵趣恋丛生！》周边众筹开启，4款单品7档套餐最低30元。",
+      "via": [],
+      "sources": [
+        "bilibili:1280259317771010069"
+      ]
+    },
+    {
+      "handle": "bili_1167135969",
+      "category": "",
+      "summary": "B站账号发起Gary M年度Galgame大选话题，问年度游戏花落谁家。",
+      "via": [],
+      "sources": [
+        "bilibili:1280553205258780713"
+      ]
+    },
+    {
+      "handle": "bili_3546777970018899",
+      "category": "",
+      "summary": "B站账号公布《魔法少女的魔女审判》MV企划「KOKORO NO CRY Episode Ex」，登场角色与曲名暂以遮蔽处理，敬请期待后续。",
+      "via": [],
+      "sources": [
+        "bilibili:1280540006829522945"
+      ]
+    },
+    {
+      "handle": "bili_298686071",
+      "category": "",
+      "summary": "B站账号宣布生存策略肉鸽《深矿防线》1.0正式发布，新增战役模式、梦魇挑战、新英雄与重做天赋系统，并开启Steam史低折扣。",
+      "via": [],
+      "sources": [
+        "bilibili:1280390752362299480"
+      ]
+    },
+    {
+      "handle": "bili_3546874040551694",
+      "category": "",
+      "summary": "B站账号公开Purple Software×肉包文化《天津罪》×《青鸟》联动快闪的新绘插画、限定周边品书与购买特典，活动2027年1月8日至25日在上海举办。",
+      "via": [],
+      "sources": [
+        "bilibili:1280502627685105682"
+      ]
+    },
+    {
+      "handle": "bili_3546948824992722",
+      "category": "",
+      "summary": "B站账号科普《多娜多娜》珀尔诺战斗拉绳动作参考KONAMI 1991街机《Esc○pe Kids》，并透露两版舞蹈动作因拖慢节奏未实装。",
+      "via": [],
+      "sources": [
+        "bilibili:1280508846840741910"
+      ]
+    },
+    {
+      "handle": "bili_3546900143802616",
+      "category": "",
+      "summary": "① B站账号更新Comic Market 109「Muv-Luv系列」展位专题网站并开启线上预售，公开吉宗钢纪签名会与光线级人偶登场、全部周边信息；② B站账号科普《Muv-Luv》日常设定，介绍白陵大学附属柊学园所在地的坡道与校门陡坡「地狱坡」。",
+      "via": [],
+      "sources": [
+        "bilibili:1280506705788010496",
+        "bilibili:1280522167666081793"
+      ]
+    },
+    {
+      "handle": "bili_3546711607741131",
+      "category": "",
+      "summary": "B站账号公开《红楼梦：林黛玉与北静王》上海快闪周边情报，活动12月18日至2027年1月3日，并宣布该作12月17日在Steam与Yoroll同步上线。",
+      "via": [],
+      "sources": [
+        "bilibili:1280541514326343701"
+      ]
+    },
+    {
+      "handle": "bili_383969286",
+      "category": "",
+      "summary": "B站账号宣传独自开发四年半的《纸牌塔》，称内容量大，可在Steam搜索游玩。",
+      "via": [],
+      "sources": [
+        "bilibili:1280491246029111346"
+      ]
+    },
+    {
+      "handle": "bili_3546560407275783",
+      "category": "",
+      "summary": "B站账号转发了まどそふと官方账号的消息，内容是窗社入驻B站并抽选5名评论粉丝赠送《常轨脱离Creative》礼物。",
+      "via": [],
+      "sources": [
+        "bilibili:1280472919409950760"
+      ]
+    },
+    {
+      "handle": "bili_3546727040682166",
+      "category": "",
+      "summary": "B站账号发布「天使嚣嚣REBOOT」动态表情包。",
+      "via": [],
+      "sources": [
+        "bilibili:1280554360559894569"
+      ]
+    },
+    {
+      "handle": "bili_41883712",
+      "category": "",
+      "summary": "B站账号介绍HIKARI FIELD STORE的Galgame特卖，《金辉恋曲四重奏》《绽放★青春全力向前冲！》《初雪樱》等以套装低价销售并享联动折扣与按量减免。",
+      "via": [],
+      "sources": [
+        "bilibili:1280243853795786761"
+      ]
+    },
+    {
+      "handle": "bili_3493262406977667",
+      "category": "",
+      "summary": "B站账号转发了まどそふと官方账号的消息，内容是窗社入驻B站并抽选5名评论粉丝赠送《常轨脱离Creative》礼物。",
+      "via": [],
+      "sources": [
+        "bilibili:1280489515173019650"
+      ]
+    },
+    {
+      "handle": "bili_2072586344",
+      "category": "",
+      "summary": "B站账号发起Gary M年度Galgame大选话题，问年度游戏花落谁家。",
+      "via": [],
+      "sources": [
+        "bilibili:1280553205258780832"
+      ]
+    },
+    {
+      "handle": "bili_39471072",
+      "category": "",
+      "summary": "① B站账号发布《绯染情报局》12月10期摘要，提及麻枝准11月28日离世消息公布两日后按计划播出的情报局节目动向；② B站账号公布《HEAVEN BURNS RED》英文服二周年人气投票结果，茅森月歌获角色「萌王」、(火爆裂)贞德白河SSR获卡面「战皇」，并列出前十名；③ B站账号发布《绯染天空》小梢大麻烦剪影活动实况视频，称是粉丝向有趣小段子合集；④ B站账号报道GLOVETY新岛夕主笔Galgame《FORTUNE×WORLD～僕らがゲームを作る理由～》续篇：第5、6章有新角色，线下活动2027年初夏举办；⑤ B站账号发布VISUAL ARTS Scripts第二部视觉小说《铁堡的灰烬之花》角色介绍PV，会泽纱弥出演，Gary M年12月18日发售；⑥ B站账号称继Kanon、AIR、Rewrite后《CLANNAD》推出16bit曲风改编专辑《CLANNAD 16bit Arrangements》，北京时间次日上午9时开订，含税3300日元；⑦ B站账号称《anemoi》角色歌专辑《Echo》将于北京时间次日上午9时开订，含税4400日元；⑧ B站账号转发了鍵視的消息，内容是提醒“Gary M年VISUAL ARTS冬FES大特卖”Key社等品牌周边于北京时间次日上午9时在VA STORE开卖，多数12月23日起发货，并附出展介绍。",
+      "via": [],
+      "sources": [
+        "bilibili:1280238040559648801",
+        "bilibili:1280414525048225801",
+        "bilibili:1280429737840214050",
+        "bilibili:1280489661202956292",
+        "bilibili:1280492349843046409",
+        "bilibili:1280538842861928450",
+        "bilibili:1280554231719264261",
+        "bilibili:1280584210620350485"
+      ]
+    },
+    {
+      "handle": "bili_3546814221388175",
+      "category": "",
+      "summary": "B站账号发布《缘起甜韵趣恋丛生！》bilibili官方周边众筹正式开启，4款单品7档套餐最低30元可参与。",
+      "via": [],
+      "sources": [
+        "bilibili:1280367602521079847"
+      ]
+    },
+    {
+      "handle": "bili_3691008573311600",
+      "category": "",
+      "summary": "① B站账号报道TGA Gary M年度游戏大奖，《GTA6》获得年度游戏大奖，典礼于北京时间12月11日上午举行；② B站账号汇总TGA Gary M颁奖礼公布的重点新作情报，包括《深渊传奇 重响》《生化奇兵 Memento Mori》《逆转裁判：新篇章》及双人成行新作等。",
+      "via": [],
+      "sources": [
+        "bilibili:1280461537771782169",
+        "bilibili:1280528410410483721"
+      ]
+    }
+  ],
+  "provenance": {
+    "generator": "daily",
+    "prompt_version": 13,
+    "cache_key": "answers:1",
+    "generated_at": "2026-12-11T16:52:00+00:00",
+    "versions": {
+      "generator": "daily/apply/2",
+      "prompt_version": 13,
+      "prompt_md_sha256": "",
+      "prompt_json_sha256": "",
+      "input_hash": "",
+      "generation_schema_sha256": "sha256:bfd877ef2e464acdcc0c6aed5efdef97f5745e701f9c57dc9f70c86ef16afcb3",
+      "report_schema_sha256": "sha256:cd17ea722c640a17f6a1a9143af1581e9169a50c800be78af8aa8f7e9584f61a",
+      "weekly_rules_sha256": "sha256:cee5737bde1ebb47d1103daae27f8ae69fa6d2b2f13625fee24d4efdb2405bcd"
+    }
+  }
+}
