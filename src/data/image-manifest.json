@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-11T11:39:44.116Z",
+  "generatedAt": "2026-12-11T13:11:21.436Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -16227,6 +16227,1387 @@
         }
       ]
     },
+    "/images/blog/kaiyou-ai-creator-interviews/01.jpg": {
+      "w": 600,
+      "h": 849,
+      "bytes": 182750,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/01-600.webp",
+          "bytes": 104432
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/02.jpg": {
+      "w": 600,
+      "h": 786,
+      "bytes": 760387,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/02-600.webp",
+          "bytes": 106036
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/03.jpg": {
+      "w": 707,
+      "h": 1000,
+      "bytes": 171272,
+      "variants": [
+        {
+          "w": 707,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/03-707.webp",
+          "bytes": 89868
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/04.jpg": {
+      "w": 1000,
+      "h": 707,
+      "bytes": 145323,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/04-600.webp",
+          "bytes": 35578
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/04-1000.webp",
+          "bytes": 73454
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/05.jpg": {
+      "w": 1000,
+      "h": 707,
+      "bytes": 96702,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/05-600.webp",
+          "bytes": 27634
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/05-1000.webp",
+          "bytes": 55866
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/06.jpg": {
+      "w": 1000,
+      "h": 707,
+      "bytes": 117943,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/06-600.webp",
+          "bytes": 33490
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/06-1000.webp",
+          "bytes": 68504
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/07.jpg": {
+      "w": 600,
+      "h": 849,
+      "bytes": 219577,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/07-600.webp",
+          "bytes": 133192
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/08.jpg": {
+      "w": 752,
+      "h": 1063,
+      "bytes": 223924,
+      "variants": [
+        {
+          "w": 752,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/08-752.webp",
+          "bytes": 141376
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/09.jpg": {
+      "w": 512,
+      "h": 875,
+      "bytes": 263509,
+      "variants": [
+        {
+          "w": 512,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/09-512.webp",
+          "bytes": 169714
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/10.jpg": {
+      "w": 620,
+      "h": 405,
+      "bytes": 85848,
+      "variants": [
+        {
+          "w": 620,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/10-620.webp",
+          "bytes": 58744
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/11.jpg": {
+      "w": 845,
+      "h": 1200,
+      "bytes": 264585,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/11-600.webp",
+          "bytes": 108208
+        },
+        {
+          "w": 845,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/11-845.webp",
+          "bytes": 175798
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/12.jpg": {
+      "w": 600,
+      "h": 848,
+      "bytes": 191528,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/12-600.webp",
+          "bytes": 114314
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/13.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 183347,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/13-600.webp",
+          "bytes": 51904
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/13-1000.webp",
+          "bytes": 117690
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/14.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 91592,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/14-600.webp",
+          "bytes": 14784
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/14-960.webp",
+          "bytes": 29302
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/14-1280.webp",
+          "bytes": 43946
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/15.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 93997,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/15-600.webp",
+          "bytes": 17658
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/15-960.webp",
+          "bytes": 33412
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/15-1280.webp",
+          "bytes": 49118
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/16.jpg": {
+      "w": 2048,
+      "h": 1152,
+      "bytes": 206592,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/16-600.webp",
+          "bytes": 10126
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/16-960.webp",
+          "bytes": 21170
+        },
+        {
+          "w": 2048,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/16-2048.webp",
+          "bytes": 87232
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/17.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 117927,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/17-600.webp",
+          "bytes": 19618
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/17-960.webp",
+          "bytes": 39056
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/17-1280.webp",
+          "bytes": 57978
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/18.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 80721,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/18-600.webp",
+          "bytes": 15198
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/18-960.webp",
+          "bytes": 29212
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/18-1280.webp",
+          "bytes": 42406
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/19.jpg": {
+      "w": 2048,
+      "h": 1152,
+      "bytes": 185342,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/19-600.webp",
+          "bytes": 14618
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/19-960.webp",
+          "bytes": 27318
+        },
+        {
+          "w": 2048,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/19-2048.webp",
+          "bytes": 76116
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/20.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 116786,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/20-600.webp",
+          "bytes": 21530
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/20-960.webp",
+          "bytes": 42598
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/20-1280.webp",
+          "bytes": 64314
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/21.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 72282,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/21-600.webp",
+          "bytes": 12770
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/21-960.webp",
+          "bytes": 24918
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/21-1280.webp",
+          "bytes": 36138
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/22.jpg": {
+      "w": 1920,
+      "h": 1280,
+      "bytes": 462653,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/22-600.webp",
+          "bytes": 35826
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/22-960.webp",
+          "bytes": 85598
+        },
+        {
+          "w": 1920,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/22-1920.webp",
+          "bytes": 319674
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/23.jpg": {
+      "w": 1566,
+      "h": 1046,
+      "bytes": 319577,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/23-600.webp",
+          "bytes": 41994
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/23-960.webp",
+          "bytes": 84148
+        },
+        {
+          "w": 1566,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/23-1566.webp",
+          "bytes": 178562
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/24.jpg": {
+      "w": 1566,
+      "h": 1046,
+      "bytes": 273122,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/24-600.webp",
+          "bytes": 32500
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/24-960.webp",
+          "bytes": 66186
+        },
+        {
+          "w": 1566,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/24-1566.webp",
+          "bytes": 146736
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/25.jpg": {
+      "w": 1566,
+      "h": 1046,
+      "bytes": 273122,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/25-600.webp",
+          "bytes": 32500
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/25-960.webp",
+          "bytes": 66186
+        },
+        {
+          "w": 1566,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/25-1566.webp",
+          "bytes": 146736
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/26.jpg": {
+      "w": 640,
+      "h": 640,
+      "bytes": 88047,
+      "variants": [
+        {
+          "w": 640,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/26-640.webp",
+          "bytes": 58412
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/27.jpg": {
+      "w": 1566,
+      "h": 1046,
+      "bytes": 273877,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/27-600.webp",
+          "bytes": 31280
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/27-960.webp",
+          "bytes": 65282
+        },
+        {
+          "w": 1566,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/27-1566.webp",
+          "bytes": 177568
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/28.jpg": {
+      "w": 1200,
+      "h": 868,
+      "bytes": 152885,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/28-600.webp",
+          "bytes": 52482
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/28-1200.webp",
+          "bytes": 148358
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/29.jpg": {
+      "w": 1149,
+      "h": 700,
+      "bytes": 90756,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/29-600.webp",
+          "bytes": 30048
+        },
+        {
+          "w": 1149,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/29-1149.webp",
+          "bytes": 82528
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/30.jpg": {
+      "w": 1120,
+      "h": 700,
+      "bytes": 116347,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/30-600.webp",
+          "bytes": 40444
+        },
+        {
+          "w": 1120,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/30-1120.webp",
+          "bytes": 105064
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/31.jpg": {
+      "w": 1200,
+      "h": 778,
+      "bytes": 108594,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/31-600.webp",
+          "bytes": 38472
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/31-1200.webp",
+          "bytes": 114594
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/32.jpg": {
+      "w": 1200,
+      "h": 664,
+      "bytes": 169298,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/32-600.webp",
+          "bytes": 36268
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/32-1200.webp",
+          "bytes": 113058
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/33.jpg": {
+      "w": 1200,
+      "h": 679,
+      "bytes": 107727,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/33-600.webp",
+          "bytes": 37828
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/33-1200.webp",
+          "bytes": 120016
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/34.jpg": {
+      "w": 1200,
+      "h": 1200,
+      "bytes": 393021,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/34-600.webp",
+          "bytes": 80496
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/34-1200.webp",
+          "bytes": 234692
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/35.jpg": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 241934,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/35-600.webp",
+          "bytes": 66168
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/35-1024.webp",
+          "bytes": 148912
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creator-interviews/36.jpg": {
+      "w": 1200,
+      "h": 1114,
+      "bytes": 139136,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/36-600.webp",
+          "bytes": 54910
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creator-interviews/36-1200.webp",
+          "bytes": 130404
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/01.jpg": {
+      "w": 1200,
+      "h": 799,
+      "bytes": 201427,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/01-600.webp",
+          "bytes": 39872
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/01-1200.webp",
+          "bytes": 111270
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/02.jpg": {
+      "w": 1200,
+      "h": 799,
+      "bytes": 113533,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/02-600.webp",
+          "bytes": 20382
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/02-1200.webp",
+          "bytes": 49158
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/03.jpg": {
+      "w": 960,
+      "h": 540,
+      "bytes": 63628,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/03-600.webp",
+          "bytes": 18770
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/03-960.webp",
+          "bytes": 34078
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/04.jpg": {
+      "w": 1200,
+      "h": 799,
+      "bytes": 143019,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/04-600.webp",
+          "bytes": 27996
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/04-1200.webp",
+          "bytes": 65276
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/05.jpg": {
+      "w": 960,
+      "h": 540,
+      "bytes": 107954,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/05-600.webp",
+          "bytes": 32894
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/05-960.webp",
+          "bytes": 62910
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/06.jpg": {
+      "w": 1200,
+      "h": 799,
+      "bytes": 228810,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/06-600.webp",
+          "bytes": 46544
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/06-1200.webp",
+          "bytes": 143056
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/07.jpg": {
+      "w": 1200,
+      "h": 1800,
+      "bytes": 264585,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/07-600.webp",
+          "bytes": 38232
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/07-1200.webp",
+          "bytes": 103830
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/08.jpg": {
+      "w": 1200,
+      "h": 799,
+      "bytes": 188968,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/08-600.webp",
+          "bytes": 37062
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/08-1200.webp",
+          "bytes": 108306
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/09.jpg": {
+      "w": 1200,
+      "h": 1800,
+      "bytes": 252547,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/09-600.webp",
+          "bytes": 37192
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/09-1200.webp",
+          "bytes": 101792
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/10.jpg": {
+      "w": 1200,
+      "h": 799,
+      "bytes": 156174,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/10-600.webp",
+          "bytes": 30792
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/10-1200.webp",
+          "bytes": 80020
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/11.jpg": {
+      "w": 1200,
+      "h": 799,
+      "bytes": 223343,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/11-600.webp",
+          "bytes": 42246
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/11-1200.webp",
+          "bytes": 137358
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/12.jpg": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 117401,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/12-600.webp",
+          "bytes": 19782
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/12-1024.webp",
+          "bytes": 39520
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/13.jpg": {
+      "w": 1163,
+      "h": 1104,
+      "bytes": 570571,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/13-600.webp",
+          "bytes": 27222
+        },
+        {
+          "w": 1163,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/13-1163.webp",
+          "bytes": 68166
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/14.jpg": {
+      "w": 1200,
+      "h": 680,
+      "bytes": 121385,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/14-600.webp",
+          "bytes": 21654
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/14-1200.webp",
+          "bytes": 56802
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/15.jpg": {
+      "w": 768,
+      "h": 1344,
+      "bytes": 70625,
+      "variants": [
+        {
+          "w": 768,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/15-768.webp",
+          "bytes": 23720
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/16.jpg": {
+      "w": 516,
+      "h": 204,
+      "bytes": 19750,
+      "variants": [
+        {
+          "w": 516,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/16-516.webp",
+          "bytes": 10652
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/17.jpg": {
+      "w": 1200,
+      "h": 1200,
+      "bytes": 118957,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/17-600.webp",
+          "bytes": 21912
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/17-1200.webp",
+          "bytes": 57774
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/18.jpg": {
+      "w": 1000,
+      "h": 1000,
+      "bytes": 81068,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/18-600.webp",
+          "bytes": 20686
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/18-1000.webp",
+          "bytes": 39590
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/19.jpg": {
+      "w": 355,
+      "h": 500,
+      "bytes": 46744,
+      "variants": [
+        {
+          "w": 355,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/19-355.webp",
+          "bytes": 27992
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/20.jpg": {
+      "w": 597,
+      "h": 1200,
+      "bytes": 64367,
+      "variants": [
+        {
+          "w": 597,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/20-597.webp",
+          "bytes": 32946
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/21.jpg": {
+      "w": 271,
+      "h": 271,
+      "bytes": 2939,
+      "variants": [
+        {
+          "w": 271,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/21-271.webp",
+          "bytes": 3388
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/22.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 55233,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/22-600.webp",
+          "bytes": 6050
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/22-1000.webp",
+          "bytes": 15864
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-creators-roundup/23.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 51978,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/23-600.webp",
+          "bytes": 8672
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-ai-creators-roundup/23-1000.webp",
+          "bytes": 22322
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/01.jpg": {
+      "w": 535,
+      "h": 787,
+      "bytes": 84543,
+      "variants": [
+        {
+          "w": 535,
+          "src": "/images/blog/kaiyou-ai-handbook-series/01-535.webp",
+          "bytes": 48792
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/02.jpg": {
+      "w": 1200,
+      "h": 1604,
+      "bytes": 494850,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/02-600.webp",
+          "bytes": 122126
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-handbook-series/02-1200.webp",
+          "bytes": 292936
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/03.jpg": {
+      "w": 1200,
+      "h": 675,
+      "bytes": 156275,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/03-600.webp",
+          "bytes": 29424
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-handbook-series/03-1200.webp",
+          "bytes": 98080
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/04.jpg": {
+      "w": 1200,
+      "h": 1604,
+      "bytes": 379487,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/04-600.webp",
+          "bytes": 90580
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-handbook-series/04-1200.webp",
+          "bytes": 233138
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/05.jpg": {
+      "w": 539,
+      "h": 741,
+      "bytes": 76634,
+      "variants": [
+        {
+          "w": 539,
+          "src": "/images/blog/kaiyou-ai-handbook-series/05-539.webp",
+          "bytes": 42988
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/06.jpg": {
+      "w": 591,
+      "h": 618,
+      "bytes": 77114,
+      "variants": [
+        {
+          "w": 591,
+          "src": "/images/blog/kaiyou-ai-handbook-series/06-591.webp",
+          "bytes": 49428
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/07.jpg": {
+      "w": 1200,
+      "h": 1604,
+      "bytes": 403587,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/07-600.webp",
+          "bytes": 90112
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-handbook-series/07-1200.webp",
+          "bytes": 224856
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/08.jpg": {
+      "w": 1200,
+      "h": 1600,
+      "bytes": 270559,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/08-600.webp",
+          "bytes": 58214
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-handbook-series/08-1200.webp",
+          "bytes": 141002
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/09.jpg": {
+      "w": 1164,
+      "h": 895,
+      "bytes": 223638,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/09-600.webp",
+          "bytes": 44972
+        },
+        {
+          "w": 1164,
+          "src": "/images/blog/kaiyou-ai-handbook-series/09-1164.webp",
+          "bytes": 132776
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/10.jpg": {
+      "w": 1200,
+      "h": 675,
+      "bytes": 131789,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/10-600.webp",
+          "bytes": 28378
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-ai-handbook-series/10-1200.webp",
+          "bytes": 73408
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/11.jpg": {
+      "w": 1500,
+      "h": 914,
+      "bytes": 158355,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/11-600.webp",
+          "bytes": 9366
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-handbook-series/11-960.webp",
+          "bytes": 16108
+        },
+        {
+          "w": 1500,
+          "src": "/images/blog/kaiyou-ai-handbook-series/11-1500.webp",
+          "bytes": 27736
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/12.jpg": {
+      "w": 672,
+      "h": 416,
+      "bytes": 24254,
+      "variants": [
+        {
+          "w": 672,
+          "src": "/images/blog/kaiyou-ai-handbook-series/12-672.webp",
+          "bytes": 25944
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/13.jpg": {
+      "w": 56,
+      "h": 16,
+      "bytes": 13482,
+      "variants": [
+        {
+          "w": 56,
+          "src": "/images/blog/kaiyou-ai-handbook-series/13-56.webp",
+          "bytes": 694
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/14.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 98375,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/14-600.webp",
+          "bytes": 19986
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-ai-handbook-series/14-1000.webp",
+          "bytes": 47178
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/15.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 79339,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/15-600.webp",
+          "bytes": 14190
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-ai-handbook-series/15-1000.webp",
+          "bytes": 36566
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/16.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 164250,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/16-600.webp",
+          "bytes": 44514
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-ai-handbook-series/16-1000.webp",
+          "bytes": 107774
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/17.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 78849,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/17-600.webp",
+          "bytes": 12702
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-ai-handbook-series/17-1000.webp",
+          "bytes": 41060
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/18.jpg": {
+      "w": 700,
+      "h": 1050,
+      "bytes": 209311,
+      "variants": [
+        {
+          "w": 700,
+          "src": "/images/blog/kaiyou-ai-handbook-series/18-700.webp",
+          "bytes": 145044
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/19.jpg": {
+      "w": 843,
+      "h": 562,
+      "bytes": 62664,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/19-600.webp",
+          "bytes": 15496
+        },
+        {
+          "w": 843,
+          "src": "/images/blog/kaiyou-ai-handbook-series/19-843.webp",
+          "bytes": 30768
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/20.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 175004,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/20-600.webp",
+          "bytes": 50732
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-ai-handbook-series/20-1000.webp",
+          "bytes": 115344
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/21.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 144994,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/21-600.webp",
+          "bytes": 39584
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-ai-handbook-series/21-1000.webp",
+          "bytes": 87344
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/22.jpg": {
+      "w": 700,
+      "h": 1046,
+      "bytes": 111700,
+      "variants": [
+        {
+          "w": 700,
+          "src": "/images/blog/kaiyou-ai-handbook-series/22-700.webp",
+          "bytes": 61020
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/23.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 72002,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/23-600.webp",
+          "bytes": 12818
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-ai-handbook-series/23-1000.webp",
+          "bytes": 30774
+        }
+      ]
+    },
+    "/images/blog/kaiyou-ai-handbook-series/24.jpg": {
+      "w": 1920,
+      "h": 1275,
+      "bytes": 62213,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-ai-handbook-series/24-600.webp",
+          "bytes": 6424
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-ai-handbook-series/24-960.webp",
+          "bytes": 12834
+        },
+        {
+          "w": 1920,
+          "src": "/images/blog/kaiyou-ai-handbook-series/24-1920.webp",
+          "bytes": 33612
+        }
+      ]
+    },
     "/images/blog/kaiyou-bilibili-interviews-series/01.jpg": {
       "w": 500,
       "h": 705,
@@ -16486,6 +17867,628 @@
           "w": 1000,
           "src": "/images/blog/kaiyou-bilibili-interviews-series/16-1000.webp",
           "bytes": 37668
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/01.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 129019,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/01-600.webp",
+          "bytes": 17206
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/01-1200.webp",
+          "bytes": 42738
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/02.jpg": {
+      "w": 1904,
+      "h": 1269,
+      "bytes": 531642,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/02-600.webp",
+          "bytes": 16240
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/02-960.webp",
+          "bytes": 39608
+        },
+        {
+          "w": 1904,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/02-1904.webp",
+          "bytes": 173892
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/03.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 106013,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/03-600.webp",
+          "bytes": 11598
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/03-1200.webp",
+          "bytes": 29880
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/04.jpg": {
+      "w": 1200,
+      "h": 675,
+      "bytes": 105162,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/04-600.webp",
+          "bytes": 11442
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/04-1200.webp",
+          "bytes": 32174
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/05.jpg": {
+      "w": 1200,
+      "h": 2131,
+      "bytes": 336623,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/05-600.webp",
+          "bytes": 29152
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/05-1200.webp",
+          "bytes": 104232
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/06.jpg": {
+      "w": 1200,
+      "h": 900,
+      "bytes": 374588,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/06-600.webp",
+          "bytes": 57240
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/06-1200.webp",
+          "bytes": 176570
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/07.jpg": {
+      "w": 1200,
+      "h": 674,
+      "bytes": 101806,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/07-600.webp",
+          "bytes": 12232
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/07-1200.webp",
+          "bytes": 29712
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/08.jpg": {
+      "w": 1200,
+      "h": 674,
+      "bytes": 79476,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/08-600.webp",
+          "bytes": 9094
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/08-1200.webp",
+          "bytes": 23016
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/09.jpg": {
+      "w": 1200,
+      "h": 762,
+      "bytes": 31679,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/09-600.webp",
+          "bytes": 2990
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/09-1200.webp",
+          "bytes": 6306
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/10.jpg": {
+      "w": 1200,
+      "h": 674,
+      "bytes": 79866,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/10-600.webp",
+          "bytes": 9214
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/10-1200.webp",
+          "bytes": 23208
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/11.jpg": {
+      "w": 1200,
+      "h": 822,
+      "bytes": 354727,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/11-600.webp",
+          "bytes": 67744
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/11-1200.webp",
+          "bytes": 217828
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/12.jpg": {
+      "w": 1920,
+      "h": 1220,
+      "bytes": 35640,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/12-600.webp",
+          "bytes": 2984
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/12-960.webp",
+          "bytes": 4978
+        },
+        {
+          "w": 1920,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/12-1920.webp",
+          "bytes": 11716
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/13.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 82959,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/13-600.webp",
+          "bytes": 6606
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/13-1200.webp",
+          "bytes": 19502
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/14.jpg": {
+      "w": 960,
+      "h": 1200,
+      "bytes": 79308,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/14-600.webp",
+          "bytes": 11504
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/14-960.webp",
+          "bytes": 23668
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/15.jpg": {
+      "w": 672,
+      "h": 416,
+      "bytes": 10904,
+      "variants": [
+        {
+          "w": 672,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/15-672.webp",
+          "bytes": 11408
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/16.jpg": {
+      "w": 56,
+      "h": 16,
+      "bytes": 13482,
+      "variants": [
+        {
+          "w": 56,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/16-56.webp",
+          "bytes": 694
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/17.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 68774,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/17-600.webp",
+          "bytes": 6626
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/17-1200.webp",
+          "bytes": 19068
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/18.jpg": {
+      "w": 1200,
+      "h": 799,
+      "bytes": 153653,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/18-600.webp",
+          "bytes": 15960
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/18-1200.webp",
+          "bytes": 75250
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/19.jpg": {
+      "w": 1200,
+      "h": 598,
+      "bytes": 49960,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/19-600.webp",
+          "bytes": 9638
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/19-1200.webp",
+          "bytes": 21862
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/20.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 74621,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/20-600.webp",
+          "bytes": 8342
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/20-1200.webp",
+          "bytes": 23638
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/21.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 46585,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/21-600.webp",
+          "bytes": 3656
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/21-1200.webp",
+          "bytes": 10040
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/22.jpg": {
+      "w": 1200,
+      "h": 800,
+      "bytes": 71134,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/22-600.webp",
+          "bytes": 6456
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/22-1200.webp",
+          "bytes": 18112
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/23.jpg": {
+      "w": 672,
+      "h": 416,
+      "bytes": 10904,
+      "variants": [
+        {
+          "w": 672,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/23-672.webp",
+          "bytes": 11408
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/24.jpg": {
+      "w": 56,
+      "h": 16,
+      "bytes": 13482,
+      "variants": [
+        {
+          "w": 56,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/24-56.webp",
+          "bytes": 694
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/25.jpg": {
+      "w": 672,
+      "h": 416,
+      "bytes": 39762,
+      "variants": [
+        {
+          "w": 672,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/25-672.webp",
+          "bytes": 41780
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/26.jpg": {
+      "w": 56,
+      "h": 16,
+      "bytes": 13482,
+      "variants": [
+        {
+          "w": 56,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/26-56.webp",
+          "bytes": 694
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/27.jpg": {
+      "w": 672,
+      "h": 416,
+      "bytes": 43038,
+      "variants": [
+        {
+          "w": 672,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/27-672.webp",
+          "bytes": 45342
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/28.jpg": {
+      "w": 56,
+      "h": 16,
+      "bytes": 13482,
+      "variants": [
+        {
+          "w": 56,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/28-56.webp",
+          "bytes": 694
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/29.jpg": {
+      "w": 672,
+      "h": 416,
+      "bytes": 39762,
+      "variants": [
+        {
+          "w": 672,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/29-672.webp",
+          "bytes": 41780
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/30.jpg": {
+      "w": 56,
+      "h": 16,
+      "bytes": 13482,
+      "variants": [
+        {
+          "w": 56,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/30-56.webp",
+          "bytes": 694
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/31.jpg": {
+      "w": 672,
+      "h": 416,
+      "bytes": 14170,
+      "variants": [
+        {
+          "w": 672,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/31-672.webp",
+          "bytes": 14818
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/32.jpg": {
+      "w": 56,
+      "h": 16,
+      "bytes": 13482,
+      "variants": [
+        {
+          "w": 56,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/32-56.webp",
+          "bytes": 694
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/33.jpg": {
+      "w": 672,
+      "h": 416,
+      "bytes": 13322,
+      "variants": [
+        {
+          "w": 672,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/33-672.webp",
+          "bytes": 14410
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/34.jpg": {
+      "w": 56,
+      "h": 16,
+      "bytes": 13482,
+      "variants": [
+        {
+          "w": 56,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/34-56.webp",
+          "bytes": 694
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/35.jpg": {
+      "w": 1200,
+      "h": 675,
+      "bytes": 139927,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/35-600.webp",
+          "bytes": 30524
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/35-1200.webp",
+          "bytes": 77616
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/36.jpg": {
+      "w": 672,
+      "h": 416,
+      "bytes": 15340,
+      "variants": [
+        {
+          "w": 672,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/36-672.webp",
+          "bytes": 16450
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/37.jpg": {
+      "w": 56,
+      "h": 16,
+      "bytes": 13482,
+      "variants": [
+        {
+          "w": 56,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/37-56.webp",
+          "bytes": 694
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/38.jpg": {
+      "w": 800,
+      "h": 800,
+      "bytes": 123852,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/38-600.webp",
+          "bytes": 49650
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/38-800.webp",
+          "bytes": 71166
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/39.jpg": {
+      "w": 1200,
+      "h": 1199,
+      "bytes": 218049,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/39-600.webp",
+          "bytes": 72996
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/39-1200.webp",
+          "bytes": 165214
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/40.jpg": {
+      "w": 1200,
+      "h": 1200,
+      "bytes": 140971,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/40-600.webp",
+          "bytes": 44268
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/40-1200.webp",
+          "bytes": 96326
+        }
+      ]
+    },
+    "/images/blog/kaiyou-suisei-kafu-interviews/41.jpg": {
+      "w": 747,
+      "h": 579,
+      "bytes": 64427,
+      "variants": [
+        {
+          "w": 747,
+          "src": "/images/blog/kaiyou-suisei-kafu-interviews/41-747.webp",
+          "bytes": 38582
         }
       ]
     },
