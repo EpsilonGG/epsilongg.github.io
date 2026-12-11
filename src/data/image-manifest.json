@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-10T16:36:05.113Z",
+  "generatedAt": "2026-12-11T10:06:14.872Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -16224,6 +16224,79 @@
           "w": 1374,
           "src": "/images/blog/ichinose-rito-asmr-book-contributions/09-1374.webp",
           "bytes": 171364
+        }
+      ]
+    },
+    "/images/blog/kaiyou-yuuki-sakuna-interview/01.jpg": {
+      "w": 1536,
+      "h": 864,
+      "bytes": 290252,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-yuuki-sakuna-interview/01-600.webp",
+          "bytes": 40904
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-yuuki-sakuna-interview/01-960.webp",
+          "bytes": 80454
+        },
+        {
+          "w": 1536,
+          "src": "/images/blog/kaiyou-yuuki-sakuna-interview/01-1536.webp",
+          "bytes": 163580
+        }
+      ]
+    },
+    "/images/blog/kaiyou-yuuki-sakuna-interview/02.jpg": {
+      "w": 1200,
+      "h": 675,
+      "bytes": 64930,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-yuuki-sakuna-interview/02-600.webp",
+          "bytes": 12088
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-yuuki-sakuna-interview/02-1200.webp",
+          "bytes": 33682
+        }
+      ]
+    },
+    "/images/blog/kaiyou-yuuki-sakuna-interview/03.jpg": {
+      "w": 1200,
+      "h": 675,
+      "bytes": 85032,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-yuuki-sakuna-interview/03-600.webp",
+          "bytes": 17488
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-yuuki-sakuna-interview/03-1200.webp",
+          "bytes": 41982
+        }
+      ]
+    },
+    "/images/blog/kaiyou-yuuki-sakuna-interview/04.jpg": {
+      "w": 1200,
+      "h": 675,
+      "bytes": 61562,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-yuuki-sakuna-interview/04-600.webp",
+          "bytes": 11336
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-yuuki-sakuna-interview/04-1200.webp",
+          "bytes": 31564
         }
       ]
     },
