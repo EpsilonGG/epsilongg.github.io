@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-12T01:47:36.059Z",
+  "generatedAt": "2026-12-12T02:36:36.470Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -18634,6 +18634,785 @@
         }
       ]
     },
+    "/images/blog/kaiyou-creator-legal-qa-series/01.jpg": {
+      "w": 1021,
+      "h": 1500,
+      "bytes": 178100,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/01-600.webp",
+          "bytes": 50490
+        },
+        {
+          "w": 1021,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/01-1021.webp",
+          "bytes": 89494
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/02.jpg": {
+      "w": 271,
+      "h": 271,
+      "bytes": 6153,
+      "variants": [
+        {
+          "w": 271,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/02-271.webp",
+          "bytes": 1332
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/03.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 59760,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/03-600.webp",
+          "bytes": 6034
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/03-1000.webp",
+          "bytes": 15182
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/04.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 56767,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/04-600.webp",
+          "bytes": 8468
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/04-1000.webp",
+          "bytes": 21536
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/05.jpg": {
+      "w": 271,
+      "h": 271,
+      "bytes": 6153,
+      "variants": [
+        {
+          "w": 271,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/05-271.webp",
+          "bytes": 1332
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/06.jpg": {
+      "w": 266,
+      "h": 260,
+      "bytes": 11857,
+      "variants": [
+        {
+          "w": 266,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/06-266.webp",
+          "bytes": 6084
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/07.jpg": {
+      "w": 257,
+      "h": 252,
+      "bytes": 10954,
+      "variants": [
+        {
+          "w": 257,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/07-257.webp",
+          "bytes": 5112
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/08.jpg": {
+      "w": 345,
+      "h": 500,
+      "bytes": 24008,
+      "variants": [
+        {
+          "w": 345,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/08-345.webp",
+          "bytes": 12592
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/09.jpg": {
+      "w": 800,
+      "h": 800,
+      "bytes": 53713,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/09-600.webp",
+          "bytes": 15596
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/09-800.webp",
+          "bytes": 21708
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/10.jpg": {
+      "w": 800,
+      "h": 534,
+      "bytes": 102088,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/10-600.webp",
+          "bytes": 41384
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/10-800.webp",
+          "bytes": 65256
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/11.jpg": {
+      "w": 3000,
+      "h": 2000,
+      "bytes": 145793,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/11-600.webp",
+          "bytes": 10016
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/11-960.webp",
+          "bytes": 16736
+        },
+        {
+          "w": 3000,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/11-3000.webp",
+          "bytes": 56046
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/12.jpg": {
+      "w": 658,
+      "h": 692,
+      "bytes": 158291,
+      "variants": [
+        {
+          "w": 658,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/12-658.webp",
+          "bytes": 74644
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/13.jpg": {
+      "w": 669,
+      "h": 391,
+      "bytes": 76326,
+      "variants": [
+        {
+          "w": 669,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/13-669.webp",
+          "bytes": 35822
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/14.jpg": {
+      "w": 2000,
+      "h": 2000,
+      "bytes": 149871,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/14-600.webp",
+          "bytes": 16986
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/14-960.webp",
+          "bytes": 31128
+        },
+        {
+          "w": 2000,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/14-2000.webp",
+          "bytes": 71268
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/15.jpg": {
+      "w": 700,
+      "h": 700,
+      "bytes": 30845,
+      "variants": [
+        {
+          "w": 700,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/15-700.webp",
+          "bytes": 11772
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/16.jpg": {
+      "w": 700,
+      "h": 467,
+      "bytes": 30084,
+      "variants": [
+        {
+          "w": 700,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/16-700.webp",
+          "bytes": 11546
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/17.jpg": {
+      "w": 355,
+      "h": 500,
+      "bytes": 50830,
+      "variants": [
+        {
+          "w": 355,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/17-355.webp",
+          "bytes": 26878
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/18.jpg": {
+      "w": 1021,
+      "h": 1500,
+      "bytes": 182776,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/18-600.webp",
+          "bytes": 51518
+        },
+        {
+          "w": 1021,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/18-1021.webp",
+          "bytes": 90718
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/19.jpg": {
+      "w": 1036,
+      "h": 1500,
+      "bytes": 94309,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/19-600.webp",
+          "bytes": 27356
+        },
+        {
+          "w": 1036,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/19-1036.webp",
+          "bytes": 49510
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/20.jpg": {
+      "w": 521,
+      "h": 755,
+      "bytes": 83840,
+      "variants": [
+        {
+          "w": 521,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/20-521.webp",
+          "bytes": 38754
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/21.jpg": {
+      "w": 596,
+      "h": 842,
+      "bytes": 74388,
+      "variants": [
+        {
+          "w": 596,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/21-596.webp",
+          "bytes": 34506
+        }
+      ]
+    },
+    "/images/blog/kaiyou-creator-legal-qa-series/22.jpg": {
+      "w": 1200,
+      "h": 650,
+      "bytes": 14136,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/22-600.webp",
+          "bytes": 2284
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-creator-legal-qa-series/22-1200.webp",
+          "bytes": 4436
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/01.jpg": {
+      "w": 250,
+      "h": 250,
+      "bytes": 28371,
+      "variants": [
+        {
+          "w": 250,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/01-250.webp",
+          "bytes": 17916
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/02.jpg": {
+      "w": 600,
+      "h": 399,
+      "bytes": 65821,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/02-600.webp",
+          "bytes": 38192
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/03.jpg": {
+      "w": 250,
+      "h": 247,
+      "bytes": 21420,
+      "variants": [
+        {
+          "w": 250,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/03-250.webp",
+          "bytes": 10760
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/04.jpg": {
+      "w": 250,
+      "h": 250,
+      "bytes": 10042,
+      "variants": [
+        {
+          "w": 250,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/04-250.webp",
+          "bytes": 4148
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/05.jpg": {
+      "w": 450,
+      "h": 450,
+      "bytes": 62069,
+      "variants": [
+        {
+          "w": 450,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/05-450.webp",
+          "bytes": 29686
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/06.jpg": {
+      "w": 376,
+      "h": 552,
+      "bytes": 54476,
+      "variants": [
+        {
+          "w": 376,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/06-376.webp",
+          "bytes": 30424
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/07.jpg": {
+      "w": 606,
+      "h": 421,
+      "bytes": 62194,
+      "variants": [
+        {
+          "w": 606,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/07-606.webp",
+          "bytes": 34182
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/08.jpg": {
+      "w": 400,
+      "h": 303,
+      "bytes": 26013,
+      "variants": [
+        {
+          "w": 400,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/08-400.webp",
+          "bytes": 15774
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/09.jpg": {
+      "w": 352,
+      "h": 500,
+      "bytes": 40635,
+      "variants": [
+        {
+          "w": 352,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/09-352.webp",
+          "bytes": 21930
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/10.jpg": {
+      "w": 400,
+      "h": 578,
+      "bytes": 36975,
+      "variants": [
+        {
+          "w": 400,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/10-400.webp",
+          "bytes": 18442
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/11.jpg": {
+      "w": 431,
+      "h": 600,
+      "bytes": 108625,
+      "variants": [
+        {
+          "w": 431,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/11-431.webp",
+          "bytes": 81922
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/12.jpg": {
+      "w": 606,
+      "h": 440,
+      "bytes": 66713,
+      "variants": [
+        {
+          "w": 606,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/12-606.webp",
+          "bytes": 32506
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/13.jpg": {
+      "w": 606,
+      "h": 450,
+      "bytes": 85827,
+      "variants": [
+        {
+          "w": 606,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/13-606.webp",
+          "bytes": 50992
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/14.jpg": {
+      "w": 606,
+      "h": 477,
+      "bytes": 83707,
+      "variants": [
+        {
+          "w": 606,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/14-606.webp",
+          "bytes": 49352
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/15.jpg": {
+      "w": 606,
+      "h": 469,
+      "bytes": 71638,
+      "variants": [
+        {
+          "w": 606,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/15-606.webp",
+          "bytes": 38654
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/16.jpg": {
+      "w": 606,
+      "h": 455,
+      "bytes": 71451,
+      "variants": [
+        {
+          "w": 606,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/16-606.webp",
+          "bytes": 40830
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/17.jpg": {
+      "w": 400,
+      "h": 393,
+      "bytes": 31229,
+      "variants": [
+        {
+          "w": 400,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/17-400.webp",
+          "bytes": 14656
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/18.jpg": {
+      "w": 271,
+      "h": 238,
+      "bytes": 10213,
+      "variants": [
+        {
+          "w": 271,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/18-271.webp",
+          "bytes": 5974
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/19.jpg": {
+      "w": 606,
+      "h": 318,
+      "bytes": 55092,
+      "variants": [
+        {
+          "w": 606,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/19-606.webp",
+          "bytes": 32496
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/20.jpg": {
+      "w": 606,
+      "h": 255,
+      "bytes": 49553,
+      "variants": [
+        {
+          "w": 606,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/20-606.webp",
+          "bytes": 28074
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/21.jpg": {
+      "w": 606,
+      "h": 404,
+      "bytes": 68668,
+      "variants": [
+        {
+          "w": 606,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/21-606.webp",
+          "bytes": 40378
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/22.jpg": {
+      "w": 455,
+      "h": 606,
+      "bytes": 40296,
+      "variants": [
+        {
+          "w": 455,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/22-455.webp",
+          "bytes": 14986
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/23.jpg": {
+      "w": 1096,
+      "h": 704,
+      "bytes": 155954,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/23-600.webp",
+          "bytes": 32236
+        },
+        {
+          "w": 1096,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/23-1096.webp",
+          "bytes": 75304
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/24.jpg": {
+      "w": 1237,
+      "h": 738,
+      "bytes": 316437,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/24-600.webp",
+          "bytes": 65200
+        },
+        {
+          "w": 1237,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/24-1237.webp",
+          "bytes": 187260
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/25.jpg": {
+      "w": 1048,
+      "h": 1500,
+      "bytes": 101862,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/25-600.webp",
+          "bytes": 20900
+        },
+        {
+          "w": 1048,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/25-1048.webp",
+          "bytes": 35756
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/26.jpg": {
+      "w": 465,
+      "h": 620,
+      "bytes": 63309,
+      "variants": [
+        {
+          "w": 465,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/26-465.webp",
+          "bytes": 31390
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/27.jpg": {
+      "w": 620,
+      "h": 465,
+      "bytes": 60852,
+      "variants": [
+        {
+          "w": 620,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/27-620.webp",
+          "bytes": 28074
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/28.jpg": {
+      "w": 620,
+      "h": 538,
+      "bytes": 138044,
+      "variants": [
+        {
+          "w": 620,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/28-620.webp",
+          "bytes": 93292
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/29.jpg": {
+      "w": 620,
+      "h": 290,
+      "bytes": 57513,
+      "variants": [
+        {
+          "w": 620,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/29-620.webp",
+          "bytes": 34046
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/30.jpg": {
+      "w": 244,
+      "h": 346,
+      "bytes": 39249,
+      "variants": [
+        {
+          "w": 244,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/30-244.webp",
+          "bytes": 28280
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/31.jpg": {
+      "w": 2250,
+      "h": 1500,
+      "bytes": 254671,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/31-600.webp",
+          "bytes": 13522
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/31-960.webp",
+          "bytes": 24114
+        },
+        {
+          "w": 2250,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/31-2250.webp",
+          "bytes": 86478
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/32.jpg": {
+      "w": 1200,
+      "h": 797,
+      "bytes": 178323,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/32-600.webp",
+          "bytes": 27380
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/32-1200.webp",
+          "bytes": 101410
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/33.jpg": {
+      "w": 606,
+      "h": 404,
+      "bytes": 59063,
+      "variants": [
+        {
+          "w": 606,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/33-606.webp",
+          "bytes": 31854
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/34.jpg": {
+      "w": 606,
+      "h": 404,
+      "bytes": 64014,
+      "variants": [
+        {
+          "w": 606,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/34-606.webp",
+          "bytes": 36318
+        }
+      ]
+    },
+    "/images/blog/kaiyou-dojinmusic-voice-drama-jp/35.jpg": {
+      "w": 1000,
+      "h": 667,
+      "bytes": 218888,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/35-600.webp",
+          "bytes": 61284
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-dojinmusic-voice-drama-jp/35-1000.webp",
+          "bytes": 143348
+        }
+      ]
+    },
     "/images/blog/kaiyou-hiroyuki-niconico-interview/01.jpg": {
       "w": 1000,
       "h": 667,
@@ -18733,6 +19512,52 @@
           "w": 1352,
           "src": "/images/blog/kaiyou-indie-anime-creator-interviews/03-1352.webp",
           "bytes": 267936
+        }
+      ]
+    },
+    "/images/blog/kaiyou-jouhou-kujou-ringoseries/01.jpg": {
+      "w": 1200,
+      "h": 1200,
+      "bytes": 122727,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-jouhou-kujou-ringoseries/01-600.webp",
+          "bytes": 21640
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-jouhou-kujou-ringoseries/01-1200.webp",
+          "bytes": 55138
+        }
+      ]
+    },
+    "/images/blog/kaiyou-jouhou-kujou-ringoseries/02.jpg": {
+      "w": 1000,
+      "h": 1000,
+      "bytes": 85906,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-jouhou-kujou-ringoseries/02-600.webp",
+          "bytes": 20292
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-jouhou-kujou-ringoseries/02-1000.webp",
+          "bytes": 38072
+        }
+      ]
+    },
+    "/images/blog/kaiyou-jouhou-kujou-ringoseries/03.jpg": {
+      "w": 320,
+      "h": 533,
+      "bytes": 35362,
+      "variants": [
+        {
+          "w": 320,
+          "src": "/images/blog/kaiyou-jouhou-kujou-ringoseries/03-320.webp",
+          "bytes": 19906
         }
       ]
     },
@@ -21097,6 +21922,457 @@
           "w": 353,
           "src": "/images/blog/kaiyou-ugami-misaki-interview/01-353.webp",
           "bytes": 66474
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/01.jpg": {
+      "w": 700,
+      "h": 1038,
+      "bytes": 317560,
+      "variants": [
+        {
+          "w": 700,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/01-700.webp",
+          "bytes": 246922
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/02.jpg": {
+      "w": 1000,
+      "h": 563,
+      "bytes": 148695,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/02-600.webp",
+          "bytes": 43184
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/02-1000.webp",
+          "bytes": 99704
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/03.jpg": {
+      "w": 1000,
+      "h": 563,
+      "bytes": 102126,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/03-600.webp",
+          "bytes": 23328
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/03-1000.webp",
+          "bytes": 56062
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/04.jpg": {
+      "w": 1000,
+      "h": 563,
+      "bytes": 39261,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/04-600.webp",
+          "bytes": 6600
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/04-1000.webp",
+          "bytes": 13292
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/05.jpg": {
+      "w": 245,
+      "h": 346,
+      "bytes": 30202,
+      "variants": [
+        {
+          "w": 245,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/05-245.webp",
+          "bytes": 19858
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/06.jpg": {
+      "w": 1000,
+      "h": 563,
+      "bytes": 95103,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/06-600.webp",
+          "bytes": 23096
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/06-1000.webp",
+          "bytes": 46054
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/07.jpg": {
+      "w": 1000,
+      "h": 563,
+      "bytes": 81299,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/07-600.webp",
+          "bytes": 20592
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/07-1000.webp",
+          "bytes": 37234
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/08.jpg": {
+      "w": 1056,
+      "h": 594,
+      "bytes": 143162,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/08-600.webp",
+          "bytes": 36662
+        },
+        {
+          "w": 1056,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/08-1056.webp",
+          "bytes": 89610
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/09.jpg": {
+      "w": 2167,
+      "h": 1500,
+      "bytes": 359194,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/09-600.webp",
+          "bytes": 40282
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/09-960.webp",
+          "bytes": 78762
+        },
+        {
+          "w": 2167,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/09-2167.webp",
+          "bytes": 245134
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/10.jpg": {
+      "w": 1262,
+      "h": 963,
+      "bytes": 54638,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/10-600.webp",
+          "bytes": 9392
+        },
+        {
+          "w": 1262,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/10-1262.webp",
+          "bytes": 22336
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/11.jpg": {
+      "w": 1024,
+      "h": 576,
+      "bytes": 200424,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/11-600.webp",
+          "bytes": 49606
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/11-1024.webp",
+          "bytes": 131464
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/12.jpg": {
+      "w": 1200,
+      "h": 608,
+      "bytes": 46689,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/12-600.webp",
+          "bytes": 9554
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/12-1200.webp",
+          "bytes": 21308
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/13.jpg": {
+      "w": 1200,
+      "h": 1068,
+      "bytes": 268239,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/13-600.webp",
+          "bytes": 75542
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/13-1200.webp",
+          "bytes": 203054
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/14.jpg": {
+      "w": 675,
+      "h": 1200,
+      "bytes": 165713,
+      "variants": [
+        {
+          "w": 675,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/14-675.webp",
+          "bytes": 83568
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/15.jpg": {
+      "w": 1200,
+      "h": 675,
+      "bytes": 183434,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/15-600.webp",
+          "bytes": 32620
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/15-1200.webp",
+          "bytes": 97250
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/16.jpg": {
+      "w": 1200,
+      "h": 900,
+      "bytes": 189031,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/16-600.webp",
+          "bytes": 35650
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/16-1200.webp",
+          "bytes": 86602
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/17.jpg": {
+      "w": 1200,
+      "h": 849,
+      "bytes": 206171,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/17-600.webp",
+          "bytes": 43304
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/17-1200.webp",
+          "bytes": 99818
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/18.jpg": {
+      "w": 854,
+      "h": 1200,
+      "bytes": 213650,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/18-600.webp",
+          "bytes": 70134
+        },
+        {
+          "w": 854,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/18-854.webp",
+          "bytes": 106896
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/19.jpg": {
+      "w": 675,
+      "h": 1200,
+      "bytes": 184419,
+      "variants": [
+        {
+          "w": 675,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/19-675.webp",
+          "bytes": 95148
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/20.jpg": {
+      "w": 1200,
+      "h": 675,
+      "bytes": 218944,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/20-600.webp",
+          "bytes": 48228
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/20-1200.webp",
+          "bytes": 128130
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/21.jpg": {
+      "w": 1200,
+      "h": 672,
+      "bytes": 39164,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/21-600.webp",
+          "bytes": 8086
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/21-1200.webp",
+          "bytes": 17010
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/22.jpg": {
+      "w": 367,
+      "h": 600,
+      "bytes": 29557,
+      "variants": [
+        {
+          "w": 367,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/22-367.webp",
+          "bytes": 15690
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/23.jpg": {
+      "w": 1106,
+      "h": 720,
+      "bytes": 160536,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/23-600.webp",
+          "bytes": 46450
+        },
+        {
+          "w": 1106,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/23-1106.webp",
+          "bytes": 114114
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/24.jpg": {
+      "w": 720,
+      "h": 501,
+      "bytes": 126492,
+      "variants": [
+        {
+          "w": 720,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/24-720.webp",
+          "bytes": 86210
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/25.jpg": {
+      "w": 1200,
+      "h": 712,
+      "bytes": 216479,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/25-600.webp",
+          "bytes": 46198
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/25-1200.webp",
+          "bytes": 125704
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/26.jpg": {
+      "w": 899,
+      "h": 720,
+      "bytes": 117375,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/26-600.webp",
+          "bytes": 32514
+        },
+        {
+          "w": 899,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/26-899.webp",
+          "bytes": 61436
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/27.jpg": {
+      "w": 944,
+      "h": 720,
+      "bytes": 180781,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/27-600.webp",
+          "bytes": 43726
+        },
+        {
+          "w": 944,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/27-944.webp",
+          "bytes": 105176
+        }
+      ]
+    },
+    "/images/blog/kaiyou-vtuber-economy-news/28.jpg": {
+      "w": 1200,
+      "h": 675,
+      "bytes": 188035,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/28-600.webp",
+          "bytes": 30178
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/kaiyou-vtuber-economy-news/28-1200.webp",
+          "bytes": 99690
         }
       ]
     },
