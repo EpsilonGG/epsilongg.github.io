@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-12T02:36:36.470Z",
+  "generatedAt": "2026-12-12T05:17:16.756Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -24201,6 +24201,281 @@
           "w": 800,
           "src": "/images/blog/mistilteinn-debanking/01-800.webp",
           "bytes": 51804
+        }
+      ]
+    },
+    "/images/blog/nasu-kinoko-visual-novel-interview/01.jpg": {
+      "w": 1414,
+      "h": 1876,
+      "bytes": 317002,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/01-600.webp",
+          "bytes": 73292
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/01-960.webp",
+          "bytes": 128460
+        },
+        {
+          "w": 1414,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/01-1414.webp",
+          "bytes": 199066
+        }
+      ]
+    },
+    "/images/blog/nasu-kinoko-visual-novel-interview/02.jpg": {
+      "w": 817,
+      "h": 817,
+      "bytes": 38271,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/02-600.webp",
+          "bytes": 17812
+        },
+        {
+          "w": 817,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/02-817.webp",
+          "bytes": 23798
+        }
+      ]
+    },
+    "/images/blog/nasu-kinoko-visual-novel-interview/03.jpg": {
+      "w": 1068,
+      "h": 1068,
+      "bytes": 54546,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/03-600.webp",
+          "bytes": 17308
+        },
+        {
+          "w": 1068,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/03-1068.webp",
+          "bytes": 32410
+        }
+      ]
+    },
+    "/images/blog/nasu-kinoko-visual-novel-interview/04.jpg": {
+      "w": 800,
+      "h": 600,
+      "bytes": 54508,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/04-600.webp",
+          "bytes": 24226
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/04-800.webp",
+          "bytes": 34874
+        }
+      ]
+    },
+    "/images/blog/nasu-kinoko-visual-novel-interview/05.jpg": {
+      "w": 800,
+      "h": 600,
+      "bytes": 38309,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/05-600.webp",
+          "bytes": 16592
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/05-800.webp",
+          "bytes": 23534
+        }
+      ]
+    },
+    "/images/blog/nasu-kinoko-visual-novel-interview/06.jpg": {
+      "w": 800,
+      "h": 600,
+      "bytes": 47953,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/06-600.webp",
+          "bytes": 19170
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/06-800.webp",
+          "bytes": 27540
+        }
+      ]
+    },
+    "/images/blog/nasu-kinoko-visual-novel-interview/07.jpg": {
+      "w": 1600,
+      "h": 2181,
+      "bytes": 367655,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/07-600.webp",
+          "bytes": 66760
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/07-960.webp",
+          "bytes": 127694
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/07-1600.webp",
+          "bytes": 236296
+        }
+      ]
+    },
+    "/images/blog/nasu-kinoko-visual-novel-interview/08.jpg": {
+      "w": 1000,
+      "h": 750,
+      "bytes": 108903,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/08-600.webp",
+          "bytes": 39324
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/08-1000.webp",
+          "bytes": 74226
+        }
+      ]
+    },
+    "/images/blog/nasu-kinoko-visual-novel-interview/09.jpg": {
+      "w": 800,
+      "h": 600,
+      "bytes": 36609,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/09-600.webp",
+          "bytes": 14410
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/09-800.webp",
+          "bytes": 21414
+        }
+      ]
+    },
+    "/images/blog/nasu-kinoko-visual-novel-interview/10.jpg": {
+      "w": 1500,
+      "h": 1483,
+      "bytes": 287210,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/10-600.webp",
+          "bytes": 60026
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/10-960.webp",
+          "bytes": 107016
+        },
+        {
+          "w": 1500,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/10-1500.webp",
+          "bytes": 185738
+        }
+      ]
+    },
+    "/images/blog/nasu-kinoko-visual-novel-interview/11.jpg": {
+      "w": 1000,
+      "h": 1250,
+      "bytes": 110276,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/11-600.webp",
+          "bytes": 34766
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/11-1000.webp",
+          "bytes": 69164
+        }
+      ]
+    },
+    "/images/blog/nasu-kinoko-visual-novel-interview/12.jpg": {
+      "w": 1372,
+      "h": 1029,
+      "bytes": 197045,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/12-600.webp",
+          "bytes": 48040
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/12-960.webp",
+          "bytes": 85922
+        },
+        {
+          "w": 1372,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/12-1372.webp",
+          "bytes": 132352
+        }
+      ]
+    },
+    "/images/blog/nasu-kinoko-visual-novel-interview/13.jpg": {
+      "w": 875,
+      "h": 525,
+      "bytes": 54292,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/13-600.webp",
+          "bytes": 21258
+        },
+        {
+          "w": 875,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/13-875.webp",
+          "bytes": 35300
+        }
+      ]
+    },
+    "/images/blog/nasu-kinoko-visual-novel-interview/14.jpg": {
+      "w": 1600,
+      "h": 1200,
+      "bytes": 165986,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/14-600.webp",
+          "bytes": 31872
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/14-960.webp",
+          "bytes": 55268
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/14-1600.webp",
+          "bytes": 96120
+        }
+      ]
+    },
+    "/images/blog/nasu-kinoko-visual-novel-interview/15.jpg": {
+      "w": 516,
+      "h": 731,
+      "bytes": 104678,
+      "variants": [
+        {
+          "w": 516,
+          "src": "/images/blog/nasu-kinoko-visual-novel-interview/15-516.webp",
+          "bytes": 86254
         }
       ]
     },
