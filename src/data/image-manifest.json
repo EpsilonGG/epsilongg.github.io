@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-12T05:58:40.834Z",
+  "generatedAt": "2026-12-12T16:40:10.732Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -4882,6 +4882,697 @@
           "w": 1280,
           "src": "/images/blog/bugbug-sca-interview/11-1280.webp",
           "bytes": 118166
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/01.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 267754,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/01-600.webp",
+          "bytes": 72920
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/01-960.webp",
+          "bytes": 147518
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/01-1280.webp",
+          "bytes": 219596
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/02.jpg": {
+      "w": 1117,
+      "h": 800,
+      "bytes": 167883,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/02-600.webp",
+          "bytes": 65234
+        },
+        {
+          "w": 1117,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/02-1117.webp",
+          "bytes": 149588
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/03.jpg": {
+      "w": 716,
+      "h": 490,
+      "bytes": 89237,
+      "variants": [
+        {
+          "w": 716,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/03-716.webp",
+          "bytes": 71446
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/04.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 267882,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/04-600.webp",
+          "bytes": 72930
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/04-960.webp",
+          "bytes": 147552
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/04-1280.webp",
+          "bytes": 217550
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/05.jpg": {
+      "w": 768,
+      "h": 432,
+      "bytes": 39650,
+      "variants": [
+        {
+          "w": 768,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/05-768.webp",
+          "bytes": 23038
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/06.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 129851,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/06-600.webp",
+          "bytes": 30380
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/06-960.webp",
+          "bytes": 59390
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/06-1280.webp",
+          "bytes": 89006
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/07.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 267949,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/07-600.webp",
+          "bytes": 73632
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/07-960.webp",
+          "bytes": 147628
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/07-1280.webp",
+          "bytes": 217606
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/08.jpg": {
+      "w": 1000,
+      "h": 1410,
+      "bytes": 219529,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/08-600.webp",
+          "bytes": 77522
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/08-1000.webp",
+          "bytes": 151824
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/09.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 133251,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/09-600.webp",
+          "bytes": 31272
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/09-960.webp",
+          "bytes": 62180
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/09-1280.webp",
+          "bytes": 91562
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/10.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 267576,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/10-600.webp",
+          "bytes": 73468
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/10-960.webp",
+          "bytes": 148172
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/10-1280.webp",
+          "bytes": 218136
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/11.jpg": {
+      "w": 800,
+      "h": 450,
+      "bytes": 59521,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/11-600.webp",
+          "bytes": 29104
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/11-800.webp",
+          "bytes": 42970
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/12.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 128060,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/12-600.webp",
+          "bytes": 30196
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/12-960.webp",
+          "bytes": 58244
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/12-1280.webp",
+          "bytes": 87716
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/13.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 267817,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/13-600.webp",
+          "bytes": 72964
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/13-960.webp",
+          "bytes": 147392
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/13-1280.webp",
+          "bytes": 219710
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/14.jpg": {
+      "w": 800,
+      "h": 450,
+      "bytes": 39466,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/14-600.webp",
+          "bytes": 16912
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/14-800.webp",
+          "bytes": 24456
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/15.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 117633,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/15-600.webp",
+          "bytes": 27504
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/15-960.webp",
+          "bytes": 54402
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/15-1280.webp",
+          "bytes": 80130
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/16.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 267817,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/16-600.webp",
+          "bytes": 73066
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/16-960.webp",
+          "bytes": 147556
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/16-1280.webp",
+          "bytes": 219606
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/17.jpg": {
+      "w": 800,
+      "h": 450,
+      "bytes": 57996,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/17-600.webp",
+          "bytes": 27626
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/17-800.webp",
+          "bytes": 40950
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/18.jpg": {
+      "w": 800,
+      "h": 450,
+      "bytes": 95397,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/18-600.webp",
+          "bytes": 49590
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/18-800.webp",
+          "bytes": 75718
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/19.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 267272,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/19-600.webp",
+          "bytes": 73774
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/19-960.webp",
+          "bytes": 147860
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/19-1280.webp",
+          "bytes": 217924
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/20.jpg": {
+      "w": 680,
+      "h": 357,
+      "bytes": 45962,
+      "variants": [
+        {
+          "w": 680,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/20-680.webp",
+          "bytes": 34112
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/21.jpg": {
+      "w": 800,
+      "h": 418,
+      "bytes": 81198,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/21-600.webp",
+          "bytes": 41660
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/21-800.webp",
+          "bytes": 59310
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/22.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 267575,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/22-600.webp",
+          "bytes": 72860
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/22-960.webp",
+          "bytes": 147414
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/22-1280.webp",
+          "bytes": 219538
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/23.jpg": {
+      "w": 680,
+      "h": 357,
+      "bytes": 45962,
+      "variants": [
+        {
+          "w": 680,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/23-680.webp",
+          "bytes": 34112
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/24.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 146937,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/24-600.webp",
+          "bytes": 30670
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/24-960.webp",
+          "bytes": 58826
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/24-1280.webp",
+          "bytes": 82158
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/25.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 267324,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/25-600.webp",
+          "bytes": 73786
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/25-960.webp",
+          "bytes": 147826
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/25-1280.webp",
+          "bytes": 217908
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/26.png": {
+      "w": 380,
+      "h": 120,
+      "bytes": 92634,
+      "variants": [
+        {
+          "w": 380,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/26-380.webp",
+          "bytes": 15734
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/27.png": {
+      "w": 380,
+      "h": 120,
+      "bytes": 92904,
+      "variants": [
+        {
+          "w": 380,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/27-380.webp",
+          "bytes": 15890
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/28.jpg": {
+      "w": 800,
+      "h": 450,
+      "bytes": 59900,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/28-600.webp",
+          "bytes": 28884
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/28-800.webp",
+          "bytes": 41096
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/29.jpg": {
+      "w": 677,
+      "h": 357,
+      "bytes": 38024,
+      "variants": [
+        {
+          "w": 677,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/29-677.webp",
+          "bytes": 27638
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/30.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 267256,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/30-600.webp",
+          "bytes": 73336
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/30-960.webp",
+          "bytes": 148056
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/30-1280.webp",
+          "bytes": 218078
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/31.jpg": {
+      "w": 800,
+      "h": 450,
+      "bytes": 49243,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/31-600.webp",
+          "bytes": 21616
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/31-800.webp",
+          "bytes": 31052
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/32.jpg": {
+      "w": 1600,
+      "h": 900,
+      "bytes": 246214,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/32-600.webp",
+          "bytes": 52790
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/32-960.webp",
+          "bytes": 95372
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/32-1600.webp",
+          "bytes": 166514
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/33.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 267513,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/33-600.webp",
+          "bytes": 73416
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/33-960.webp",
+          "bytes": 147538
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/33-1280.webp",
+          "bytes": 219420
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/34.jpg": {
+      "w": 716,
+      "h": 490,
+      "bytes": 79233,
+      "variants": [
+        {
+          "w": 716,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/34-716.webp",
+          "bytes": 59668
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/35.jpg": {
+      "w": 1108,
+      "h": 1477,
+      "bytes": 232009,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/35-600.webp",
+          "bytes": 73364
+        },
+        {
+          "w": 1108,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/35-1108.webp",
+          "bytes": 163918
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/36.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 268148,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/36-600.webp",
+          "bytes": 74098
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/36-960.webp",
+          "bytes": 148596
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/36-1280.webp",
+          "bytes": 218892
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/37.jpg": {
+      "w": 679,
+      "h": 465,
+      "bytes": 58788,
+      "variants": [
+        {
+          "w": 679,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/37-679.webp",
+          "bytes": 41706
+        }
+      ]
+    },
+    "/images/blog/bugbug-watanabe-ryoichi-columns/38.jpg": {
+      "w": 1028,
+      "h": 910,
+      "bytes": 93975,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/38-600.webp",
+          "bytes": 33834
+        },
+        {
+          "w": 1028,
+          "src": "/images/blog/bugbug-watanabe-ryoichi-columns/38-1028.webp",
+          "bytes": 62298
         }
       ]
     },
