@@ -406,6 +406,8 @@ source: ai
 
 把《日经科学》或《Newton》，和《聊斋志异》或《远野物语》合在一起，应该就能做出奇异的世界观！上吧！
 
+<div data-pagefind-ignore>
+
 ## 原载目录
 
 - [汇总帖：渡辺僚一の創作術　まとめ](https://www.fanbox.cc/@watanabekobi/posts/11046186)
@@ -417,6 +419,8 @@ source: ai
 - [第 6 回：ストーリーの作り方３　オカルト的創作法](https://www.fanbox.cc/@watanabekobi/posts/11064474)
 - [第 7 回：世界観の作り方１　世界観を作りたいのか、はっきり言ってやれ、コラ！](https://www.fanbox.cc/@watanabekobi/posts/11077414)
 - [第 8 回：世界観の作り方２　変わった世界観を作りたければ『日経サイエンス』と『聊斎志異』を読むといい](https://www.fanbox.cc/@watanabekobi/posts/11083655)
+
+</div>
 
 [^1]: 《苍之彼方的四重奏》。sprite 于 2014 年 11 月 28 日发售的 18 禁 PC 游戏。
 [^2]: 《冬は幻の鏡》。半端マニアソフト 于 2003 年 8 月 17 日发售的 18 禁 PC 游戏。
