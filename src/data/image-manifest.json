@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-12T05:17:16.756Z",
+  "generatedAt": "2026-12-12T05:58:40.834Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -24476,6 +24476,258 @@
           "w": 516,
           "src": "/images/blog/nasu-kinoko-visual-novel-interview/15-516.webp",
           "bytes": 86254
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/01.jpg": {
+      "w": 540,
+      "h": 359,
+      "bytes": 32355,
+      "variants": [
+        {
+          "w": 540,
+          "src": "/images/blog/netokaru-music-interviews-2012/01-540.webp",
+          "bytes": 23494
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/02.jpg": {
+      "w": 496,
+      "h": 476,
+      "bytes": 26350,
+      "variants": [
+        {
+          "w": 496,
+          "src": "/images/blog/netokaru-music-interviews-2012/02-496.webp",
+          "bytes": 19368
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/03.jpg": {
+      "w": 540,
+      "h": 334,
+      "bytes": 23606,
+      "variants": [
+        {
+          "w": 540,
+          "src": "/images/blog/netokaru-music-interviews-2012/03-540.webp",
+          "bytes": 17640
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/04.jpg": {
+      "w": 160,
+      "h": 159,
+      "bytes": 6740,
+      "variants": [
+        {
+          "w": 160,
+          "src": "/images/blog/netokaru-music-interviews-2012/04-160.webp",
+          "bytes": 5216
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/05.jpg": {
+      "w": 540,
+      "h": 360,
+      "bytes": 25533,
+      "variants": [
+        {
+          "w": 540,
+          "src": "/images/blog/netokaru-music-interviews-2012/05-540.webp",
+          "bytes": 18148
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/06.jpg": {
+      "w": 500,
+      "h": 332,
+      "bytes": 37816,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/netokaru-music-interviews-2012/06-500.webp",
+          "bytes": 31406
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/07.jpg": {
+      "w": 500,
+      "h": 333,
+      "bytes": 29665,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/netokaru-music-interviews-2012/07-500.webp",
+          "bytes": 22110
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/08.jpg": {
+      "w": 500,
+      "h": 332,
+      "bytes": 32673,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/netokaru-music-interviews-2012/08-500.webp",
+          "bytes": 25710
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/09.jpg": {
+      "w": 500,
+      "h": 332,
+      "bytes": 28445,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/netokaru-music-interviews-2012/09-500.webp",
+          "bytes": 20058
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/10.jpg": {
+      "w": 500,
+      "h": 332,
+      "bytes": 34710,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/netokaru-music-interviews-2012/10-500.webp",
+          "bytes": 27382
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/11.jpg": {
+      "w": 500,
+      "h": 332,
+      "bytes": 26378,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/netokaru-music-interviews-2012/11-500.webp",
+          "bytes": 18960
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/12.jpg": {
+      "w": 500,
+      "h": 332,
+      "bytes": 29602,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/netokaru-music-interviews-2012/12-500.webp",
+          "bytes": 22602
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/13.jpg": {
+      "w": 500,
+      "h": 333,
+      "bytes": 34497,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/netokaru-music-interviews-2012/13-500.webp",
+          "bytes": 27260
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/14.jpg": {
+      "w": 159,
+      "h": 160,
+      "bytes": 5778,
+      "variants": [
+        {
+          "w": 159,
+          "src": "/images/blog/netokaru-music-interviews-2012/14-159.webp",
+          "bytes": 4446
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/15.jpg": {
+      "w": 540,
+      "h": 360,
+      "bytes": 34770,
+      "variants": [
+        {
+          "w": 540,
+          "src": "/images/blog/netokaru-music-interviews-2012/15-540.webp",
+          "bytes": 25756
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/16.jpg": {
+      "w": 500,
+      "h": 333,
+      "bytes": 24463,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/netokaru-music-interviews-2012/16-500.webp",
+          "bytes": 16734
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/17.jpg": {
+      "w": 500,
+      "h": 333,
+      "bytes": 18053,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/netokaru-music-interviews-2012/17-500.webp",
+          "bytes": 11670
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/18.jpg": {
+      "w": 500,
+      "h": 333,
+      "bytes": 14706,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/netokaru-music-interviews-2012/18-500.webp",
+          "bytes": 8254
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/19.jpg": {
+      "w": 500,
+      "h": 333,
+      "bytes": 15102,
+      "variants": [
+        {
+          "w": 500,
+          "src": "/images/blog/netokaru-music-interviews-2012/19-500.webp",
+          "bytes": 9460
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/20.jpg": {
+      "w": 160,
+      "h": 160,
+      "bytes": 9365,
+      "variants": [
+        {
+          "w": 160,
+          "src": "/images/blog/netokaru-music-interviews-2012/20-160.webp",
+          "bytes": 8376
+        }
+      ]
+    },
+    "/images/blog/netokaru-music-interviews-2012/21.jpg": {
+      "w": 160,
+      "h": 160,
+      "bytes": 9365,
+      "variants": [
+        {
+          "w": 160,
+          "src": "/images/blog/netokaru-music-interviews-2012/21-160.webp",
+          "bytes": 8376
         }
       ]
     },
