@@ -36,7 +36,7 @@ puts the instances that served HTML in the 2026-11-23 probe first.
 Usage
 -----
     python scripts/gplus_replies.py --out out/gplus/replies
-    python scripts/gplus_replies.py --handles youtan0309,cloud668 --proxy http://127.0.0.1:7897
+    python scripts/gplus_replies.py --handles youtan0309,cloud668 --proxy http://127.0.0.1:7890
     python scripts/gplus_replies.py --no-threads   # authored replies only
 """
 from __future__ import annotations
@@ -54,16 +54,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_ROSTER = ROOT / "src" / "config" / "gplus-roster.json"
-# HTML-capable instances first. Probed through 127.0.0.1:7897 on 2026-11-25:
-# nitter.cf, nitter.gq, xitter.gq and teapawt.org all returned 200 with 15
-# timeline-item divs on /akibablog. Not reused here: jaydenha.uk is dead,
-# meowing.monster serves an Anubis challenge, goyimx.com answers 418 on HTML.
-ENDPOINTS = [
-    "https://nitter.cf",
-    "https://nitter.gq",
-    "https://xitter.gq",
-    "https://teapawt.org",
-]
+# Endpoint list lives in gplus_fetch.py so RSS/HTML share one source of truth.
+# 2026-11-25: the four Teapawt-family hosts served 15 timeline-item divs.
+# 2026-12-12: all four ask a Cloudflare Turnstile "Quick check"; the other
+# endpoints answer "RSS/profile views disabled" or challenges. See
+# README/reports/nitter-outage-2026-12-12.md for the full probe table.
 STATUS_RE = re.compile(r"/status/(\d+)")
 HANDLE_RE = re.compile(r"@([A-Za-z0-9_]{1,15})")
 DATE_RE = re.compile(
@@ -75,7 +70,7 @@ _DATE_SENTINEL = re.compile(r"^[A-Z][a-z]{2}\s+\d{1,2},")
 
 # Imported from the sibling module so proxy detection stays a single source of
 # truth. Running as a script puts scripts/ on sys.path; tests do the same.
-from gplus_fetch import UA, build_opener, pick_proxy  # noqa: E402
+from gplus_fetch import ENDPOINTS, UA, build_opener, pick_proxy  # noqa: E402
 
 
 def parse_nitter_date(raw: str) -> str | None:

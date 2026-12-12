@@ -4,10 +4,10 @@ The Gplus daily uses the full list 1-1 account set: creator / brand / info
 handles, with the gal-daily "other" account (jita_gf) and all B站 accounts
 excluded by construction (they are not in the roster).
 
-The local machine cannot reach Nitter through the default proxy; the working
-route is http://127.0.0.1:7897. CI runners reach Nitter directly. This script
-therefore accepts --proxy and defaults to auto: use 7897 if it answers, else
-no proxy.
+The local machine reaches Nitter through a Clash HTTP proxy; the working port
+drifts (7897 until 2026-12-09, 7890 from 2026-12-10). CI runners reach Nitter
+directly. This script accepts --proxy and defaults to auto: probe the known
+local proxy, else use no proxy.
 
 Output: one JSONL per fetch run under out/gplus/raw/, keyed by handle. Parsing
 is deliberately shared with the X-Reader RSS shape so the normalizer can
@@ -15,7 +15,9 @@ reuse the same field names.
 
 Usage:
     python scripts/gplus_fetch.py --concurrency 12 --out out/gplus/raw
-    python scripts/gplus_fetch.py --handles foo,bar --proxy http://127.0.0.1:7897
+    python scripts/gplus_fetch.py --handles foo,bar --proxy http://127.0.0.1:7890
+    python scripts/gplus_fetch.py --probe            # list endpoints that really serve RSS
+    python scripts/gplus_fetch.py --probe-html       # same, for timeline HTML
 """
 from __future__ import annotations
 
@@ -37,21 +39,60 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_ROSTER = ROOT / "src" / "config" / "gplus-roster.json"
 # Order matters: the first endpoint is tried for every handle, so a dead host
-# at the front costs one full timeout per account (403 x 20s / 12 threads ~ 11
-# minutes). Probed through 127.0.0.1:7897 on 2026-11-25 with real roster handles:
-# nitter.cf 1.5s, nitter.gq 1.5s, xitter.gq 1.5s, teapawt.org 1.7s all returned
-# 20 RSS items; jaydenha.uk is dead and nitter.meowing.monster is slow (9s) and
-# intermittently 404/429, so it stays last. The three new hosts are Teapawt
-# siblings: host-level fallbacks, not independent upstreams.
+# at the front costs one full timeout per account.
+#
+# 2026-11-25: nitter.cf / nitter.gq / xitter.gq / teapawt.org all served 20 RSS
+# items through 7897. 2026-12-12: ALL FOUR are behind the same Teapawt Cloudflare
+# "Quick check" (HTTP 429 + Turnstile) -- they are one operator, not four
+# independent upstreams, so failover among them cannot help. Keep them at the
+# front in case the challenge lifts, but never assume they are alive: run --probe.
+#
+# The hosts appended below answered 200 on 2026-12-12 but are NOT usable yet:
+# Anubis PoW instances disable RSS/profile views; xnotme/xxcancel are HTML
+# redirectors. They are kept as low-priority fallbacks so a config change can
+# re-enable them without another code edit. See README/reports/nitter-outage-2026-12-12.md.
 ENDPOINTS = [
+    # User-reported HTML-capable hosts (2026-12-12). All four are Teapawt
+    # siblings: a Cloudflare "Quick check" may be standing in front of the
+    # timeline HTML, so a browser-passed session can work even when RSS 429s.
     "https://nitter.cf",
     "https://nitter.gq",
     "https://xitter.gq",
     "https://teapawt.org",
+    "https://xitter.cf",
+    # User-reported RSS backup: unhealthy as an RSS source on 2026-12-12,
+    # but worth keeping as a last-resort HTML fallback.
+    "https://nitter.netbub.com",
     "https://nitter.meowing.monster",
+    "https://nitter.xitter.cc",
+    "https://xnologin.com",
+    "https://shi.meowing.de",
+    "https://nitter.tiekoetter.is",
+    "https://ruf.st",
+    # User-requested 2026-12-12: passes its JS check in a real browser but
+    # currently answers "Our shabbos goys are all busy" (rate limited) for
+    # every roster handle. Keep last; --probe decides when it is really back.
+    "https://goyimx.com",
+]
+# New candidates from the 2026-12-12 survey. None served real RSS then; do not
+# promote to ENDPOINTS until --probe reports a non-zero item count.
+CANDIDATES = [
+    "https://teapaw.org",
+    "https://teapawt.net",
+    "https://xnotme.com",
+    "https://xxcancel.com",
+    "https://nitter.mie.foundation",
+    "https://nitter.r4fo.com",
+    "https://nitter.privacyredirect.com",
+    "https://nitter.click",
+    "https://nitter.catsarch.com",
+    "https://shitter.thepixora.com",
 ]
 UA = "Mozilla/5.0 (compatible; GplusFetch/1.0)"
-LOCAL_PROXY = "http://127.0.0.1:7897"
+LOCAL_PROXY = "http://127.0.0.1:7890"
+# Clash keeps moving: 7897 (<=2026-12-09) -> 7890 (12-10..12-12 morning) ->
+# gone (12-12 10:20). Probe every known port before falling back to direct.
+FALLBACK_PROXIES = ["http://127.0.0.1:7897", os.environ.get("HTTPS_PROXY"), os.environ.get("https_proxy")]
 
 
 def pick_proxy(explicit: str | None) -> str | None:
@@ -64,19 +105,24 @@ def pick_proxy(explicit: str | None) -> str | None:
     """
     if explicit:
         return explicit
-    handler = urllib.request.ProxyHandler({"http": LOCAL_PROXY, "https": LOCAL_PROXY})
-    opener = urllib.request.build_opener(handler)
-    # Try the known-good instance first; any HTTP response (even 403/429) proves
-    # the proxy tunnel works, so treat HTTPError as success too.
-    for base in ENDPOINTS:
+    for proxy in [LOCAL_PROXY, *FALLBACK_PROXIES, None]:
+        if proxy == "":
+            continue
+        handler = (
+            urllib.request.ProxyHandler({"http": proxy, "https": proxy})
+            if proxy else urllib.request.ProxyHandler({})
+        )
+        opener = urllib.request.build_opener(handler)
+        # A single endpoint is enough: we are testing the tunnel, not the
+        # instance. Any HTTP response (even 403/429) proves the route works.
+        base = ENDPOINTS[0]
         try:
-            with opener.open(urllib.request.Request(base, headers={"User-Agent": UA}), timeout=8):
-                return LOCAL_PROXY
+            with opener.open(urllib.request.Request(base, headers={"User-Agent": UA}), timeout=6):
+                return proxy
         except urllib.error.HTTPError:
-            return LOCAL_PROXY
+            return proxy
         except Exception:
             continue
-    # Proxy not usable. Direct may work on CI (documented), so fall back to it.
     return None
 
 
@@ -241,6 +287,61 @@ def fetch_one(handle: str, proxy: str | None, out_dir: Path, retries: int = 2) -
     return {"handle": handle, "status": "error", "items": 0, "errors": errors[:2]}
 
 
+def probe_endpoints(proxy: str | None, handle: str, timeout: float = 12) -> list[dict]:
+    """Check which configured/candidate endpoints really serve RSS items.
+
+    An HTTP 200 is not enough: the 2026-12-12 survey found Anubis pages,
+    "RSS feed is disabled" pages and Nitter error pages all answering 200.
+    Only a non-zero parsed item count counts as usable.
+    """
+    opener = build_opener(proxy)
+    report = []
+    for base in [*ENDPOINTS, *CANDIDATES]:
+        url = f"{base}/{handle}/rss"
+        entry = {"endpoint": base, "status": "error", "items": 0, "detail": ""}
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml,application/xml"})
+            with opener.open(req, timeout=timeout) as resp:
+                raw = resp.read()
+                entry["status"] = f"http-{resp.status}"
+            try:
+                entry["items"] = len(parse_rss(raw, handle))
+            except Exception as exc:
+                entry["detail"] = f"not RSS: {type(exc).__name__}"
+        except urllib.error.HTTPError as exc:
+            entry["status"] = f"http-{exc.code}"
+        except Exception as exc:
+            entry["detail"] = type(exc).__name__
+        report.append(entry)
+    return report
+
+
+def probe_html_endpoints(proxy: str | None, handle: str, timeout: float = 12) -> list[dict]:
+    """Count timeline items on the HTML route (the RSS route can be dead while
+    the profile page still renders, and vice versa)."""
+    opener = build_opener(proxy)
+    report = []
+    for base in [*ENDPOINTS, *CANDIDATES]:
+        entry = {"endpoint": base, "status": "error", "timeline": 0, "detail": ""}
+        try:
+            req = urllib.request.Request(
+                f"{base}/{handle}",
+                headers={"User-Agent": UA, "Accept": "text/html"},
+            )
+            with opener.open(req, timeout=timeout) as resp:
+                raw = resp.read().decode("utf-8", "replace")
+                entry["status"] = f"http-{resp.status}"
+            entry["timeline"] = raw.count("timeline-item")
+            if not entry["timeline"]:
+                entry["detail"] = "no timeline items (challenge/error page?)"
+        except urllib.error.HTTPError as exc:
+            entry["status"] = f"http-{exc.code}"
+        except Exception as exc:
+            entry["detail"] = type(exc).__name__
+        report.append(entry)
+    return report
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Fetch Gplus roster from Nitter RSS in parallel")
     ap.add_argument("--roster", type=Path, default=DEFAULT_ROSTER)
@@ -249,15 +350,55 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--concurrency", type=int, default=12)
     ap.add_argument("--proxy", default="auto", help="proxy URL, 'auto', or 'none'")
     ap.add_argument("--retries", type=int, default=1)
+    ap.add_argument("--reuse-xreader", action="store_true", help="pre-seed raw cache from fresh X-Reader items")
+    ap.add_argument("--item-days", type=float, default=3, help="max item age for reuse (days)")
+    ap.add_argument("--fetched-hours", type=float, default=12, help="max X-Reader fetch age for reuse (hours)")
+    ap.add_argument("--probe", action="store_true", help="report endpoints that really serve RSS, then exit")
+    ap.add_argument("--probe-html", action="store_true", help="report endpoints that really serve timeline HTML, then exit")
     args = ap.parse_args(argv)
 
     proxy = pick_proxy(None if args.proxy == "auto" else (None if args.proxy == "none" else args.proxy))
     roster = json.loads(args.roster.read_text(encoding="utf-8"))["accounts"]
+    if args.probe or args.probe_html:
+        handle = args.handles.split(",")[0].strip() if args.handles else roster[0]["handle"]
+        if args.probe_html:
+            report = probe_html_endpoints(proxy, handle)
+            for row in report:
+                print(f"{row['endpoint']:42s} {row['status']:10s} timeline={row['timeline']:3d} {row['detail']}")
+            return 0 if any(row["timeline"] for row in report) else 1
+        report = probe_endpoints(proxy, handle)
+        for row in report:
+            print(f"{row['endpoint']:42s} {row['status']:10s} items={row['items']:3d} {row['detail']}")
+        return 0 if any(row["items"] for row in report) else 1
     handles = [a["handle"] for a in roster]
     if args.handles:
         wanted = {h.strip().lower() for h in args.handles.split(",") if h.strip()}
         handles = [h for h in handles if h.lower() in wanted]
     args.out.mkdir(parents=True, exist_ok=True)
+
+    reuse_manifest = None
+    if args.reuse_xreader:
+        # Reused handles already have a raw cache file, so fetch_one() treats
+        # them as cached and skips HTTP entirely. Must run before futures.
+        try:
+            import gplus_reuse
+
+            reuse_summary = gplus_reuse.reuse_fetched(
+                ROOT,
+                args.roster,
+                args.out,
+                item_days=args.item_days,
+                fetched_hours=args.fetched_hours,
+                handles=handles,
+            )
+            reuse_manifest = json.loads((args.out / "reuse-manifest.json").read_text(encoding="utf-8"))
+            # Keep the circuit breaker meaningful: cached (reused) results are
+            # not "ok", so schedule live fetches first when reuse is enabled.
+            reused = {h.lower() for h in reuse_manifest.get("handles", {})}
+            handles.sort(key=lambda h: h.lower() in reused)
+            print(f"  reuse: {reuse_summary['reused']} handles", file=sys.stderr)
+        except Exception as exc:
+            print(f"reuse skipped: {type(exc).__name__}: {exc}", file=sys.stderr)
 
     results = []
     aborted = False
@@ -297,6 +438,8 @@ def main(argv: list[str] | None = None) -> int:
         "items": sum(r["items"] for r in ok + cached),
         "errors": [{"handle": r["handle"], "detail": r.get("errors")} for r in err[:20]],
     }
+    if args.reuse_xreader:
+        summary["reused"] = len((reuse_manifest or {}).get("handles", {}))
     (args.out / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(summary, ensure_ascii=False, indent=1))
     return 0 if ok or cached else 1
