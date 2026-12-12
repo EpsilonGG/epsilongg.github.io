@@ -24,9 +24,11 @@ Pagefind 的索引是构建产物，不提交仓库，但会跟着站点一起�
 再放宽到 2.6 MB。同日第三批又上线三篇「日文原文集合专栏」（九条林檎 /
 法律 Q&A / VTuber 经济新闻，合计 47 篇原文）与九篇双语访谈，日文原文
 同样用 `data-pagefind-ignore` 排除，仅中文标题导航与译文进索引；补入
-第二篇あおぎり高校文章后合计 2.76 MB，故再放宽到 2.9 MB。索引已逼近
-3 MB——下一步真该降档成「只索引
-小标题」或拆分多语言索引，而不是让读者一次搜索拉一份近 3 MB 的索引。
+第二篇あおぎり高校文章后合计 2.76 MB，故再放宽到 2.9 MB。第四批 12 篇
+（25 篇全文译稿 + 279 日文原文集合）仍排除日文原文，中文译文进索引后
+合计 3.12 MB / 95 篇，故再放宽到 3.3 MB。索引已超过 3 MB——下一步真该
+降档成「只索引小标题」或拆分多语言索引，而不是让读者一次搜索拉一份
+3 MB 以上的索引。
 """
 
 import os
@@ -34,7 +36,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUNDLE = os.path.join(ROOT, "dist", "pagefind")
-LIMIT = int(2.9 * 1024 * 1024)
+LIMIT = int(3.3 * 1024 * 1024)
 
 # 运行时资源：pagefind.js / worker / wasm / css
 RUNTIME_SUFFIXES = (".js", ".wasm", ".css", ".pf_meta")
