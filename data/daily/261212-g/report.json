@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "issue": {
+    "id": "261212-g",
+    "published_at": "2026-12-13T01:36:30.562943+09:00",
+    "window": {
+      "start": "2026-12-12T00:00:00+09:00",
+      "end": "2026-12-13T00:00:00+09:00"
+    },
+    "status": "confirmed",
+    "confirmed_at": "2026-12-12T16:38:22+00:00"
+  },
+  "counts": {
+    "items": 18,
+    "accounts": 11,
+    "late": 0,
+    "skipped_duplicate": 0
+  },
+  "description": "铃木木乃美在演唱会追加献唱悼念麻枝准，C联合展位公开主视觉，多款作品促销与炼金工厂周年更新。",
+  "highlights": [
+    {
+      "subject": "Perfect Goodbye",
+      "text": "铃木木乃美在京Premium Live首日临时改歌单，追加演唱这首告别曲献给病逝的麻枝准，同场还唱了Key新作主题歌。",
+      "rank": "headline",
+      "sources": [
+        "bilibili:1280930784421609492"
+      ]
+    },
+    {
+      "subject": "Comic Market 109",
+      "text": "FAVORITE与ωstar公布联合展位主视觉：八宝备仁画婚纱雾枝，司田和弘画二阶堂真红与小黑，周边也在筹备。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1280855570919718918",
+        "bilibili:1280856575953600548"
+      ]
+    },
+    {
+      "subject": "炼金工厂",
+      "text": "发售一周年：抢先体验以来数十万玩家、3500余条Steam评价和近5000份工坊蓝图，9月已推出1.0版并开启八折。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1280846867192610929"
+      ]
+    },
+    {
+      "text": "HIKARI FIELD推出五作套装特卖，套装折扣可叠加购买数量减免，已拥有部分作品也能补全购买。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1280614938977501203"
+      ]
+    },
+    {
+      "subject": "HEAVEN BURNS RED",
+      "text": "悠星宣布英文服周末赠送开服二周年礼物：10块SS必得拼图与两张保底9A1S十连券，引发玩家讨论。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1280785240813469704"
+      ]
+    },
+    {
+      "subject": "TrymenT ―献给渴望改变的你― Alpha篇",
+      "text": "官方中文版以22元促销；本作由《Re;LieF～致亲爱的你～》原班人马打造，共享世界观与角色、改用群像剧视角。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1280754095874899972"
+      ]
+    },
+    {
+      "subject": "游魂2-you're the only one-",
+      "text": "国际中文版22元促销，是《游魂-Kiss on my Deity-》时隔八年的正统续作，前作原画师萌木原文武继续负责。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1280846867154862088"
+      ]
+    },
+    {
+      "subject": "青空下的约定― Refine",
+      "text": "海外版44元促销；重制版由丸户史明执笔，加入像素探索、NEKONYAN重绘立绘与每位女主的新片尾曲。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1280939638504030227"
+      ]
+    },
+    {
+      "subject": "Muv-Luv Starter Sale",
+      "text": "Steam促销最高4折，将于13日1:59结束，官方提醒尚未入手的玩家把握最后时间。",
+      "rank": "minor",
+      "sources": [
+        "bilibili:1280893252837310480"
+      ]
+    },
+    {
+      "subject": "你不喜欢主动的女友？",
+      "text": "whisp旗下音声社团Raro公开新作试听，主题是初次在家约会与白河樱乃篇，DLsite已可查到作品页。",
+      "rank": "minor",
+      "sources": [
+        "bilibili:1280877870433959969"
+      ]
+    }
+  ],
+  "insights": [],
+  "interactions": [
+    {
+      "text": "【C联合展位主视觉的双品牌同步发布】两个品牌账号同一天各自公布西馆1233・1234联合展位的主视觉，一方画《美少女万华镜 -被诅咒的传说少女-》雾枝婚纱，另一方画《五彩斑斓的世界》与《樱花萌放》角色。（值得关注：同一展位由两方同步放出不同角色主视觉，能看出C前的联合宣传节奏与作品 lineup。）",
+      "sources": [
+        "bilibili:1280855570919718918",
+        "bilibili:1280856575953600548"
+      ]
+    }
+  ],
+  "works": [
+    "《Summer Pockets Sunnyside Stories》公布新作：主题歌《Luster Piece》由铃木木乃美在京 Premium Live",
+    "《你不喜欢主动的女友？》公布新作：Raro新作试听公开，为「初次在家约会」白河樱乃篇。",
+    "《TrymenT ―献给渴望改变的你― Alpha篇》新进展：官方中文版在HIKARI FIELD商城22元促销，",
+    "《游魂2-you're the only one-》新进展：国际中文版22元促销，为《游魂-Kiss on my",
+    "《炼金工厂》新进展：发售一周年，9月已更新1.0版，周年更新新增两种设备并开启八折特惠。",
+    "《青空下的约定― Refine》新进展：海外版44元促销，重制版加入像素探索系统、重绘立绘与新增片尾曲。"
+  ],
+  "categories": [],
+  "accounts": [
+    "bili_298686071",
+    "bili_3546854253923281",
+    "bili_3690972420508265",
+    "bili_3546948824992722",
+    "bili_3546908003928752",
+    "bili_3546900143802616",
+    "bili_415482785",
+    "bili_41883712",
+    "bili_1436152920",
+    "bili_39471072",
+    "bili_16302815"
+  ],
+  "people": [
+    {
+      "handle": "bili_298686071",
+      "category": "",
+      "summary": "《炼金工厂》发售一周年：抢先体验以来数十万玩家、3500余条Steam评价、近5000份创意工坊蓝图；9月推出1.0。",
+      "via": [],
+      "sources": [
+        "bilibili:1280846867192610929"
+      ]
+    },
+    {
+      "handle": "bili_3546854253923281",
+      "category": "",
+      "summary": "发布武汉Galgame谷店「铃夏学园」15秒路线指引：江汉路中心百货3F，10:00—22:00，主推窗社、Qruppo／クルッポ、SAGA PLANETS。",
+      "via": [],
+      "sources": [
+        "bilibili:1280831411730776089"
+      ]
+    },
+    {
+      "handle": "bili_3690972420508265",
+      "category": "",
+      "summary": "公布C的ωstar×FAVORITE联合展位主视觉：八宝备仁绘制《美少女万华镜 -被诅咒的传说少女-》雾枝婚纱形象。",
+      "via": [],
+      "sources": [
+        "bilibili:1280855570919718918"
+      ]
+    },
+    {
+      "handle": "bili_3546948824992722",
+      "category": "",
+      "summary": "① 做兰斯小科普：除了女人与冒险，兰斯还认真收集贝壳，曾在拍卖会看中稀有贝壳却因价格太高放弃；② 「多娜多娜」收藏集预约转发抽奖开奖，公布5名获5抽与5名获50元红包的名单，请中奖者留意私信。",
+      "via": [],
+      "sources": [
+        "bilibili:1280847586591244296",
+        "bilibili:1280897652992507960"
+      ]
+    },
+    {
+      "handle": "bili_3546908003928752",
+      "category": "",
+      "summary": "公布C的FAVORITE×ωstar联合展位主视觉：司田和弘绘制《五彩斑斓的世界》《樱花萌放》二阶堂真红与小黑。",
+      "via": [],
+      "sources": [
+        "bilibili:1280856575953600548"
+      ]
+    },
+    {
+      "handle": "bili_3546900143802616",
+      "category": "",
+      "summary": "提醒Steam「Muv-Luv Starter Sale」13日1:59截止，最高4折，附开发者商店页链接。",
+      "via": [],
+      "sources": [
+        "bilibili:1280893252837310480"
+      ]
+    },
+    {
+      "handle": "bili_415482785",
+      "category": "",
+      "summary": "whisp旗下音声社团Raro发布新作试听：初次在家约会『你不喜欢主动的女友？』白河樱乃篇，DLsite可查页面。",
+      "via": [],
+      "sources": [
+        "bilibili:1280877870433959969"
+      ]
+    },
+    {
+      "handle": "bili_41883712",
+      "category": "",
+      "summary": "① 《千恋＊万花》等五款作品在HIKARI FIELD STORE以套装特卖，套装内折扣叠加购买数量减免，支持补全购买；② 《TrymenT ―献给渴望改变的你― Alpha篇》官方中文版促销价22元；本作为《Re;LieF～致亲爱的你～》团队打造的同世界观新作；③ MOONSTONE悬疑惊悚作《樱之杜†净梦者》官方中文版21元促销，内置简繁中文、支持Steam云存档与集换卡牌；④ Lump of Sugar《游魂2-you're the only one-》国际中文版22元促销，是《游魂-Kiss on my Deity-》时隔八年的正统续作；⑤ 柚子社经典作《DRACU-RIOT!》海外版63元促销，国际版2560×1440画质，内置简繁日英四种语言；⑥ GIGA／Entergram重制版《青空下的约定― Refine》海外版44元促销，支持简繁日切换、49个Steam成就。",
+      "via": [],
+      "sources": [
+        "bilibili:1280614938977501203",
+        "bilibili:1280754095874899972",
+        "bilibili:1280800481515405313",
+        "bilibili:1280846867154862088",
+        "bilibili:1280893252842553362",
+        "bilibili:1280939638504030227"
+      ]
+    },
+    {
+      "handle": "bili_1436152920",
+      "category": "",
+      "summary": "提醒百合游戏节页面仍未上线，但《FLOWERS》仍可趁Steam捆绑包折扣购买。",
+      "via": [],
+      "sources": [
+        "bilibili:1280882362954022932"
+      ]
+    },
+    {
+      "handle": "bili_39471072",
+      "category": "",
+      "summary": "① 称悠星运营的《HEAVEN BURNS RED》英文服将赠两周年周末礼物：10块SS必得拼图与两张保底9A1S十连券；② 报道「京 Premium Live Gary M」首日：铃木木乃美临时加唱《Perfect Goodbye》献给病逝的麻枝准，并演唱《Luster Piece》。",
+      "via": [],
+      "sources": [
+        "bilibili:1280785240813469704",
+        "bilibili:1280930784421609492"
+      ]
+    },
+    {
+      "handle": "bili_16302815",
+      "category": "",
+      "summary": "分享《酒鬼》游玩感受：游戏很上头但难度高，角色小柒换脸后个性很贴，问题是她一口酒都不能喝。",
+      "via": [],
+      "sources": [
+        "bilibili:1280770586414415881"
+      ]
+    }
+  ],
+  "provenance": {
+    "generator": "daily",
+    "prompt_version": 13,
+    "cache_key": "answers:1",
+    "generated_at": "2026-12-12T16:38:20+00:00",
+    "versions": {
+      "generator": "daily/apply/2",
+      "prompt_version": 13,
+      "prompt_md_sha256": "",
+      "prompt_json_sha256": "",
+      "input_hash": "",
+      "generation_schema_sha256": "sha256:bfd877ef2e464acdcc0c6aed5efdef97f5745e701f9c57dc9f70c86ef16afcb3",
+      "report_schema_sha256": "sha256:cd17ea722c640a17f6a1a9143af1581e9169a50c800be78af8aa8f7e9584f61a",
+      "weekly_rules_sha256": "sha256:cee5737bde1ebb47d1103daae27f8ae69fa6d2b2f13625fee24d4efdb2405bcd"
+    }
+  }
+}
