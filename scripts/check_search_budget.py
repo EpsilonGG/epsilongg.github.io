@@ -29,6 +29,10 @@ Pagefind 的索引是构建产物，不提交仓库，但会跟着站点一起�
 合计 3.12 MB / 95 篇，故再放宽到 3.3 MB。2026-12-13 上线 Fanbox
 「渡辺僚一の創作術」8 回合并译文后合计 3.30 MB，把原载目录用
 `data-pagefind-ignore` 排除后仅剩 6 字节余量，故再放宽到 3.4 MB。
+2026-12-13 同日再上线三篇双语短篇（はるくる VS なつくる五回、冬音与
+AA 四回、冬音怀孕三回）与一篇三随笔合集（附汇总帖 / 付费帖索引表）；
+日文原文与索引表均已用 `data-pagefind-ignore` 排除，中文译文入索引后
+合计 3.41 MB，故再放宽到 3.5 MB。
 索引已超过 3 MB——下一步真该降档成「只索引小标题」或拆分多语言索引，
 而不是让读者一次搜索拉一份 3 MB 以上的索引。
 """
@@ -38,7 +42,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUNDLE = os.path.join(ROOT, "dist", "pagefind")
-LIMIT = int(3.4 * 1024 * 1024)
+LIMIT = int(3.5 * 1024 * 1024)
 
 # 运行时资源：pagefind.js / worker / wasm / css
 RUNTIME_SUFFIXES = (".js", ".wasm", ".css", ".pf_meta")

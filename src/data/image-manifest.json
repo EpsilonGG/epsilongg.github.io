@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-12T16:40:10.732Z",
+  "generatedAt": "2026-12-13T03:45:21.993Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -14602,6 +14602,18 @@
           "w": 316,
           "src": "/images/blog/fanbox-konomi-reflections/09-316.webp",
           "bytes": 19380
+        }
+      ]
+    },
+    "/images/blog/fanbox-watanabe-essays/01.jpg": {
+      "w": 353,
+      "h": 499,
+      "bytes": 21171,
+      "variants": [
+        {
+          "w": 353,
+          "src": "/images/blog/fanbox-watanabe-essays/01-353.webp",
+          "bytes": 14190
         }
       ]
     },
