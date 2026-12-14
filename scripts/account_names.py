@@ -156,6 +156,11 @@ def _rewrite_specs(kind: str, root: Path | None) -> tuple[
     for handle, short in load_names(kind, root).items():
         if not short or short.lower() == handle.lower() or not _SAFE_HANDLE.match(handle):
             continue
+        # `c109 -> C` 这类缓存别名不能拿去改写正文：C109 是漫展届次/摊位
+        # 等常见标记，裸串替换会把「C109周四」变成「C周四」（261213 事故）。
+        # 一位显示名 + 带数字的 handle 不构成可靠的 bare-handle 证据。
+        if len(short) < 2 and any(ch.isdigit() for ch in handle):
+            continue
         handles.append(handle)
         mapping[handle.lower()] = short
     pattern = None

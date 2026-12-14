@@ -72,6 +72,12 @@ class ResolveTests(unittest.TestCase):
     def test_software_name_is_not_a_handle(self) -> None:
         self.assertEqual("SAI2昨日更新", account_names.rewrite_prose("SAI2昨日更新", "gplus"))
 
+    def test_comic_market_tag_is_not_rewritten_to_single_letter(self) -> None:
+        # data/gplus-author-names.json 有 c109 -> C；C109 同时是漫展届次，
+        # 不能把正文里的「C109周四」改成「C周四」（261213 出稿事故）。
+        text = "C109周四东7 V-34a展出，C109次日南o-20b售卖。"
+        self.assertEqual(text, account_names.rewrite_prose(text, "voice"))
+
 
 class PublisherTests(unittest.TestCase):
     def setUp(self) -> None:
