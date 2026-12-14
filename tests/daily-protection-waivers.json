@@ -5,30 +5,6 @@
   "cleared_reason": "melu_mechie 入册与 Ayumi. 人名订正已 commit（2594979），保护集 diff 归零，豁免按设计失效。空列表才是正常状态。",
   "waivers": [
     {
-      "path": "schemas/generation.schema.json",
-      "authorized_on": "2026-12-07",
-      "authorized_by": "用户（2026-12-07：详细栏每条素材都要写出简要内容，不许「等N项」压缩）",
-      "reason": "people[].summary 上限 60 → 6000：同一账号多条素材按 handle 归并为一行、逐条编号展示，整行不设总字数上限；全局 summary（description）仍保持 60。"
-    },
-    {
-      "path": "data/daily/261206-gp/report.json",
-      "authorized_on": "2026-12-07",
-      "authorized_by": "用户（2026-12-07：「等15项」不是要的结果，每条都要在详细栏写出简要内容）",
-      "reason": "用已确认的 V2 主编答案离线重装配 261206-gp：people 仍一行一账号，但每条素材的简要内容全部编号写出、来源全部保留；替换这一期正本先看页面效果。"
-    },
-    {
-      "path": "data/daily/261206/report.json",
-      "authorized_on": "2026-12-07",
-      "authorized_by": "用户（2026-12-07：把详细栏逐条简要的改动同步到另外两期日报）",
-      "reason": "用已确认的 V2 主编答案离线重装配 261206：people 逐条编号写出每条素材的简要内容，同账号来源全保留；每日声优版正本随本次同步替换。"
-    },
-    {
-      "path": "data/daily/261206-g/report.json",
-      "authorized_on": "2026-12-07",
-      "authorized_by": "用户（2026-12-07：把详细栏逐条简要的改动同步到另外两期日报）",
-      "reason": "用已确认的 V2 主编答案离线重装配 261206-g：people 逐条编号写出每条素材的简要内容，同账号来源全保留；Galgame 版正本随本次同步替换。"
-    },
-    {
       "path": "scripts/daily/compact.py",
       "authorized_on": "2026-11-30",
       "authorized_by": "用户（2026-11-30 Phase 1 明确要求新建 scripts/daily/compact.py）",
@@ -75,6 +51,24 @@
       "authorized_on": "2026-12-08",
       "authorized_by": "用户（2026-12-08：修复开始阶段代理卡点，DAILY_PROXY 必须真正生效）",
       "reason": "pull() 把 DAILY_PROXY 从 setdefault 改为覆盖环境代理：会话注入的 56083/55049 对 GitHub CONNECT 失败，2026-12-07 23:12 抓取中断即由此而来。只改 git pull 的代理环境变量，不改取数、切片、覆盖闸门或任何报告内容。"
+    },
+    {
+      "path": "scripts/daily/cache.py",
+      "authorized_on": "2026-12-08",
+      "authorized_by": "用户（2026-12-08 批准阶段 1：daily PROMPT_VERSION 12 → 13，项目 __version__ 不变）",
+      "reason": "题面口径新增今日要点软目标、subject/逐条 rank 与详细栏职责，旧缓存不得继续命中。只改 PROMPT_VERSION 常量与注释，不改缓存判定逻辑、判卷或任何报告内容。"
+    },
+    {
+      "path": "data/daily/261213/report.json",
+      "authorized_on": "2026-12-14",
+      "authorized_by": "用户（2026-12-14：用当前 Nitter 源重抓，若抓到更多声优内容就重出 261213）",
+      "reason": "当前源重抓后账号成功率从 166/252 提升到 241/252，12-13 切片由 130 条增至 230 条；以 backfill 口径重建 261213，正本从 15 看点/37 人扩为 15 看点/60 人。"
+    },
+    {
+      "path": "data/daily/261213/report.ja.json",
+      "authorized_on": "2026-12-14",
+      "authorized_by": "用户（2026-12-14：重出 261213 声优日报，Ci-en 版必须同步重做）",
+      "reason": "中文正本重出后同步更新对应的日文 Ci-en 出口，保持 handle 顺序、下标与正文一致性。"
     }
   ],
   "batches": [
