@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "issue": {
+    "id": "261214-g",
+    "published_at": "2026-12-15T01:33:34.277327+09:00",
+    "window": {
+      "start": "2026-12-14T00:00:00+09:00",
+      "end": "2026-12-15T00:00:00+09:00"
+    },
+    "status": "confirmed",
+    "confirmed_at": "2026-12-14T16:36:19+00:00"
+  },
+  "counts": {
+    "items": 23,
+    "accounts": 11,
+    "late": 0,
+    "skipped_duplicate": 0
+  },
+  "description": "Key团队就麻枝准病逝致哀并公布夏日口袋萌战结果；樱之诗、Summer Pockets外传临近发售，",
+  "highlights": [
+    {
+      "subject": "麻枝准病逝 · Key团队致哀",
+      "text": "Key现任重要剧本成员魁在预热直播前，代表整个团队就麻枝准病逝一事向镜头前观众致以深切哀悼。",
+      "rank": "headline",
+      "sources": [
+        "bilibili:1281465344630718512"
+      ]
+    },
+    {
+      "subject": "Summer Pockets Sunnyside Stories",
+      "text": "Key官方外传视觉小说12月18日发售，同场公布人气投票结果：鸣濑白羽夺萌王、炒饭获非生物赛区第一。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1281465344630718512",
+        "bilibili:1281480804368646153"
+      ]
+    },
+    {
+      "subject": "樱之诗",
+      "text": "枕社经典视觉小说12月17日发售，公开鸟谷真琴等三位角色介绍，CG与立绘全面重新上色、全程日语配音。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1281527190025928723"
+      ]
+    },
+    {
+      "subject": "Shiravune 新作",
+      "text": "Shiravune预告12月15日公布新作消息，具体内容待公开，是汉化发行方近期少见的新企划预告。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1281619961264996370"
+      ]
+    },
+    {
+      "subject": "春开，意遥遥。",
+      "text": "Gal周报273期报道该作官方中文版登陆Steam，同期回顾麻枝准逝世等行业新闻，值得汉化玩家关注。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1281635494037291032"
+      ]
+    },
+    {
+      "subject": "HEAVEN BURNS RED 6.13.6 版更新",
+      "text": "日服、繁中服与韩服推送6.13.6版，修复重新下载素材出错与部分安卓机闪退，另有头像赠礼任务预告。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1281645316646371328",
+        "bilibili:1281542984758722562"
+      ]
+    },
+    {
+      "subject": "HIKARI FIELD 中文版促销",
+      "text": "官网商城集中促销《痴情哥哥与病弱妹妹》《茂伸奇谈》《樱之杜2》《月影魅像》等多款经典作，19至38元。",
+      "rank": "minor",
+      "sources": [
+        "bilibili:1281357109294792707",
+        "bilibili:1281496266253008919",
+        "bilibili:1281542651870445570",
+        "bilibili:1281589037559185413"
+      ]
+    },
+    {
+      "subject": "战神：劳菲",
+      "text": "TGA2026演示中花瓣旋转攻击特效过于华丽，与系列粗犷风格反差大，被玩家吐槽像洗衣机广告并制作梗图。",
+      "rank": "minor",
+      "sources": [
+        "bilibili:1281633557035352089"
+      ]
+    }
+  ],
+  "insights": [],
+  "interactions": [
+    {
+      "text": "【夏日口袋官方人气投票结果】Key公布夏日口袋人气投票结果，鸣濑白羽夺萌王，其配音声优小原好美发来贺词，Key将推出萌王主题周边，并公开2～20名总排名与非生物赛区结果。（值得关注：官方人气投票把角色、声优与周边企划连在一起，是发售前凝聚粉丝关注的核心互动。）",
+      "sources": [
+        "bilibili:1281480804368646153"
+      ]
+    },
+    {
+      "text": "【炽焰天穹李映夏生日与头像赠礼】VISUAL_ARTS发文祝贺李映夏生日，StuartRiki_鍵視转发了该消息；其后又转发炽焰天穹官方消息，内容是12/16维护后开启白虎与苍井绘里香头像赠礼任务。（值得关注：角色生日与限时头像任务构成连续运营节奏，对玩家有明确的参与价值。）",
+      "sources": [
+        "bilibili:1281341647425110057",
+        "bilibili:1281357571015311367",
+        "bilibili:1281542984758722562"
+      ]
+    }
+  ],
+  "works": [
+    "《Summer Pockets Sunnyside Stories》公布新作：Key官方外传视觉小说12月18日发售，预热直播公开人气投票最终结果，",
+    "《樱之诗》公布新作：枕社经典视觉小说12月17日发售，公开鸟谷真琴、冰川里奈、",
+    "《春开，意遥遥。》正式发售/配信：官方中文版登陆Steam，见Gal周报273期报道。",
+    "《月影魅像-解放之羽-》正式发售/配信：国际中文版促销21元，Applique悬疑传奇作，",
+    "《樱之杜†净梦者2》正式发售/配信：官方中文版促销22元，为MOONSTONE《樱之杜†净梦者》正统续作，",
+    "《爱丽娅的明日盛典！》正式发售/配信：国际中文版促销22元，NanaWind 2014年魔法校园恋爱作，",
+    "《痴情哥哥与病弱妹妹的乡间生活》正式发售/配信：Sister Position像素风RPG海外版促销38元，",
+    "《苍之彼方的四重奏》正式发售/配信：国际中文版促销36元，sprite飞行运动题材作，",
+    "《茂伸奇谈-HAPPY END- 合集版》正式发售/配信：官方中文版促销19元，合集版整合本篇与后传并收录PSV《pure"
+  ],
+  "categories": [],
+  "accounts": [
+    "bili_3546900143802616",
+    "bili_383969286",
+    "bili_3546816528255265",
+    "bili_138256",
+    "bili_41883712",
+    "bili_3493105997187935",
+    "bili_2072586344",
+    "bili_1296113267",
+    "bili_39471072",
+    "bili_16302815",
+    "bili_3691008573311600"
+  ],
+  "people": [
+    {
+      "handle": "bili_3546900143802616",
+      "category": "",
+      "summary": "发布《Muv-Luv》角色介绍——煌武院悠阳，日本帝国政威大将军，冷静沉稳，12.5事件中曾独自突围守护帝都。",
+      "via": [],
+      "sources": [
+        "bilibili:1281635423147261992"
+      ]
+    },
+    {
+      "handle": "bili_383969286",
+      "category": "",
+      "summary": "宣布《永恒与星辰与日常》与《难道你是GAL高手》捆绑包「难道你是废萌高手」上线Steam，并以反萝莉控组织的玩笑 disclaimer 收尾、附投票。",
+      "via": [],
+      "sources": [
+        "bilibili:1281636284329099271"
+      ]
+    },
+    {
+      "handle": "bili_3546816528255265",
+      "category": "",
+      "summary": "庆祝12月14日《炽焰天穹》第31X部队成员李映夏生日，附Key社、麻枝准等标签。",
+      "via": [],
+      "sources": [
+        "bilibili:1281341647425110057"
+      ]
+    },
+    {
+      "handle": "bili_138256",
+      "category": "",
+      "summary": "转发「国产Galgame的AI大神们该醒醒了，3a大作没有市场」的动态。",
+      "via": [],
+      "sources": [
+        "bilibili:1281578645841772568"
+      ]
+    },
+    {
+      "handle": "bili_41883712",
+      "category": "",
+      "summary": "集中宣传六款作品的官方中文版促销：《痴情哥哥与病弱妹妹的乡间生活》38元并含《爱上火车》《茂伸奇谈》音声特典、《茂伸奇谈-Happy End-》19元、《樱之杜†净梦者2》22元、。",
+      "via": [],
+      "sources": [
+        "bilibili:1281357109294792707",
+        "bilibili:1281496266253008919",
+        "bilibili:1281542651870445570",
+        "bilibili:1281589037559185413",
+        "bilibili:1281635423174524929",
+        "bilibili:1281681808854876160"
+      ]
+    },
+    {
+      "handle": "bili_3493105997187935",
+      "category": "",
+      "summary": "为12月17日发售的《樱之诗》发布角色介绍②（鸟谷真琴、冰川里奈、川内野优美）与亮点，并预告明天公布Shiravune新作消息。",
+      "via": [],
+      "sources": [
+        "bilibili:1281527190025928723",
+        "bilibili:1281619961264996370"
+      ]
+    },
+    {
+      "handle": "bili_2072586344",
+      "category": "",
+      "summary": "发布Gal周报273期视频，主题为麻枝准逝世与《春开，意遥遥。》官方中文版登陆Steam，附文字版与配音信息。",
+      "via": [],
+      "sources": [
+        "bilibili:1281635494037291032"
+      ]
+    },
+    {
+      "handle": "bili_1296113267",
+      "category": "",
+      "summary": "发布一条符号动态，并介绍C109新品——千绘莉酱超大号软绒绒毛毯100×150cm，主打寒冬包裹。",
+      "via": [],
+      "sources": [
+        "bilibili:1281496266206871573",
+        "bilibili:1281497554743197696"
+      ]
+    },
+    {
+      "handle": "bili_39471072",
+      "category": "",
+      "summary": "围绕Key社密集发文：转发VISUAL_ARTS的李映夏生日祝贺；报道麻枝准病逝后Key团队在《Summer Pockets Sunnyside Stories》预热直播上致哀及人气投票结果；。",
+      "via": [],
+      "sources": [
+        "bilibili:1281357571015311367",
+        "bilibili:1281465344630718512",
+        "bilibili:1281480804368646153",
+        "bilibili:1281542984758722562",
+        "bilibili:1281645316646371328",
+        "bilibili:1281681845352660993"
+      ]
+    },
+    {
+      "handle": "bili_16302815",
+      "category": "",
+      "summary": "称3D皇游男主角模型已完成，感慨AI建模对角色特征明显者效果好、美少女则基本做不出来。",
+      "via": [],
+      "sources": [
+        "bilibili:1281566667220975617"
+      ]
+    },
+    {
+      "handle": "bili_3691008573311600",
+      "category": "",
+      "summary": "报道《战神：劳菲》在TGA2026战斗演示中花瓣旋转攻击特效过于华丽，与系列粗犷风格反差大，被玩家吐槽洗衣机模拟器并制作大量梗图。",
+      "via": [],
+      "sources": [
+        "bilibili:1281633557035352089"
+      ]
+    }
+  ],
+  "provenance": {
+    "generator": "daily",
+    "prompt_version": 13,
+    "cache_key": "answers:1",
+    "generated_at": "2026-12-14T16:36:13+00:00",
+    "versions": {
+      "generator": "daily/apply/2",
+      "prompt_version": 13,
+      "prompt_md_sha256": "",
+      "prompt_json_sha256": "",
+      "input_hash": "",
+      "generation_schema_sha256": "sha256:bfd877ef2e464acdcc0c6aed5efdef97f5745e701f9c57dc9f70c86ef16afcb3",
+      "report_schema_sha256": "sha256:cd17ea722c640a17f6a1a9143af1581e9169a50c800be78af8aa8f7e9584f61a",
+      "weekly_rules_sha256": "sha256:cee5737bde1ebb47d1103daae27f8ae69fa6d2b2f13625fee24d4efdb2405bcd"
+    }
+  }
+}
