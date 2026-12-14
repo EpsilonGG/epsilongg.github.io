@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "issue": {
+    "id": "261213-g",
+    "published_at": "2026-12-14T09:20:59.085724+09:00",
+    "window": {
+      "start": "2026-12-13T00:00:00+09:00",
+      "end": "2026-12-14T00:00:00+09:00"
+    },
+    "status": "confirmed",
+    "confirmed_at": "2026-12-14T00:41:13+00:00"
+  },
+  "counts": {
+    "items": 119,
+    "accounts": 20,
+    "late": 0,
+    "skipped_duplicate": 0
+  },
+  "description": "麻枝准逝世消息受关注，Key 新作发售倒计时与人气投票收官，多部作品汉化登陆 Steam。",
+  "highlights": [
+    {
+      "subject": "麻枝准逝世",
+      "text": "Gal周报273期带来业界最受关注的消息，同期还报道《春开，意遥遥。》官中登陆 Steam 与《Sugar Lies》发售。",
+      "rank": "headline",
+      "sources": [
+        "bilibili:1281279935204294657"
+      ]
+    },
+    {
+      "subject": "Sugar Lies",
+      "text": "Steam版正式发售，由曾制作《やがて散りゆく鏡の花へ》的 S:OWLS 打造，支持简繁中英日，国区74.99元并限时九折。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1281279935204294657"
+      ]
+    },
+    {
+      "subject": "Summer Pockets Sunnyside Stories",
+      "text": "12月18日发售，实体版与下载版正在预约；发卖直前直播已结束并放出存档，倒计时宣传同步收尾。",
+      "rank": "major",
+      "sources": [
+        "x:2132037828930596908",
+        "x:2132076784208470084"
+      ]
+    },
+    {
+      "subject": "ハピメア",
+      "text": "Purple software 引用公告称本体及 FD＆RE 翻译版预定登陆 Steam，商店页已公开，可先加入愿望单。",
+      "rank": "major",
+      "sources": [
+        "x:2132052929297121508"
+      ]
+    },
+    {
+      "subject": "澱",
+      "text": "CLOCKUP 这部作品终于公布发售日，定在2027年3月26日，由玩家账号转述。",
+      "rank": "major",
+      "sources": [
+        "x:2131785690300227639"
+      ]
+    },
+    {
+      "subject": "24 Killers",
+      "text": "发售约三年半后迎来日语化，粉丝翻译获官方采纳并随更新推出，灵感来自 Love Dealer 的无名岛探索 ADV。",
+      "rank": "major",
+      "sources": [
+        "x:2131963588923498913"
+      ]
+    },
+    {
+      "subject": "Maid Kyouiku -Botsuraku Kizoku Rurikawa Tsubaki to Maid-tachi-",
+      "text": "有消息称将推出国际版，预计1月下旬登陆 Steam；原作有漫画与动画，英文版发行商仍未确定。",
+      "rank": "major",
+      "sources": [
+        "x:2132069677644091426"
+      ]
+    },
+    {
+      "subject": "小日向柚月と初夜したい ～本編＋アペンドパック～",
+      "text": "本编加附录包公开，附录从共通路线新增土地神結的「結路线」，展开柚月与结相遇后的新恋情。",
+      "rank": "major",
+      "sources": [
+        "x:2131955016005017638"
+      ]
+    },
+    {
+      "subject": "闇芝居 十八期",
+      "text": "2027年1月10日起东京电视台播出，主题为「学」都市传说，第1话还联动免费 Steam 游戏。",
+      "rank": "major",
+      "sources": [
+        "x:2132003705801322509"
+      ]
+    },
+    {
+      "subject": "Key 作品涨价争议",
+      "text": "エロゲ情報収集愛好家回应「死人商法」质疑，称多在售罄后补贩时才调价，属市场原理而非刻意抬价。",
+      "rank": "major",
+      "sources": [
+        "x:2131789965038428202"
+      ]
+    },
+    {
+      "subject": "Summer Pockets 人气投票",
+      "text": "名次分三批从11～20位揭晓到前三名，冠军鳴瀬しろは的声优小原好美寄来贺词，结果通过生放送直播公布。",
+      "rank": "minor",
+      "sources": [
+        "x:2132060437609164971",
+        "x:2132060923208888446"
+      ]
+    },
+    {
+      "subject": "花鐘カナデグラム Chapter:5EX * FULLパッケージ",
+      "text": "PC游戏官网公开，并举办关注官方账号与转发抽奖活动，标语强调「比永远更炫目的夏天」。",
+      "rank": "minor",
+      "sources": [
+        "x:2132074557452566830"
+      ]
+    }
+  ],
+  "insights": [],
+  "interactions": [
+    {
+      "text": "【Summer Pockets 人气投票结果公布】Key 分批公布人气投票名次，冠军鳴瀬しろは的配音者小原好美随后寄来贺词。（值得关注：官方评选与声优亲笔留言形成作品方与声优的联动，是当日少见的实质互动。）",
+      "sources": [
+        "x:2132060437609164971",
+        "x:2132060923208888446"
+      ]
+    },
+    {
+      "text": "【WePlay 联动周边线上预售】AllianceArts 先感谢 WePlay文化展 与 FEVER熟成集市 支持，随后转发了 WePlay文化展 的消息，内容是《酒鬼女神的酒诡》与《晕晕电波症候群》联动周边线上预售。（值得关注：转发附带致谢与通贩信息，让未到现场的玩家也能获知预售渠道与截止时间。）",
+      "sources": [
+        "bilibili:1281279995327545367"
+      ]
+    }
+  ],
+  "works": [
+    "《Maid Kyouiku -Botsuraku Kizoku Rurikawa Tsubaki to Maid-tachi-》公布新作：提到国际版，预计1月下旬登陆 Steam，英文版发行商未定。",
+    "《ハピメア》公布新作：本体及 FD＆RE 翻译版预定登陆 Steam，商店页已公开。",
+    "《小日向柚月と初夜したい ～本編＋アペンドパック～》公布新作：附录新增土地神結的「結路线」，展开柚月新的恋情。",
+    "《花鐘カナデグラム Chapter:5EX * FULLパッケージ》公布新作：官网公开，并举办关注与转发抽奖活动。",
+    "《Sugar Lies》正式发售/配信：Steam版正式发售，支持简繁中英日，国区74.99元并限时九折。",
+    "《Summer Pockets Sunnyside Stories》新进展：12月18日发售，实体版与下载版预约中，发卖直前直播已结束。",
+    "《24 Killers》新进展：发售约三年半后日语化，粉丝翻译获官方采纳并随更新推出。",
+    "《春开，意遥遥。》新进展：官中版登陆 Steam，见 Gal周报273期。",
+    "《澱》新进展：发售日确定为2027年3月26日。",
+    "《養花師の背徳愛》新进展：体验版公开，含教育篇入口与作品标志性内容，正式版发售中。"
+  ],
+  "categories": [],
+  "accounts": [
+    "silkysplus",
+    "kiss_staff",
+    "escude1998",
+    "smee_official",
+    "key_official",
+    "lumpofsuger",
+    "tily2023",
+    "nisidahajime",
+    "unisonshift",
+    "nitroplus_staff",
+    "youtan0309",
+    "aikouka23",
+    "masanlive",
+    "dengekionline",
+    "bili_3537113226152650",
+    "bili_3546854253923281",
+    "bili_138256",
+    "bili_2544232",
+    "bili_2072586344",
+    "bili_16302815"
+  ],
+  "people": [
+    {
+      "handle": "silkysplus",
+      "category": "",
+      "summary": "年末促销：可从6部シルプラ作品中自选组成10,000日元套装，陪读者跨年。",
+      "via": [],
+      "sources": [
+        "x:2132035352936542524"
+      ]
+    },
+    {
+      "handle": "kiss_staff",
+      "category": "",
+      "summary": "① 公开自定义工作室α Ver0.0.16：摄影用的 Game 视图支持鼠标操作，同时改良 UI 日文显示与泛光；② 补丁说明：『笑顔パトロンデートイベント』漏列于更新清单，已补入，致歉并请玩家重新下载套用。",
+      "via": [],
+      "sources": [
+        "x:2132009900402508286",
+        "x:2132126182120599626"
+      ]
+    },
+    {
+      "handle": "HOOKSOFT",
+      "category": "all",
+      "summary": "『トリプルペアリング』原画集登场，收录活动CG、新绘、立绘与SD图，2027年1月29日发售。",
+      "via": [],
+      "sources": [
+        "x:2132070024445894790"
+      ]
+    },
+    {
+      "handle": "escude1998",
+      "category": "",
+      "summary": "① 『廃村少女』公布两款抱枕套：ちょびぺろ新绘「エマ」与あおいあいう新绘「籠女」再々販，12月18日起开预约；② 宣布以委托形式参加12月28日的电气外祭Gary M冬，现场将售复刻抱枕套、橡胶桌垫等エスクード商品。",
+      "via": [],
+      "sources": [
+        "x:2132068016766775476",
+        "x:2132068023574147370",
+        "x:2132068029022564568"
+      ]
+    },
+    {
+      "handle": "purple_NewWork",
+      "category": "all",
+      "summary": "引用了一则公告：『ハピメア』及ハピメアFD＆RE 的翻译版预定在 Steam 发售，商店页已公开，可先加愿望单。",
+      "via": [],
+      "sources": [
+        "x:2132052929297121508"
+      ]
+    },
+    {
+      "handle": "ASaProject_2016",
+      "category": "all",
+      "summary": "『王様恋愛』推出两款亚克力立体场景：黑依VSアンジェ、来葉与アンジェ的一时，尺寸148×195mm。",
+      "via": [],
+      "sources": [
+        "x:2132080593546387835"
+      ]
+    },
+    {
+      "handle": "Amuse_kenzen",
+      "category": "all",
+      "summary": "『養花師の背徳愛』体验版公开，含教育篇开头与作品标志性内容，正式版正在发售中。",
+      "via": [],
+      "sources": [
+        "x:2132034288086556717"
+      ]
+    },
+    {
+      "handle": "key_official",
+      "category": "",
+      "summary": "① 『Summer Pockets Sunnyside Stories』12月18日发售，实体版与下载版预约中；发卖直前直播已结束并放出存档；② 『Summer Pockets』人气投票分三批公布名次（11～20、4～10、1～3）；第1名鳴瀬しろは的声优小原好美发来贺词。",
+      "via": [],
+      "sources": [
+        "x:2132037828930596908",
+        "x:2132076784208470084",
+        "x:2132058889646699006",
+        "x:2132059796119650642",
+        "x:2132060437609164971",
+        "x:2132060923208888446"
+      ]
+    },
+    {
+      "handle": "lumpofsuger",
+      "category": "",
+      "summary": "为『Magical Charming!』角色オリエッタ・クロノ・イスタリカ・ジナスティール送上生日祝福。",
+      "via": [],
+      "sources": [
+        "x:2131947232639537196"
+      ]
+    },
+    {
+      "handle": "FANDC_Staff",
+      "category": "all",
+      "summary": "① 为『ほしフル～星藤学園天文同好会～』主人公月舘陽送上12月13日的生日祝福；② quote 帖：表示今后一段时间改用皇冠面包2号车，该车行驶里程已超36万公里。",
+      "via": [],
+      "sources": [
+        "x:2131766027117543658",
+        "x:2132052425095966923"
+      ]
+    },
+    {
+      "handle": "NanaWind",
+      "category": "all",
+      "summary": "PC游戏『花鐘カナデグラム Chapter:5EX * FULLパッケージ』官网公开，并举办关注官方账号与转发抽奖活动。",
+      "via": [],
+      "sources": [
+        "x:2132074557452566830"
+      ]
+    },
+    {
+      "handle": "CLIP_CRAFT",
+      "category": "all",
+      "summary": "ALF2026冬新品周边：等身大床单（ユリナバニー为重绘版）、抱枕/挂毯/毛毯（シルヴァリア水着初登场）与亚克力制品，部分店铺13日截止。",
+      "via": [],
+      "sources": [
+        "x:2132069486081847404",
+        "x:2132073098853949936",
+        "x:2132078492787601714"
+      ]
+    },
+    {
+      "handle": "nisidahajime",
+      "category": "",
+      "summary": "① 称 CLOCKUP 的『澱』终于有动静，发售日定在明年3月26日；② 引用帖：称作品中的「はいうち」角色仍在，并强调是清一色男娘阵容；③ 另发了一条无实质内容的粗俗玩笑式感叹。",
+      "via": [],
+      "sources": [
+        "x:2131785690300227639",
+        "x:2131925654459552212",
+        "x:2132117496924971035"
+      ]
+    },
+    {
+      "handle": "Muvluv_Official",
+      "category": "all",
+      "summary": "『Muv-Luv』角色介绍：煌武院悠阳，日本帝国政威大将军，冷静沉稳，12.5事件中曾孤身脱出以守卫帝都。",
+      "via": [],
+      "sources": [
+        "x:2132052940559192371"
+      ]
+    },
+    {
+      "handle": "unisonshift",
+      "category": "",
+      "summary": "「小日向柚月と初夜したい ～本編＋アペンドパック～」公开：附录新增土地神結的「結路线」，展开柚月新的恋情。",
+      "via": [],
+      "sources": [
+        "x:2131955016005017638"
+      ]
+    },
+    {
+      "handle": "BEEP_SHOP",
+      "category": "all",
+      "summary": "① X68000用ACアダプタ化セット与电源连接线补货，主打实机电源维护与稳定运转；② 中古上架 PCエンジン スーパーグラフィックス（实为「PCエンジン2」）：搭载 VDP2 与工作 RAM 的最上位机型。",
+      "via": [],
+      "sources": [
+        "x:2131947237689201083",
+        "x:2132068017164951697"
+      ]
+    },
+    {
+      "handle": "nitroplus_staff",
+      "category": "",
+      "summary": "「今日是何日」回顾：Nitroplus 参与编剧的电影《假面骑士×假面骑士 Drive &铠武 MOVIE大战 Full Throttle》于2014年12月13日上映。",
+      "via": [],
+      "sources": [
+        "x:2131932471461626117"
+      ]
+    },
+    {
+      "handle": "youtan0309",
+      "category": "",
+      "summary": "① 指出12月13日是《トゥルー・ラブストーリー》（ASCII）发售30周年：舍弃育成SLG要素、重视真实校园日常，是《キミキス》《アマガミ》《レコラヴ》等作品的源流；② 回顾24年前的12月13日是《世界ノ全テ remind of you》（たまソフト）发售日：重制版追加CG/BGM与后日谈，智子后日谈的解读差异很大；③ 引用了一条观后感与自己很相似的视频：称 UP 主的露脸考察很有男子气概便订阅了频道，并评价《ワンナイトアフター》可爱但据膳线的开头可以更贴近大学生颓态。",
+      "via": [],
+      "sources": [
+        "x:2131766031777481007",
+        "x:2131767279385973131",
+        "x:2132059273303851257"
+      ]
+    },
+    {
+      "handle": "aikouka23",
+      "category": "",
+      "summary": "回应 Key 作品被指借哀悼哄抬价格：称多是在售罄后补贩时才调整价格，属市场原理，并非刻意便乘涨价。",
+      "via": [],
+      "sources": [
+        "x:2131789965038428202"
+      ]
+    },
+    {
+      "handle": "AKOUtw",
+      "category": "all",
+      "summary": "① 登山随记：称已到山顶，并惊讶发现那里也有鹿；② 感慨地询问「アルトアイゼン」会不会再版；③ 低价值日常短帖，称人在奈良；④ 低价值日常短帖，感叹景色不错；⑤ 低价值日常短帖，提到奈良吉祥物せんとくん。",
+      "via": [],
+      "sources": [
+        "x:2131957694504509504",
+        "x:2132045262512370083",
+        "x:2131933543697993855",
+        "x:2131949539133431905",
+        "x:2132037607056109963"
+      ]
+    },
+    {
+      "handle": "masanlive",
+      "category": "",
+      "summary": "① 今年沉迷光之美少女，关东旅行时自然把东京和横滨的 Pretty Store 排进行程；② 号召大家长寿，痛痛快快地多玩视觉小说。",
+      "via": [],
+      "sources": [
+        "x:2132069268359668076",
+        "x:2132096186144407996"
+      ]
+    },
+    {
+      "handle": "dengekionline",
+      "category": "",
+      "summary": "长寿恐怖动画『闇芝居 十八期』2027年1月10日起东京电视台播出，主题为「学」都市传说，第1话联动免费 Steam 游戏。",
+      "via": [],
+      "sources": [
+        "x:2132003705801322509"
+      ]
+    },
+    {
+      "handle": "4GamerNews",
+      "category": "all",
+      "summary": "『24 Killers』发售约三年半后迎来日语化更新，粉丝翻译被官方采纳；该作是灵感来自 Love Dealer 的无名岛探索 ADV。",
+      "via": [],
+      "sources": [
+        "x:2131963588923498913"
+      ]
+    },
+    {
+      "handle": "Nooksite",
+      "category": "all",
+      "summary": "转述一处更新：《Maid Kyouiku -Botsuraku Kizoku Rurikawa Tsubaki to Maid-tachi-》提到国际版，1月下旬登陆 Steam，。",
+      "via": [],
+      "sources": [
+        "x:2132069677644091426"
+      ]
+    },
+    {
+      "handle": "bili_3537113226152650",
+      "category": "",
+      "summary": "先感谢 WePlay文化展 与 FEVER熟成集市 支持，随后转发了 WePlay文化展 的消息，内容是两作联动周边线上预售（12月8～30日）。",
+      "via": [],
+      "sources": [
+        "bilibili:1281279995327545367"
+      ]
+    },
+    {
+      "handle": "bili_3546854253923281",
+      "category": "",
+      "summary": "窗社正版周边降价：亚克力挂件58元、常规立牌88元、双层立牌148元、A4视觉板178元，理由是汇率变动与消费者反馈。",
+      "via": [],
+      "sources": [
+        "bilibili:1281311009272758281"
+      ]
+    },
+    {
+      "handle": "bili_138256",
+      "category": "",
+      "summary": "① 该条为政治敏感转发，原文已隔离，未作内容归纳，交人工裁决；② 该条为政治敏感转发，原文已隔离，未作内容归纳，交人工裁决。",
+      "via": [],
+      "sources": [
+        "bilibili:1281013913511526405",
+        "bilibili:1281225663999639589"
+      ]
+    },
+    {
+      "handle": "bili_2544232",
+      "category": "",
+      "summary": "分享吉他演奏的《G大调小步舞曲》BWV Anh.114，并自嘲吉他也不太熟。",
+      "via": [],
+      "sources": [
+        "bilibili:1281276262965313539"
+      ]
+    },
+    {
+      "handle": "bili_2072586344",
+      "category": "",
+      "summary": "① 转发了只知道睡觉的觉皇的消息，内容是为创作麻枝准相关视频请假、翻遍资料且数次鼻酸，并请观众三连支持；② 发布 Gal周报273期：麻枝准逝世、《春开，意遥遥。》官中登陆 Steam；《Sugar Lies》Steam 正式发售，国区74.99元、12月23日前九折；③ 先公布三位中奖者请查收私信，随后转发了 Galgame批评 的白舟黑五特卖消息，列出多款史低作品与抽奖。",
+      "via": [],
+      "sources": [
+        "bilibili:1281208505543426070",
+        "bilibili:1281279935204294657",
+        "bilibili:1281287648905789446"
+      ]
+    },
+    {
+      "handle": "bili_16302815",
+      "category": "",
+      "summary": "发布12月12日20点场的直播间回放。",
+      "via": [],
+      "sources": [
+        "bilibili:1281145687372726280"
+      ]
+    }
+  ],
+  "provenance": {
+    "generator": "daily",
+    "prompt_version": 13,
+    "cache_key": "answers:1",
+    "generated_at": "2026-12-14T00:32:39+00:00",
+    "versions": {
+      "generator": "daily/apply/2",
+      "prompt_version": 13,
+      "prompt_md_sha256": "",
+      "prompt_json_sha256": "",
+      "input_hash": "",
+      "generation_schema_sha256": "sha256:bfd877ef2e464acdcc0c6aed5efdef97f5745e701f9c57dc9f70c86ef16afcb3",
+      "report_schema_sha256": "sha256:cd17ea722c640a17f6a1a9143af1581e9169a50c800be78af8aa8f7e9584f61a",
+      "weekly_rules_sha256": "sha256:cee5737bde1ebb47d1103daae27f8ae69fa6d2b2f13625fee24d4efdb2405bcd"
+    }
+  }
+}
