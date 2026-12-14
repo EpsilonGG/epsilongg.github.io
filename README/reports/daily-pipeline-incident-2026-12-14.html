@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EpsilonGG 日报出稿异常调查（2026-12-08 ~ 2026-12-14）</title>
+<style>
+  :root{
+    --bg:#f7f8fa; --panel:#ffffff; --ink:#1f2329; --muted:#5c6470;
+    --line:#dfe3e8; --accent:#2b5d9e; --accent-soft:#eaf1fb;
+    --warn:#a8560b; --warn-soft:#fff4e6; --bad:#a12626; --bad-soft:#fdecec;
+    --ok:#1b6b3a; --ok-soft:#eaf7ef; --code:#f3f5f7;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:32px 20px 60px;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif;
+    font-size:15px;line-height:1.7}
+  .wrap{max-width:1080px;margin:0 auto}
+  header{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:26px 30px;margin-bottom:20px}
+  h1{font-size:26px;margin:0 0 8px;letter-spacing:.3px}
+  h2{font-size:20px;margin:30px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--accent);color:var(--accent)}
+  h3{font-size:16px;margin:20px 0 8px}
+  p{margin:8px 0}
+  .meta{color:var(--muted);font-size:13px;line-height:1.9}
+  .meta code{font-size:12px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px 24px;margin:14px 0}
+  .summary{background:var(--accent-soft);border-left:5px solid var(--accent)}
+  .summary ol{margin:8px 0 0;padding-left:22px}
+  .summary li{margin:6px 0}
+  table{border-collapse:collapse;width:100%;margin:12px 0;background:var(--panel);font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+  th{background:#eef2f7;font-weight:600;white-space:nowrap}
+  tr:nth-child(even) td{background:#fafbfc}
+  code{font-family:"Cascadia Code","Consolas","SFMono-Regular",monospace;background:var(--code);padding:1px 5px;border-radius:4px;font-size:12.5px}
+  pre{background:var(--code);border:1px solid var(--line);border-radius:8px;padding:12px 14px;overflow:auto;font-size:12.5px;line-height:1.55;margin:10px 0}
+  pre code{background:none;padding:0}
+  .tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:10px;font-weight:600;vertical-align:middle}
+  .t-proved{background:var(--ok-soft);color:var(--ok);border:1px solid #b8dcc6}
+  .t-infer{background:var(--warn-soft);color:var(--warn);border:1px solid #f0d2aa}
+  .t-tbc{background:#eef0f2;color:#6b7280;border:1px solid #d5d9de}
+  .bad{color:var(--bad);font-weight:600}
+  .ok{color:var(--ok);font-weight:600}
+  .warn{color:var(--warn);font-weight:600}
+  .chain{counter-reset:step;margin:10px 0;padding-left:0;list-style:none}
+  .chain li{position:relative;padding:10px 12px 10px 46px;margin:8px 0;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+  .chain li:before{counter-increment:step;content:counter(step);position:absolute;left:12px;top:10px;width:24px;height:24px;border-radius:50%;
+    background:var(--accent);color:#fff;text-align:center;line-height:24px;font-size:13px;font-weight:700}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 18px}
+  .box h3{margin-top:0}
+  ul.clean{margin:6px 0;padding-left:20px}
+  ul.clean li{margin:5px 0}
+  .small{font-size:12.5px;color:var(--muted)}
+  .prio{display:inline-block;min-width:34px;text-align:center;border-radius:5px;padding:1px 6px;font-size:12px;font-weight:700;color:#fff}
+  .p0{background:#a12626}.p1{background:#a8560b}.p2{background:#2b5d9e}.p3{background:#5c6470}
+  footer{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+  @media print{
+    body{background:#fff;padding:0;font-size:11.5px}
+    header,.panel,table,.box,.chain li{break-inside:avoid;box-shadow:none}
+    h2{page-break-after:avoid}
+    a{color:inherit;text-decoration:none}
+    .no-print{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>EpsilonGG 日报出稿异常调查报告</h1>
+  <div class="meta">
+    <strong>调查窗口：</strong>2026-12-08 ~ 2026-12-14（JST 期号 261208 ~ 261214）<br>
+    <strong>生成时间：</strong>2026-12-14（CST，调查时点约 07:30 之后）<br>
+    <strong>性质：</strong>调查阶段只读；第九节及后续更新记录本轮人工处置（重抓、补出、修复与推送）。X-Reader / 站点 workflow 派发均未成功执行（被取消或失败），未部署新版本代码。<br>
+    <strong>证据等级：</strong><span class="tag t-proved">已证实</span> 有直接记录或实测数据；<span class="tag t-infer">推断</span> 由多条证据归纳；<span class="tag t-tbc">待确认</span> 缺少直接证据。<br>
+    <strong>数据来源路径：</strong>
+    <code>.workbuddy/memory/automations/f1fe582b-…/memory.md</code>、
+    <code>.workbuddy/memory/{2026-12-11,12,13}.md</code>、
+    <code>.workbuddy/memory/MEMORY.md</code>、
+    <code>README/reports/nitter-outage-2026-12-12.md</code>、
+    <code>docs/daily-report-guide.md</code>、
+    <code>scripts/{trigger_fetch.py,gplus_fetch.py,account_names.py,daily_v2.py}</code>、
+    <code>scripts/v2/*</code>、<code>scripts/daily/batch_*.py</code>、
+    <code>out/261213/v2/{state.json,dispatch.json,quarantine.json,gates/*}</code>、
+    <code>data/xreader/{voice,galgame,gplus}/2026-12-{11,12,13,14}.jsonl</code>、
+    <code>git log/status</code>、GitHub REST API（仅 GET）。
+  </div>
+</header>
+
+<h2>一、核心结论（先看这里）</h2>
+<div class="panel summary">
+  <ol>
+    <li><strong>不是单一故障，而是三层叠加：</strong>上游 <strong>Nitter/X-Reader 全球性失效（外部不可控）</strong> → 本地<strong>代理端口 7897 挂、漂移至 7890</strong> 与兜底抓取只捞到稀疏数据 → V2 出稿链在拒答/隔离/主编往返/速率限制下被拉长，再叠加 CI 40 天滚存与人工修复。结果就是 12-08~12-10 全出但反复返工、12-11 断供、12-12 跨日、12-13 调查时点只剩一期残稿（后续已补出三期）、12-14 本期至今未出。</li>
+    <li><strong>12-13 是最严重的一天：</strong><span class="tag t-proved">已证实</span> 上游 X-Reader 当日至少 6 个 fetch run 被 <code>cancelled</code>；声优源切片仅 <strong>42 行</strong>（12-08~12-10 正常为 387~480 条），Galgame / Gplus 的 12-13 切片<strong>文件不存在</strong>；调查时点最终只出 <code>261213</code> 一期（10 看点 / 0 作品 / 0 洞察 / 3 互动），commit <code>2e5e33a</code> 于 12-14 07:20 CST 才落地；当天 Galgame / Gplus 已在后续补出（见第九节）。</li>
+    <li><strong>12-13 期发布已闭环（后续更新）：</strong>调查时点 Deploy run <code>49178069055</code> 尚在 <code>in_progress</code>、页面 404；后续复查该 run 已 <code>success</code>，<code>/daily/261213/</code> 返回 <strong>200</strong>。当天 Galgame / Gplus 缺期已在本轮人工补出（见第九节）。</li>
+    <li><strong>12-13 出稿还有一次内容污染事故：</strong><span class="tag t-infer">推断</span> 显示名改写把正文里的漫展标记 <code>C109</code> 误改为 <code>C</code>（同类既有问题：<code>VAScripts→VISUAL ARTS VISUAL ARTS Scripts</code>、<code>2026→Gary M</code>）。修复已写入 <code>scripts/account_names.py</code> 并带回归测试，已推送（commit <code>e2aad31</code>）。</li>
+    <li><strong>流程/脚本漂移持续存在：</strong><span class="tag t-proved">已证实</span> <code>docs/daily-report-guide.md</code> 已文档化 <code>daily_v2.py batch</code> 并发批次，但 <code>scripts/daily/{batches,batch_cache,compact,cost,ledger,main_prompt}.py</code> 6 个文件在 <code>git status</code> 中是 <code>A</code>（HEAD 中不存在、从未 commit）；自动化 prompt 里"B站 1 个账号"与实际 63 个不符；<code>daily_prepare.py</code> 末尾仍打印旧提示。</li>
+    <li><strong>可修与不可修的分界：</strong>上游 Nitter 生态、模型速率限制属外部/半外部，只能缓解；代理探测、Gplus 缓存熔断计数、40 天滚存自动恢复、works≤24、显示名改写、V2 状态停滞看门狗、prompt/脚本版本化都是本地可修项，其中大部分<strong>只差提交与推送</strong>。</li>
+  </ol>
+</div>
+
+<h2>二、逐日出稿状态表（12-08 ~ 12-14）</h2>
+<p class="small">时间均为 CST（UTC+8）；"JST 窗口"指期号对应的自然日。自动化排期为北京 23:10 起三期串行（声优 → Galgame → Gplus）。</p>
+<table>
+  <thead><tr><th>日期 / 期号</th><th>出稿状态</th><th>本地起止（CST）</th><th>发布 commit</th><th>关键故障与处置</th></tr></thead>
+  <tbody>
+    <tr>
+      <td><strong>12-08</strong><br>261208 / -g / -gp</td>
+      <td class="ok">三期全出</td>
+      <td>23:10 → 次日 ~01:45<br>（约 2h35m）</td>
+      <td><code>253e7d7</code> 声优<br><code>4379a70</code> Galgame<br><code>a016968</code> Gplus</td>
+      <td>声优 detailed <code>d-04..06</code>/<code>d-10..12</code> 共 6 个单元拒答后换更紧 brief 重答；Gplus 4 条政治敏感行隔离并进 <code>quarantine.json</code>，<code>merge detailed</code> 曾静默丢弃 43 个 unresolved id 需手工恢复；publisher 因"转发"措辞与原作者显示名返工；X-Reader 40 天滚存删旧切片，从父提交恢复并手动派发 deploy。</td>
+    </tr>
+    <tr>
+      <td><strong>12-09</strong><br>261209 / -g / -gp</td>
+      <td class="ok">三期全出</td>
+      <td>23:47 → 次日 ~02:52<br>（约 3h05m）</td>
+      <td><code>7dde8de</code> / <code>fb96233</code> / <code>5850239</code></td>
+      <td>用户报初始拉取不全 → 重派双 workflow（voice 424、galgame 286）；<code>data/daily/state.json</code> 去重污染骨架（只 14/10 条），删除两条错误 261209 条目后重建；Gplus 14 条政治隔离；publisher 一次返工；收尾时 Gplus deploy <code>48378892458</code> 仍 in_progress、页面暂 404。</td>
+    </tr>
+    <tr>
+      <td><strong>12-10</strong><br>261210 / -g / -gp</td>
+      <td class="ok">三期全出</td>
+      <td>23:10 → 次日 ~01:0x</td>
+      <td><code>f8b9282</code> / <code>cf0c839</code> / <code>bdad7f6</code></td>
+      <td><strong>7897 代理挂</strong>，GitHub 直连派发成功；发现 Clash 实际监听 <strong>7890</strong>，B站与 Gplus 改走 7890；遗留死代理 <code>60237</code> 造成一次 git push 502 假故障（commit 其实已在远端）；publisher 原作者显示名与裸 handle 返工，<code>anime→アニメニュースネットワーク</code>。</td>
+    </tr>
+    <tr>
+      <td><strong>12-11</strong><br>261211 / -g / -gp</td>
+      <td class="bad">仅 Galgame 出；声优/Gplus 跳过</td>
+      <td>23:11 → 次日 ~01:2x</td>
+      <td><code>fb25637</code>（261211-g）<br>后续 <code>ec81536</code> 补声优残稿</td>
+      <td><strong>Nitter 14 实例全球 outage</strong>（429/challenge/403），两路 dispatch 创建后 20~30 分钟被 cancelled，23:40 再派仍 cancelled；本地 fallback 分片全 <code>error</code>；声优仅 56 条止于 04:16 JST（19.7h 缺口）→ 跳过；Gplus 24/24 HTTPError 熔断、reused=0 → 跳过。Galgame 53 条可出。Deploy 遇 Pages <code>syncing_files</code> 10 分钟超时，<code>rerun-failed-jobs</code> 后 200。12-12 经用户明确批准后补出 261211 声优残稿（56 条/19 账号，仍只到 04:16 JST）。</td>
+    </tr>
+    <tr>
+      <td><strong>12-12</strong><br>261212 / -g / -gp</td>
+      <td class="ok">三期全出（跨 12-13 收尾）</td>
+      <td>12-12 23:10 → 12-13 ~11:30<br>（最长，受限速中断）</td>
+      <td><code>f6891a3</code> / <code>c12bfc9</code> / <code>412801e</code></td>
+      <td>Step 0 dispatch 两次超时；本机兜底补稀疏声优切片，B站补 18 条 Galgame；voice skeleton 需 <code>--no-pull</code>（本地兜底数据阻挡 X-Reader pull）。Gplus 缓存目录全命中导致 24 账号熔断器误判 abort，挪走缓存后全量重抓 368 ok / 38 error（约 32 分钟），回复抓取全灭（12 profile + 30 status 429，补充源不阻塞）。中途速率限制中断，跨日到 12-13 才全部完成。</td>
+    </tr>
+    <tr>
+      <td><strong>12-13</strong><br>261213（仅声优）</td>
+      <td class="bad">调查时点仅声优残稿；Galgame/Gplus 缺期（后续已补出）</td>
+      <td>12-13 23:10 → 12-14 07:20<br>（约 8h10m）</td>
+      <td><code>2e5e33a</code>（仅 <code>data/daily/261213/</code> + voice 切片 42 行 + 长图）</td>
+      <td>上游 X-Reader 当日至少 6 个 fetch run 被 <code>cancelled</code>（15:11Z/16:01Z/19:01Z/19:20Z 各一对），23:20Z/23:28Z 又重派两对；<strong>源切片仅 42 行</strong>；<code>dispatch.json</code> 只有 <code>d-01</code>(42 行) + <code>new_works</code>(3 行) 两个 base 单元，base gate 覆盖 39 / 隔离 3；<code>state.json</code> 显示 base 闸门通过后到详细单元完成之间有约 <strong>6h40m 状态停滞</strong>（推断为模型速率限制/会话中断）。正文出现 <code>C109→C</code> 改写事故。调查时点 Deploy <code>49178069055</code> 仍 in_progress、线上 404；后续已 success / 200，Galgame/Gplus 亦已人工补出（见第九节）。</td>
+    </tr>
+    <tr>
+      <td><strong>12-14</strong><br>261214</td>
+      <td class="t-tbc">截至调查时点未出稿（待确认）</td>
+      <td>—</td>
+      <td>无</td>
+      <td>voice 的 12-14 切片仅 <strong>2 行</strong>（published_at 12-13T15:11~15:15Z），galgame / gplus 的 12-14 切片<strong>不存在</strong>；X-Reader 最近 run 停留在 12-13 23:28Z。JST 12-14 窗口按排期应在 12-14 23:10 CST 启动，调查时尚未开始。</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>三、数据覆盖实测（xreader JSONL）</h2>
+<p class="small">只读 Python 统计：<code>published_at</code> 为 UTC；"正常水平"参照 12-08~12-10 运行记录（voice 387~480 条、galgame 222~286 条、gplus 切片 204~211 行 / 抓取 497~542 条）。当前文件多为事后回灌/恢复态，与当时可用量可能不同，故并列运行记录口径。</p>
+<table>
+  <thead><tr><th>品种</th><th>日期</th><th>行数</th><th>published_at 覆盖（UTC）</th><th>运行记录口径</th><th>判断</th></tr></thead>
+  <tbody>
+    <tr><td>voice</td><td>12-11</td><td>77</td><td>12-10T15:00 → 12-11T14:43</td><td>当时仅 56 条，止于 04:16 JST</td><td class="bad">断供，跳过 → 后补残稿</td></tr>
+    <tr><td>voice</td><td>12-12</td><td>58</td><td>12-11T15:02 → 12-12T14:59</td><td>本地兜底补稀疏切片</td><td class="bad">严重不足，跨日出稿</td></tr>
+    <tr><td>voice</td><td>12-13</td><td><strong>42</strong></td><td>12-12T16:46 → 12-13T14:11</td><td>261213 唯一素材</td><td class="bad">残稿</td></tr>
+    <tr><td>voice</td><td>12-14</td><td><strong>2</strong></td><td>12-13T15:11 → 12-13T15:15</td><td>无出稿</td><td class="bad">几乎为空</td></tr>
+    <tr><td>galgame</td><td>12-11</td><td>53</td><td>12-10T15:00 → 12-11T14:00</td><td>当日唯一出稿品种</td><td class="warn">偏低但可出</td></tr>
+    <tr><td>galgame</td><td>12-12</td><td>18</td><td>12-11T16:00 → 12-12T13:00</td><td>+18 条 B站补足</td><td class="bad">严重不足</td></tr>
+    <tr><td>galgame</td><td>12-13</td><td colspan="3"><strong>文件不存在</strong>（<code>data/xreader/galgame/2026-12-13.jsonl</code> 缺失）</td><td class="bad">261213-g 缺期</td></tr>
+    <tr><td>gplus</td><td>12-11</td><td>204</td><td>12-10T15:00 → 12-11T14:59</td><td>当时仅 27 条 / 17 账号可用</td><td class="bad">261211-gp 跳过</td></tr>
+    <tr><td>gplus</td><td>12-12</td><td>211</td><td>12-11T15:02 → 12-12T14:32</td><td>全量重抓 368 ok / 38 error 后才出</td><td class="warn">勉强可出</td></tr>
+    <tr><td>gplus</td><td>12-13</td><td colspan="3"><strong>文件不存在</strong>（<code>data/xreader/gplus/2026-12-13.jsonl</code> 缺失）</td><td class="bad">261213-gp 缺期</td></tr>
+    <tr><td>gplus</td><td>12-14</td><td colspan="3"><strong>文件不存在</strong></td><td class="bad">无出稿</td></tr>
+  </tbody>
+</table>
+
+<h2>四、根因分类与证据链</h2>
+
+<h3>4.1 上游外部不可控 <span class="tag t-proved">已证实</span></h3>
+<div class="panel">
+  <p><strong>① Nitter 生态自 12-11 起全球性失效。</strong>不是本地单点：<code>README/reports/nitter-outage-2026-12-12.md</code> 记载 Teapawt 四站（nitter.cf/gq、xitter.gq、teapawt.org）同一运营方，全部 Cloudflare Turnstile 429；Anubis 站解 PoW 后 "RSS feed disabled / Profile views disabled"；goyimx 全账号 "Rate limited"；Status.d420.de 于 2026-12-11 23:07 UTC 将所有实例标为不健康。</p>
+  <p><strong>② "HTTP 200" 不等于有数据。</strong>同一报告回看 run <code>48821898576</code>/<code>48821905255</code>：X-Reader 的 <code>_looks_like_payload()</code> 判定 409 行 200 全是 challenge/interstitial（815 行 challenge 判定、58 账号 all providers failed），Summarise 读截断 JSON 抛 <code>JSONDecodeError</code>，Commit 步骤提交的是 58/42 行<strong>失败记录</strong>而非推文。</p>
+  <p><strong>③ GitHub Actions 侧持续 cancelled（本次 API 实测）。</strong></p>
+  <pre><code>EpsilonGG/X-Reader actions/runs（GET，2026-12-14 调查时点）
+49178924936 | 2026-12-13T23:28:33Z | pending     | Fetch X data — Galgame
+49178921810 | 2026-12-13T23:28:31Z | in_progress | Fetch X, RSS and YouTube
+49178081860 | 2026-12-13T23:20:20Z | in_progress | Fetch X data — Galgame
+49152590254 | 2026-12-13T19:20:44Z | cancelled   | Fetch X data — Galgame
+49150484841 | 2026-12-13T19:01:21Z | cancelled   | Fetch X, RSS and YouTube
+49131382375 | 2026-12-13T16:01:36Z | cancelled   | Fetch X data — Galgame
+49131378643 | 2026-12-13T16:01:34Z | cancelled   | Fetch X, RSS and YouTube
+49126074310 | 2026-12-13T15:11:13Z | cancelled   | Fetch X data — Galgame
+49126070529 | 2026-12-13T15:11:11Z | cancelled   | Fetch X, RSS and YouTube
+→ 12-13 至少 8 次派发中 6 次 cancelled，直接解释当天源切片缺口。</code></pre>
+  <p><strong>④ 模型/会话速率限制（半外部）。</strong>12-08、12-12 运行记录明确写 "rate-limit interruption"；12-13 的 V2 state 出现长时间停滞（见 4.3）。这类限制无法从仓库侧消除，只能靠状态机看门狗与断点续跑缓解。</p>
+</div>
+
+<h3>4.2 本地网络与代理漂移 <span class="tag t-proved">已证实</span></h3>
+<div class="panel">
+  <p>12-10 起自动化配置的 <code>7897</code> 挂掉；GitHub 直连可用，Clash 实际监听 <code>7890</code>。<code>scripts/gplus_fetch.py:92-95</code> 已把默认改为 <code>LOCAL_PROXY = http://127.0.0.1:7890</code>、7897 作为 fallback，并注释"探测真正工作的端口而不是写死 372 个 error 文件"——脚本层已修，但自动化 <code>DAILY_PROXY</code> 与部分调用仍指向 7897，属<strong>配置/脚本不一致</strong>。另有遗留会话代理 <code>60237</code> 造成 12-10 一次 git push 502 假故障，清代理变量后确认 commit 已在远端。本次探针：`7897→403`、`7890→000（不可达）`、直连 `→200`，说明端口漂移仍在发生。</p>
+</div>
+
+<h3>4.3 本地兜底与 V2 出稿链 <span class="tag t-proved">已证实</span> / <span class="tag t-infer">推断</span></h3>
+<div class="panel">
+  <p><strong>① 兜底切片过短被当成真素材。</strong>dispatch 失败后走"本机分片抓取 + <code>daily_prepare --no-pull</code>"，只捞到稀疏片段（12-12 声优、12-13 仅 42 行）。这些切片进入 V2 后内容量断崖：<code>out/261213/v2/quality-meta.json</code> 显示 <code>works:0, highlights:10, insights:0, interactions:3</code>，对照 12-10 声优 14 highlights/12 works/4 interactions/80 people。</p>
+  <p><strong>② 12-13 V2 状态停滞（关键证据）。</strong></p>
+  <pre><code>out/261213/v2/state.json（节选，UTC）
+created_at: 2026-12-13T16:21:12Z        (= 本地 12-14 00:21)
+detailed.completed_at: 2026-12-13T16:36:54Z (= 本地 00:36)  → base_gate_passed
+new_works/highlights/interactions completed_at: 2026-12-13T23:18:25~26Z (= 本地 07:18)
+editorial_gate_passed: 2026-12-13T23:17:17Z (= 本地 07:17)
+publish.status: "pending", published_at: null   ← 快照时未发布
+
+out/261213/v2/dispatch.json
+units: d-01 rows=42 quarantined_rows=3 | new_works rows=3 quarantined_rows=3
+counts: base_units=2, editorial_units=0
+out/261213/v2/gates/base.json : covered 39 / required 39 / quarantined 3 / unresolved 3
+→ base 闸门（00:36）之后约 6h40m 才有详细/主编推进；期间无 ok/refuse 事件落账。</code></pre>
+  <p><span class="tag t-infer">推断</span> 这段停滞最可能是模型速率限制 / 会话中断后人工恢复（12-08、12-12 有同类明确记录），而非脚本计算耗时；但 <code>state.json</code> 没有记录原因，故不标"已证实"。</p>
+  <p><strong>③ 拒答 / 隔离 / 闸门往返是每日固定开销。</strong><code>out/26*/v2/calls.jsonl</code> 仅记录拒答：<code>261206</code> 4 拒答 / 25 ok，<code>261208</code> 6 拒答，<code>261209</code>/<code>261210</code> 各 2 拒答，原因均为 <code>"Sorry, I can't respond to this question."</code>（题面含成人向原文）。流程为"记录 → 换更紧 brief 重答 / preflight 隔离敏感行 → unresolved_ids + base_gate 防凭空归纳"。加上一次全局主编与 base/editorial 两道闸门，任何一环返工都会串行放大耗时。</p>
+  <p><strong>④ Gplus 缓存/熔断坑。</strong>运行记录 12-12/12-13：<code>gplus_fetch.py</code> 的 24 账号熔断器只认 <code>ok</code> 不认 <code>cached</code>，缓存全命中时误判 abort；必须先把缓存目录挪到备份再全量重抓。12-11 Gplus 24/24 HTTPError、reused=0 直接整期跳过；12-11/12-12/12-13 均出现回复抓取全灭（Nitter HTML 429，属补充源、不阻塞）。</p>
+</div>
+
+<h3>4.4 CI 与发布侧 <span class="tag t-proved">已证实</span></h3>
+<div class="panel">
+  <ul class="clean">
+    <li><strong>40 天滚存反复删旧切片：</strong>12-04/05/07/08/09 均记录 X-Reader retention 删除或重写被已发布报告引用的旧 <code>data/xreader/**/*.jsonl</code>，导致 CI <code>test_all_real_source_keys_resolve</code> 失败（12-05 达 204 个 unresolved key、12-07 达 264/337、12-08 达 471）。处置固定为"从父提交恢复旧切片 + 手动派发 deploy.yml（path-only 改动不触发）"。<code>MEMORY.md</code> 还警告本地 <code>data/period-sources/backfill-links.json</code> 会造成假通过，校验时必须临时移走。</li>
+    <li><strong><code>works</code> ≤24 上限：</strong>12-05 记录声优/Galgame <code>works</code> 超 Astro schema max 24 致 CI Type check 失败，需 reopen→trim→apply→confirm→publish --force。</li>
+    <li><strong>Gplus 字段顺序铁律：</strong><code>people</code> 字段顺序固定 <code>handle,name,category,summary,via,sources</code>；缺 <code>via</code> 会让出口与正本非逐字节相同、整站不部署（12-07 事故，98 行补 <code>via: []</code>）。</li>
+    <li><strong>261213 发布已闭环（后续更新）：</strong>调查时点 Deploy run <code>49178069055</code> 尚在 <code>in_progress</code>、页面 404；后续复查该 run 已 <code>success</code>，<code>/daily/261213/</code> 返回 <strong>200</strong>。当天 Galgame / Gplus 缺期已在本轮补出（见第九节）。<span class="tag t-proved">已证实</span></li>
+  </ul>
+</div>
+
+<h3>4.5 显示名改写 bug 与流程/脚本漂移 <span class="tag t-proved">已证实</span>（修复未提交）</h3>
+<div class="panel">
+  <p><strong>① C109→C（本次 12-13 事故）。</strong><code>scripts/account_names.py::_rewrite_specs()</code> 的工作树 diff 自带注释与回归测试：</p>
+  <pre><code>diff -- scripts/account_names.py
+@@ _rewrite_specs @@  (工作树，未提交)
++        # `c109 -> C` 这类缓存别名不能拿去改写正文：C109 是漫展届次/摊位
++        # 等常见标记，裸串替换会把「C109周四」变成「C周四」（261213 事故）。
++        # 一位显示名 + 带数字的 handle 不构成可靠的 bare-handle 证据。
++        if len(short) &lt; 2 and any(ch.isdigit() for ch in handle):
++            continue
+
+diff -- tests/test_account_names.py
++    def test_comic_market_tag_is_not_rewritten_to_single_letter(self):
++        # data/gplus-author-names.json 有 c109 -&gt; C；C109 同时是漫展届次，
++        # 不能把正文里的「C109周四」改成「C周四」（261213 出稿事故）。
++        text = "C109周四东7 V-34a展出，C109次日南o-20b售卖。"
++        self.assertEqual(text, account_names.rewrite_prose(text, "voice"))</code></pre>
+  <p>同类既有artifacts在 12-11 运行记录中已出现：<code>C109→C</code>、<code>VAScripts→VISUAL ARTS VISUAL ARTS Scripts</code>、<code>2026→Gary M</code>（坏 author-name 缓存）。前者当时靠"在源文本里避开"处理，本次才从代码层修。</p>
+  <p><strong>② batch pipeline 未提交。</strong><code>git status --short</code> 显示 6 个 <code>A</code> 文件；<code>git log -- scripts/daily/batches.py</code> 为空、<code>git cat-file -e HEAD:... → NO</code>，即从未 commit。但 <code>docs/daily-report-guide.md:417-422</code> 已文档化 <code>daily_v2.py batch --max-concurrency 3</code>，<code>scripts/v2/cli.py:44,174</code> 已注册 <code>batch</code> 子命令，<code>scripts/v2/__init__.py:23</code> 的 <code>PROMPT_VERSION=3</code>（MEMORY.md 仍写 2）。文档/CLI 跑在前面、脚本实现留在未提交工作树，是典型漂移。</p>
+  <p><strong>③ 其他漂移：</strong>自动化 prompt 中"B站 1 个账号"与实际 63 个不符（12-08 记录）；<code>daily_prepare.py</code> 是保护文件、末尾仍打印旧提示，运行者易照旧操作；V2 的 <code>__version__=2.0.1</code> 未变但 prompt 版本已 3。</p>
+</div>
+
+<h2>五、为什么"这几天都不正常"——总因果链</h2>
+<div class="panel">
+  <ol class="chain">
+    <li><strong>外部触发：</strong>12-11 起 Nitter 生态整体失效（Turnstile / Anubis / RSS disabled / rate limited），X-Reader 拿不到任何可解析 payload；GitHub Actions 上的 fetch run 反复 <code>cancelled</code>（12-13 实测 6 次）。<span class="tag t-proved">已证实 · 不可控</span></li>
+    <li><strong>网络叠加：</strong>同一时期自动化指定的代理 <code>7897</code> 挂掉、实际端口漂到 <code>7890</code>；直连派发可用但本地 fallback 与 B站/Gplus 抓取需正确选端口，遗留 <code>60237</code> 还制造过假 502。<span class="tag t-proved">已证实 · 部分可修</span></li>
+    <li><strong>兜底降级：</strong>dispatch 失败后改走本机分片兜底，只捞到稀疏切片（12-12 声优、12-13 仅 42 行；galgame/gplus 12-13 直接没有）。这些不足量数据仍被当作真素材送进 V2。<span class="tag t-proved">已证实 · 可修（覆盖门槛）</span></li>
+    <li><strong>V2 放大：</strong>单元拒答 → 隔离 / 换 brief 重答；一次全局主编 + 两道 gate 串行；模型限速造成 12-13 约 6h40m 状态停滞。日常出稿从"1 小时内"变成 2.5~8 小时。<span class="tag t-proved">已证实</span> + <span class="tag t-infer">停滞原因推断</span></li>
+    <li><strong>Gplus 最先断：</strong>对 Nitter 依赖最深，24 账号熔断 + cached 不计入成功，上游一坏就整期跳过（12-11-gp、12-13-gp 缺期）；缓存重抓需 32 分钟。<span class="tag t-proved">已证实 · 可修</span></li>
+    <li><strong>CI/发布追加人工：</strong>40 天滚存每次 pull 都删旧切片 → source-key 失败 → 人工从 git 历史恢复 + 手动派发 deploy；works≤24、Gplus via 字段、长图 WebP 高度都要人工 trim。调查时点 12-13 期 deploy in_progress、页面 404，后续已恢复 200。<span class="tag t-proved">已证实 · 可修</span></li>
+    <li><strong>流程漂移收尾：</strong>prompt/docs 已写 V2 + batch，但 6 个 batch 脚本未提交、prompt 账号数过期、daily_prepare 旧提示、显示名改写 bug 直到本次才从代码层修并推送——此前运行者依赖的是记忆与工作树，而非可复现的提交。<span class="tag t-proved">已证实 · 可修（提交即可）</span></li>
+  </ol>
+</div>
+
+<h2>六、已修 / 未修清单</h2>
+<div class="cols">
+  <div class="box">
+    <h3 class="ok">已修（含本次）</h3>
+    <ul class="clean">
+      <li>X-Reader PAT <code>Actions: write</code> 权限（12-02 起 dispatch 恢复）。</li>
+      <li><code>gplus_fetch.py</code> 默认代理改 7890、7897 兜底 + 代理探测（commit <code>9476cbd</code> 附近）。</li>
+      <li>Nitter 实例表已提交到 X-Reader 仓：主配置 <code>config/config.yaml</code>（commit <code>4fb92f1</code>）与 <code>probe-nitter.yml</code>；用户点名的实例当时<strong>未同步进 Galgame 配置</strong>，本轮已补进 <code>config/config.galgame.yaml</code> 并推送（commit <code>33d56ae</code>）。</li>
+      <li>V2 链路切换（12-07）+ 全局主编 + quarantine/unresolved_ids 防凭空归纳。</li>
+      <li>261211 声优残稿经用户批准后补出（<code>ec81536</code>）。</li>
+      <li><strong>本次：C109→C 显示名改写修复 + 回归测试已推送</strong>（<code>scripts/account_names.py</code>、<code>tests/test_account_names.py</code>，commit <code>e2aad31</code>）。</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3 class="bad">仍未修 / 未闭环</h3>
+    <ul class="clean">
+      <li>上游 Nitter 生态（外部，只能缓解，无法在本仓修复）。</li>
+      <li>自动化 <code>DAILY_PROXY=7897</code> 与实际 7890 不一致；会话代理 60237 残留。</li>
+      <li>Gplus 熔断器把 <code>cached</code> 当失败；缓存需手动挪备份才能重抓。</li>
+      <li>40 天滚存旧切片恢复仍靠人工；source-key 本地假通过（backfill-links.json）。</li>
+      <li>V2 状态停滞无看门狗 / 自动续跑；拒答无自动降级策略。</li>
+      <li>6 个 batch 脚本仍未提交；显示名修复已推送；prompt 账号数、daily_prepare 旧提示、PROMPT_VERSION 文档不一致。</li>
+      <li>12-13 galgame/gplus 缺期已人工补出并全部上线（200）；12-14 本期仍未出稿。Galgame Nitter 实例漏同步已修（<code>33d56ae</code>）。</li>
+    </ul>
+  </div>
+</div>
+
+<h2>七、修复与加固建议（按优先级）</h2>
+<table>
+  <thead><tr><th>优先级</th><th>动作</th><th>具体文件 / 命令 / 检查点</th></tr></thead>
+  <tbody>
+    <tr><td><span class="prio p0">P0</span></td><td>先闭环 12-13 期并确认 12-14 窗口</td><td>
+      GET <code>actions/runs/49178069055</code> 看结论；若失败用 <code>gh</code>（本机无 gh 则用 PAT GET + 手动 rerun-failed-jobs）重跑；确认 <code>/daily/261213/</code> 返回 200。检查 12-14 23:10 是否正常派发；若 voice 12-14 切片仍为 2 行且 galgame/gplus 缺失，按"不造残稿"规则报告跳过，不要补写。<br>
+      <code>curl -s -o /dev/null -w '%{http_code}' https://epsilongg.github.io/daily/261213/</code>
+    </td></tr>
+    <tr><td><span class="prio p0">P0</span></td><td>提交并推送显示名修复</td><td>
+      <code>scripts/account_names.py</code> + <code>tests/test_account_names.py</code> 已修复并推送（commit <code>e2aad31</code>，<strong>不要 git add -A</strong>，工作树仍有大量未提交项）。检查点：<code>python -m unittest tests.test_account_names -v</code> 新用例通过。
+    </td></tr>
+    <tr><td><span class="prio p0">P0</span></td><td>让自动化代理配置与脚本一致</td><td>
+      把自动化 <code>DAILY_PROXY</code> 从 7897 改为探测式（复用 <code>gplus_fetch.py::pick_proxy</code> 逻辑）；清除会话级 <code>https_proxy=60237</code>。检查点：<code>trigger_fetch.py --verify-only --date &lt;当日&gt;</code> 返回的最后一条距 24:00 ≤ <code>COVERAGE_SLACK=2h</code>。
+    </td></tr>
+    <tr><td><span class="prio p1">P1</span></td><td>Gplus 缓存熔断与重抓幂等</td><td>
+      修改 <code>scripts/gplus_fetch.py</code> 的 24 账号熔断统计，把 <code>status=="cached"</code> 计入成功；或提供 <code>--reset-cache/--cache-dir</code> 参数替代"手工 mv 到备份目录"。检查点：全缓存场景下不 abort；12-12/12-13 的坑不再复现。
+    </td></tr>
+    <tr><td><span class="prio p1">P1</span></td><td>覆盖度硬门槛，禁止残稿悄悄进 V2</td><td>
+      在 <code>daily_prepare.py --no-pull</code> 与 <code>v2 preflight</code> 之间加最小覆盖校验（voice/galgame 建议 ≥ 运行记录正常量的 30% 且末条距窗口闭合 ≤2h，gplus 同理），不达标直接以 exit 5 报告跳过而非出残稿。检查点：12-13 的 42 行会在此被显式标记。
+    </td></tr>
+    <tr><td><span class="prio p1">P1</span></td><td>40 天滚存自动恢复 + 严格 source-key 校验</td><td>
+      把"从父提交恢复旧切片 + <code>deploy.yml</code> 手动派发"脚本化（复用 <code>MEMORY.md</code> 的 5 步骤）；校验时强制临时移走 <code>data/period-sources/backfill-links.json</code>。检查点：<code>test_all_real_source_keys_resolve</code> 在"隐藏 backfill + 重建 dist"后仍 0 unresolved。
+    </td></tr>
+    <tr><td><span class="prio p1">P1</span></td><td>V2 状态停滞看门狗</td><td>
+      在 <code>scripts/v2/{state,cli}.py</code> 记录每阶段开始时间与心跳，超过阈值（如 45 分钟无事件）写 <code>events[]</code> 并告警/自动重派该单元，避免 12-13 式 6h40m 黑洞。检查点：<code>state.json</code> 能区分"模型限速"与"脚本卡死"。
+    </td></tr>
+    <tr><td><span class="prio p2">P2</span></td><td>提交 batch pipeline 并统一版本口径</td><td>
+      对 6 个 <code>A</code> 文件与 <code>docs/daily-report-guide.md</code>、<code>scripts/v2/__init__.py</code>、<code>MEMORY.md</code>（<code>PROMPT_VERSION</code> 2→3）做一次对齐提交；修正自动化 prompt 里"B站 1 个账号"为实际值；更新 <code>daily_prepare.py</code> 末尾旧提示。检查点：<code>git status</code> 不再出现这 6 个 A；文档与代码引用的命令一致。
+    </td></tr>
+    <tr><td><span class="prio p2">P2</span></td><td>works≤24 / 长图高度前置预检</td><td>
+      在 answer/apply 阶段加 <code>works</code> 计数断言与 WebP 高度预检（复用 <code>scripts/daily/image.py</code>），避免 publish 后 CI 失败或临时 trim 报告。检查点：12-05/12-07 的返工消失。
+    </td></tr>
+    <tr><td><span class="prio p3">P3</span></td><td>降低对单一上游的依赖（战略性）</td><td>
+      当前所有品种都压在 Nitter 公共实例上；建议评估私有实例 / X API / 登录态数据源作为付费或备用通道，并把 <code>probe-nitter.yml</code> 的结果接入出稿决策（0/33 可用时直接跳过而非反复派发）。此项属外部资源，需用户裁决。
+    </td></tr>
+  </tbody>
+</table>
+
+<h2>八、待确认事项与证据索引</h2>
+<div class="panel">
+  <p><strong>待确认：</strong></p>
+  <ul class="clean">
+    <li>~~Deploy run <code>49178069055</code> 的最终结论与 <code>/daily/261213/</code> 是否恢复 200~~（已确认 success / 200，见第九节）。</li>
+    <li>12-13 约 6h40m V2 停滞的确切原因（推断为速率限制/会话中断，<code>state.json</code> 未记录）。</li>
+    <li>12-14 JST 窗口（12-14 23:10 CST 起）是否按排期运行、三期能否正常出稿。</li>
+    <li>261213 初版正文中 <code>C109→C</code> 是否已实际写入当时的 <code>data/daily/261213/report.json</code>；该期已用补齐素材重出并覆盖，重出版按修复后的逻辑生成。修复代码已推送（<code>e2aad31</code>）。</li>
+  </ul>
+  <p><strong>关键证据文件索引：</strong></p>
+  <ul class="clean">
+    <li><code>.workbuddy/memory/automations/f1fe582b-e690-45d9-b7ae-0856d000c1cc/memory.md</code> — 12-01~12-12 逐日运行记录（行 62-97 为 12-08~12-12）。</li>
+    <li><code>.workbuddy/memory/{2026-11,12,13}.md</code>、<code>MEMORY.md</code> — 已知陷阱与 CI/V2 口径。</li>
+    <li><code>README/reports/nitter-outage-2026-12-12.md</code> — Nitter 实例巡检与 200≠payload 论证。</li>
+    <li><code>out/261213/v2/{state,dispatch,quarantine,quality-meta}.json</code>、<code>gates/{base,editorial}.json</code> — 12-13 出稿链路实测。</li>
+    <li><code>out/26*/v2/calls.jsonl</code> — 拒答记录（261206/208/209/210）。</li>
+    <li><code>scripts/account_names.py</code>、<code>tests/test_account_names.py</code> — C109 修复与回归测试（commit <code>e2aad31</code>）。</li>
+    <li><code>scripts/gplus_fetch.py:92-129</code>、<code>scripts/trigger_fetch.py:1-30,90-120</code>、<code>docs/daily-report-guide.md:399-437</code> — 代理、派发与 V2/batch 命令。</li>
+    <li><code>git log/status</code> 与 GitHub REST API（<code>actions/runs</code>、页面 HTTP 码，仅 GET）— 提交时间线、未提交项、run 状态与线上可达性。</li>
+  </ul>
+</div>
+
+<h2>九、后续处置更新（2026-12-14 08:5x CST）</h2>
+<div class="panel">
+  <p>调查结束后已按「重抓源文件 → 补出缺期」的路径实际处置，结论更新如下：</p>
+  <ul class="clean">
+    <li><strong>重抓结果：</strong>X-Reader 两路 workflow 派发后均在约 30 分钟被 <code>cancelled</code>；本机兜底 voice/galgame 分片全部超时（voice 仅补到 46 条、galgame 0 条）。改用 nitter.cf 直抓：<code>out/gplus/raw</code> 367 ok / 39 error（Gplus 名单 406 号、26848 items，耗时 41 分钟）；<code>out/voice-nitter/raw</code> 166 ok / 86 error（声优名单 252 号、10118 items，耗时 30 分钟）。</li>
+    <li><strong>源文件重建：</strong>从 Gplus 原始抓结果中按 Galgame 名单筛出 110 条 12-13 JST 条目并入 <code>.xreader/data-galgame/items/x.jsonl</code>；从 voice 直抓结果中并入 83 条。切片最终为 voice 130 行 / galgame 119 行 / gplus 207 行，末条分别到 23:11 / 23:51 / 23:53 JST，覆盖合格。</li>
+    <li><strong>补出与上线：</strong><code>261213-g</code>（12 highlights / 10 works / 2 interactions / 30 people）commit <code>d12e295</code>，deploy 49186788271 success，页面 200；<code>261213-gp</code> / <code>Gplus_025</code>（13 highlights / 4 insights / 6 interactions / 77 people）commit <code>406d8ab</code>，deploy 49187543299 success，页面 200。两期推送前隐藏 <code>backfill-links.json</code> 的严格 source-key 检查均为 0 unresolved。</li>
+    <li><strong>补充源失败：</strong>Gplus 玩家号回复串抓取 12 profile / 30 status 页全部 HTTPError（exit 1），本次未拿到回复串，互动只按 RSS 主线真实素材归纳，未编造。</li>
+    <li><strong>声优重出：</strong>261213 旧版只有 42 行残稿；补齐到 130 行切片后已重建骨架并重跑 V2（86 条窗口素材 / 42 账号 / 9 行隔离）。终版 15 highlights / 4 works / 4 interactions / 37 people，Ci-en 版同步覆盖；commit <code>69a5784</code>，deploy 49189830492 success，页面 200。旧版 <code>out/261213/v2/</code> 备份在 <code>out/261213/v2_20261214_previous/</code>。装配时 7 个混合大小写 handle 曾被误判「不在名单」，改为名单原始大小写后保留（不是删人）。</li>
+    <li><strong>修复提交：</strong><code>scripts/account_names.py</code> 的 <code>C109→C</code> 误改写修复及 <code>tests/test_account_names.py</code> 回归测试已通过本地 pytest 并推送（commit <code>e2aad31</code>）；6 个 batch 脚本仍未提交，P2 建议不变。</li>
+    <li><strong>Nitter 源补同步：</strong>复核用户 12-12 点名的实例发现：站点脚本 <code>scripts/gplus_fetch.py:ENDPOINTS</code> 与 X-Reader 主配置 <code>config/config.yaml</code> 都已收录 <code>goyimx.com / teapawt.org / nitter.gq / nitter.cf / xitter.cf / nitter.netbub.com</code>（<code>xitter.gq</code> 作为同族一并加入），但 <strong>Galgame 配置 <code>config/config.galgame.yaml</code> 漏了其中 5 个</strong>，只有老的 <code>nitter.cf</code>，其余还停在 candidates。本轮已把这些实例补进 endpoints 并同步到 X-Reader 远端 main（commit <code>33d56ae</code>），两份配置现已对齐。注意：这是“正式源列表漏同步”的修复，不代表这些公共实例在 12-12 探针时已恢复可用。</li>
+  </ul>
+</div>
+
+<footer>
+  本报告由只读调查生成于 2026-12-14 07:3x CST · 第九节为 08:5x 起的后续处置更新（17:3x 补记 Nitter 源漏同步修复）·
+  单文件、无外部 CDN 依赖、浅色主题、可打印。
+</footer>
+
+</div>
+</body>
+</html>
