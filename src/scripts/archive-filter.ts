@@ -11,8 +11,11 @@
  *   本脚本拿到命中 URL 的集合后，用它去筛选 DOM 里已有的列表项——这样年份分组、
  *   标签 AND、分页、AI 滑块全都不用改，也不会出现「索引里有、列表里没有」的孤儿结果。
  * - `astro dev` 下没有索引文件，此时退回「标题 + 摘要 + 标签」的子串匹配，开发时不至于没得搜。
- * - 分页：每页最多 PAGE_SIZE 篇；分页作用于「筛选后的结果集」，与搜索/标签联动。
+ * - 分页：每页条目数由 `[data-archive-filter]` 上的 `data-page-size` 决定（默认 10，
+ *   日报归档设 30）；分页作用于「筛选后的结果集」，与搜索/标签联动。
  *   没有 JS 时所有文章照常显示（分页控件默认 hidden，由脚本在有多页时才显示）。
+ * - 左侧栏日期 / 期号锚点：目标可能在别的页上（此时对应分组是 hidden 的），
+ *   所以点选时先翻到目标最新一条所在的页，再滚过去——不能停在原页毫无反应。
  */
 
 interface ArchiveItem {
@@ -32,8 +35,14 @@ interface ArchiveItem {
   excerptEl: HTMLElement | null;
 }
 
-/** 每页最多显示的笔记数量 */
-const PAGE_SIZE = 10;
+/** 每页默认条目数；日报归档等页面用 `data-page-size` 覆盖。 */
+const DEFAULT_PAGE_SIZE = 10;
+
+/** 从 data 属性读每页条数；非正整数一律退回默认值，避免除零。 */
+function pageSizeOf(root: HTMLElement): number {
+  const raw = Number.parseInt(root.dataset.pageSize ?? '', 10);
+  return Number.isFinite(raw) && raw > 0 ? raw : DEFAULT_PAGE_SIZE;
+}
 
 /** Pagefind 浏览器端入口（构建产物，`astro dev` 下不存在）。 */
 const PAGEFIND_ENTRY = `${import.meta.env.BASE_URL}pagefind/pagefind.js`;
@@ -108,6 +117,8 @@ function initArchiveFilter(): void {
   const root = document.querySelector<HTMLElement>('[data-archive-filter]');
   if (!root) return;
 
+  const pageSize = pageSizeOf(root);
+
   const form = root.querySelector<HTMLFormElement>('[data-search-form]');
   const input = root.querySelector<HTMLInputElement>('[data-search-input]');
   const clearSearch = root.querySelector<HTMLButtonElement>('[data-search-clear]');
@@ -172,6 +183,8 @@ function initArchiveFilter(): void {
   let debounceTimer = 0;
 
   let currentPage = 1;
+  /** 上一次 apply() 的命中序列，供侧栏锚点算出目标落在第几页。 */
+  let matchedSnapshot: ArchiveItem[] = [];
 
   const renderPagination = (totalPages: number): void => {
     if (!paginationNav) return;
@@ -248,10 +261,11 @@ function initArchiveFilter(): void {
     }
 
     // 3. 分页作用于筛选结果集
-    const totalPages = Math.max(1, Math.ceil(matched.length / PAGE_SIZE));
+    matchedSnapshot = matched;
+    const totalPages = Math.max(1, Math.ceil(matched.length / pageSize));
     if (currentPage > totalPages) currentPage = totalPages;
-    const start = (currentPage - 1) * PAGE_SIZE;
-    const end = start + PAGE_SIZE;
+    const start = (currentPage - 1) * pageSize;
+    const end = start + pageSize;
 
     // 4. 可见性 = 匹配筛选 且 落在当前页
     for (const item of items) {
@@ -411,6 +425,66 @@ function initArchiveFilter(): void {
     if (!Number.isNaN(page)) {
       currentPage = page;
       apply();
+    }
+  });
+
+  /**
+   * 左侧归档日期栏的锚点跳转。
+   *
+   * 侧栏的月份（日报）/ 期号（周报）是 `<section id>` 或 `<li id>`，锚点本身指向的
+   * 分组可能落在别的页上——分页脚本把不在当前页的条目连同分组一起 hidden 掉了，
+   * 浏览器原生锚点就「点了没反应」。这里拦下点击：找到目标分组里最新的一条，
+   * 翻到它所在的页，再滚过去。分组被筛选条件全挡掉时先清筛选，保证跳得到。
+   *
+   * 只在带分页的归档页生效：笔记列表没有 ArticleSidebar，文章页不加载本脚本。
+   */
+  document.addEventListener('click', (event) => {
+    const anchor = (event.target as Element).closest<HTMLAnchorElement>('a[data-toc-link]');
+    if (!anchor) return;
+    const id = decodeURIComponent((anchor.getAttribute('href') ?? '').replace(/^#/, ''));
+    if (!id) return;
+    const target = document.getElementById(id);
+    if (!target) return;
+
+    // 目标分组的条目：周报是 <li> 自己，日报是 <section> 里的 <li>。
+    const groupItems = items.filter(
+      (item) => item.el === target || target.contains(item.el),
+    );
+    if (groupItems.length === 0) return;
+
+    // 分组被筛空时先看是不是筛选造成的；是就清掉筛选重算。
+    if (!groupItems.some((item) => item.el.hasAttribute('data-matched'))) {
+      const hasFilter =
+        (input?.value ?? '').trim() !== '' ||
+        tagButtons.some((btn) => btn.getAttribute('aria-pressed') === 'true') ||
+        (aiToggle?.checked ?? false);
+      if (hasFilter) {
+        if (input) input.value = '';
+        for (const btn of tagButtons) btn.setAttribute('aria-pressed', 'false');
+        if (aiToggle) aiToggle.checked = false;
+        matchSet = null;
+        matchTerm = '';
+        excerpts = new Map();
+        searchSeq += 1;
+        apply();
+      }
+    }
+
+    // 分组里 DOM 顺序第一条就是「当年当月最新一期」（列表本身按日期倒序）。
+    const newest = groupItems.find((item) => item.el.hasAttribute('data-matched'));
+    if (!newest) return;
+
+    // apply() 把命中项按 items 的 DOM 顺序放进 matched，用 Its index 定位页号。
+    const idx = matchedSnapshot.indexOf(newest);
+    if (idx >= 0) {
+      event.preventDefault();
+      currentPage = Math.floor(idx / pageSize) + 1;
+      apply();
+      requestAnimationFrame(() => {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        target.setAttribute('tabindex', '-1');
+        target.focus({ preventScroll: true });
+      });
     }
   });
 

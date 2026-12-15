@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 import ReadingProgress from '../components/ReadingProgress.astro';
+import ArticleSidebar from '../components/ArticleSidebar.astro';
 import { site } from '../config/site';
 import { formatIssueTime, type Daily, type DailyJa } from '../lib/daily';
 import { sourceUrl } from '../lib/daily-plain';
@@ -282,6 +283,30 @@ if (highlights.length === 0) {
 if (roster.length === 0) {
   console.warn(`[daily] ${post.id} 的 people 全为空摘要，「详细」一段不会渲染`);
 }
+/**
+ * 左侧栏目录。只列实际渲染出来的 h2；Gplus 版把互动与洞察合成「总结」，
+ * 声优 / Galgame 版则是分开的两段，所以这里按 kind 分支，避免出现点了跳不过去的锚点。
+ */
+const dailyHeadings: { depth: number; slug: string; text: string }[] = [
+  { depth: 2, slug: 'highlights', text: '今日看点' },
+];
+if (post.data.kind !== 'gplus' && interactions.length > 0) {
+  dailyHeadings.push({ depth: 2, slug: 'interactions', text: '互动' });
+}
+if (categories.some((category) => category.summary.trim().length > 0)) {
+  dailyHeadings.push({ depth: 2, slug: 'categories', text: '分类摘要' });
+}
+if (post.data.kind === 'gplus') {
+  if (insights.length + interactions.length > 0) {
+    dailyHeadings.push({ depth: 2, slug: 'summary', text: '总结' });
+  }
+} else if (insights.length > 0) {
+  dailyHeadings.push({ depth: 2, slug: 'insights', text: '洞察' });
+}
+if (roster.length > 0 || bilibiliGroups.length > 0 || worksInDetail) {
+  dailyHeadings.push({ depth: 2, slug: 'detail', text: '详细' });
+}
+
 if (!description) {
   console.warn(`[daily] ${post.id} 缺 description，副标题会退回标题拼接`);
 } else if (/^\d{4}-\d{2}-\d{2}|摘要（@/.test(description)) {
@@ -332,6 +357,14 @@ if (ja) {
 
   <article class="page article-page">
     <div class="container article-page__inner">
+      <ArticleSidebar
+        title={title}
+        headings={dailyHeadings}
+        homeHref="/daily/"
+        newer={newer ? { href: `/daily/${newer.id}/`, title: newer.data.title } : null}
+        older={older ? { href: `/daily/${older.id}/`, title: older.data.title } : null}
+      />
+
       <div class="article-page__main">
         <a class="back-link" href="/daily/">
           <span aria-hidden="true">←</span> 返回日报
@@ -376,7 +409,7 @@ if (ja) {
 
         <div class="prose">
           <section class="daily-block">
-            <h2>今日看点</h2>
+            <h2 id="highlights">今日看点</h2>
             {
               highlights.length > 0 ? (
                 highlights.map((claim) => <p set:html={withMentions(claim.text)} />)
@@ -393,7 +426,7 @@ if (ja) {
           */}
           {post.data.kind !== 'gplus' && interactions.length > 0 ? (
             <section class="daily-block">
-              <h2>互动</h2>
+              <h2 id="interactions">互动</h2>
               <ul>
                 {interactions.map((claim) => (
                   <li set:html={withMentions(claim.text)} />
@@ -405,7 +438,7 @@ if (ja) {
           {
             categories.some((category) => category.summary.trim().length > 0) ? (
               <section class="daily-block">
-                <h2>分类摘要</h2>
+                <h2 id="categories">分类摘要</h2>
                 <ul class="daily-roster">
                   {categories
                     .filter((category) => category.summary.trim().length > 0)
@@ -452,7 +485,7 @@ if (ja) {
             post.data.kind === 'gplus' ? (
               insights.length + interactions.length > 0 ? (
                 <section class="daily-block">
-                  <h2>总结</h2>
+                  <h2 id="summary">总结</h2>
                   <div class="daily-filter" data-daily-filter role="group" aria-label="按栏目折叠">
                     <span class="daily-filter__label">栏目</span>
                     <button
@@ -493,7 +526,7 @@ if (ja) {
               <>
                 {insights.length > 0 ? (
                   <section class="daily-block">
-                    <h2>洞察</h2>
+                    <h2 id="insights">洞察</h2>
                     <ul>
                       {insights.map((claim) => (
                         <li set:html={withMentions(claim.text)} />
@@ -526,7 +559,7 @@ if (ja) {
           {
             roster.length > 0 || bilibiliGroups.length > 0 || worksInDetail ? (
               <section class="daily-block">
-                <h2>详细</h2>
+                <h2 id="detail">详细</h2>
                 {/*
                   栏目筛选：声优 / Galgame 版有「新作」时默认只亮它，账号栏目要
                   读者自己点开（2026-11-26）；Gplus 仍按版默认创作者栏目。

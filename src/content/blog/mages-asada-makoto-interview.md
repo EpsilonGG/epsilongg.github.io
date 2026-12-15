@@ -4,7 +4,7 @@ description: MAGES. 代表董事社长浅田诚的长篇访谈：从《YU-NO》�
 pubDate: 2026-10-24T01:02:47+08:00
 tags:
   - 翻译访谈
-  - 游戏
+  - 美少女游戏
 source: ai
 ---
 

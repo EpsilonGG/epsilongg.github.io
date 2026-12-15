@@ -28,8 +28,9 @@ Life Science ｜ Vibe Coding ｜ Galgame ｜ Doujin ASMR
 - [首页](https://epsilongg.github.io/) — 个人简介与站点入口
 - [名片](https://epsilongg.github.io/me/) — 个人背景、主要平台、关注领域与项目概览
 - [链接库](https://epsilongg.github.io/morelinks/) — 外部平台、工具、资源和项目链接
-- [笔记](https://epsilongg.github.io/blog/) — 文章、研究记录与长期内容
+- [笔记](https://epsilongg.github.io/blog/) — 文章、研究记录与长期内容；标签中「美少女游戏」与「游戏」分开筛选
 - [日报](https://epsilongg.github.io/daily/) — 每天两期 X 日报：声优版与 Galgame 版，AI 整理
+- [周报](https://epsilongg.github.io/weekly/) — 每周六汇总 Galgame 日报的一期周报
 
 ## 最近更新
 

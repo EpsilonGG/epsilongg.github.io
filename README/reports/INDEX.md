@@ -11,6 +11,7 @@
 | [`03-daily.md`](03-daily.md) | `/daily/`（双版日报） | 动日报前：名单、语言、转发、长图、分句出处 |
 | [`04-weekly.md`](04-weekly.md) | `/weekly/`（含月报规划） | 动周报前：口径、分类、业界动向、方案沿革 |
 | [`05-pipeline-crawl-daily-weekly.md`](05-pipeline-crawl-daily-weekly.md) | 抓取 → 日报 → 周报 全链路 | 想知道「一条推文经过哪些文件、在哪一步被砍、谁写谁读」 |
+| [`site-feature-fixes-2026-12-15.md`](site-feature-fixes-2026-12-15.md) | 功能页修正（两个仓库同步） | 想知道笔记 tag 拆分、归档分页 / 跨页跳转、单篇菜单的来龙去脉 |
 
 ## 现行口径在哪
 
@@ -36,6 +37,7 @@
 
 ## 变更记录
 
+- 2026-12-15：新增 `site-feature-fixes-2026-12-15.md`，记录笔记 tag 拆分、归档分页 / 日期栏跨页跳转与单篇菜单修正（个人主页 + blog-template 同步）。
 - 2026-11-08：首轮归档，周报 v1–v5 等移入 `archive/reports/`。
 - 2026-11-17 上午：17 份一次性报告（55 MB）移入 `_archive-2026-11/`；主目录降到 ~1 MB。
 - 2026-11-17 中午：剩下 22 份按板块合并为 5 份摘要，原始件全部移入 `_archive-2026-11/`。详见 [`01-site-overview.md`](01-site-overview.md) 的「整理沿革」。

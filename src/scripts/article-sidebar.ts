@@ -64,11 +64,16 @@ function initSidebar(): void {
   const update = (): void => {
     ticking = false;
 
+    // 归档页分页会把不在当前页的分组 hidden 掉：隐藏元素的 rect 全是 0，
+    // 混进来会被当成「已滚过」，把高亮钉在错误日期上。每次重算时按当页可见项过滤。
+    const visible = targets.filter((item) => !item.el.hidden);
+    if (visible.length === 0) return;
+
     // 以视口上方 1/4 处为判定线：最后一个越过该线的标题即为当前小节
     const line = window.innerHeight * 0.25;
-    let current = targets[0];
+    let current = visible[0];
 
-    for (const item of targets) {
+    for (const item of visible) {
       if (item.el.getBoundingClientRect().top <= line) {
         current = item;
       } else {

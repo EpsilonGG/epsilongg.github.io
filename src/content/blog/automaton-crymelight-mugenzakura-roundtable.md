@@ -4,7 +4,7 @@ description: 两款同日发售的美少女 Roguelike 开发者对谈：为什�
 pubDate: 2026-11-07T00:45:00+08:00
 tags:
   - 翻译访谈
-  - 游戏
+  - 美少女游戏
 source: ai
 ---
 

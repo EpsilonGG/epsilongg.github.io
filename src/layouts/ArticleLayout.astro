@@ -46,6 +46,7 @@ const ogImage = (ogManifest as Record<string, string>)[post.id];
       <ArticleSidebar
         title={title}
         headings={headings}
+        homeHref="/blog/"
         newer={newer ? { href: postPath(newer), title: newer.data.title } : null}
         older={older ? { href: postPath(older), title: older.data.title } : null}
       />

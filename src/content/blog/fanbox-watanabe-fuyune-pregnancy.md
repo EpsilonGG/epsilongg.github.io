@@ -4,7 +4,7 @@ description: 渡辺僚一应 Skeb 约稿写下的《はるまで、くるる。�
 pubDate: 2026-12-13T11:52:00+08:00
 tags:
   - 视觉小说
-  - 游戏
+  - 美少女游戏
 source: ai
 ---
 

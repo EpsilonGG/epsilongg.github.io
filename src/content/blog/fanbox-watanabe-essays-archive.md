@@ -4,7 +4,7 @@ description: 渡辺僚一的三篇 Fanbox 随笔：为什么写不好「实用�
 pubDate: 2026-12-13T11:53:00+08:00
 tags:
   - 视觉小说
-  - 游戏
+  - 美少女游戏
 source: ai
 ---
 

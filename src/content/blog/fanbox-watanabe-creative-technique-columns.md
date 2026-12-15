@@ -4,7 +4,7 @@ description: 编剧渡边僚一在 Fanbox 上连载八回，讲自己怎么用�
 pubDate: 2026-12-13T01:00:00+08:00
 tags:
   - 视觉小说
-  - 游戏
+  - 美少女游戏
 source: ai
 ---
 

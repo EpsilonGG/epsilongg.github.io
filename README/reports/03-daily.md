@@ -9,6 +9,12 @@
 - 名单：声优版 248 号、Galgame 版 188 号，B 站 63 个 active 账号（独立配置）。名单正本在 `src/config/daily-roster.json` 与 `daily-roster-galgame.json`。
 - 自动化：每天 23:15 抓取 → **声优 → Galgame → Gplus** 串行出三期（2026-11-23 起三期都在同一条自动化里，取消原来的 5 分钟等待），每期 confirm → publish → 长图 → **立刻各自推送**；已于 11-16 迁到 WorkBuddy（ID `2dd4cc0c…`）。运营流程见 `docs/daily-report-guide.md`，Gplus 的链路见 `README/reports/galplus-weekly-goal-plan.md` §1.5。
 
+## 归档页与单篇页面功能（2026-12-15 修正）
+
+- **`/daily/` 每页 30 期**：`src/pages/daily/index.astro` 的归档过滤器挂 `data-page-size="30"`，`src/scripts/archive-filter.ts` 从该属性读每页条数（缺省仍是 10）。搜索、版本筛选与分页仍联动，筛选后的结果集按 30 一期分页。
+- **左侧日期栏点选即跨页跳转**：侧栏月份的锚点原本指向 `#<月份 key>`，目标分组被分页隐藏时浏览器会「点了没反应」。现在 `archive-filter.ts` 拦下 `data-toc-link` 点击，找到目标月份里 DOM 顺序第一条（当月最新一期，列表本身倒序），算出它在命中序列里的页号，翻页后滚动并聚焦到该分组；若目标被筛选条件挡掉，先清筛选再跳。`article-sidebar.ts` 的滚动高亮按当页可见分组重算，不再把 hidden 分组当「已滚过」。
+- **单篇日报补上同款侧栏菜单**：`DailyLayout` 复用 `ArticleSidebar`（截断标题 + 栏目目录 + 首页 / 置顶 / 较新 / 较旧），目录锚点是各期真实渲染的 `<h2 id>`（今日看点 / 互动 / 分类摘要 / 洞察或总结 / 详细，Gplus 版合并为「总结」）；`homeHref="/daily/"`。窄屏与笔记页同构。
+
 ## 名单是怎么攒出来的（三份候选池调查的合并结论）
 
 日报现在的名单是**多轮增量筛出来**的，原始调查留着是为了回答「为什么是这些账号」：

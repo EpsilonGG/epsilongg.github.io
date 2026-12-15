@@ -52,6 +52,7 @@ const { issue, toc } = report;
       <ArticleSidebar
         title={issue.title}
         headings={toc.map((item) => ({ depth: 2, slug: item.id, text: item.label }))}
+        homeHref="/weekly/"
         newer={newer ? { href: weeklyPath(newer.issue.id), title: newer.issue.title } : null}
         older={older ? { href: weeklyPath(older.issue.id), title: older.issue.title } : null}
       />
