@@ -35,9 +35,9 @@ Life Science ｜ Vibe Coding ｜ Galgame ｜ Doujin ASMR
 ## 最近更新
 
 <!-- RECENT:START -->
-- [konomi 的 100 个问题 1–30（全 30 问完结版）：鲑鱼干、电脑配置、画法与同人（中文译文）](https://epsilongg.github.io/blog/fanbox-konomi-100-questions/)
-- [Fanbox 两篇：关于 AI 与喜好、报价的事（日中双语）](https://epsilongg.github.io/blog/fanbox-konomi-ai-and-preferences/)
-- [おしえてこ！五篇：日程、设备、线稿、同人起点与分区上色（日中双语）](https://epsilongg.github.io/blog/fanbox-konomi-oshieteko-column/)
+- [“失败也好玩”的游戏正在走红——进军独立游戏市场的多美与“ENJOYN GAMES”看到了什么](https://epsilongg.github.io/blog/gamespark-enjoyn-games-interview/)
+- [渡辺僚一十二期专栏合集：黄油编剧的狂想与工作法](https://epsilongg.github.io/blog/bugbug-watanabe-ryoichi-columns/)
+- [渡辺僚一八篇创作术专栏合集：从被窝、澡堂到世界观的偏门工作法](https://epsilongg.github.io/blog/fanbox-watanabe-creative-technique-columns/)
 <!-- RECENT:END -->
 
 ---
