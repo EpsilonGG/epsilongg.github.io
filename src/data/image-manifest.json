@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-14T00:47:13.325Z",
+  "generatedAt": "2026-12-17T05:39:05.432Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -14839,6 +14839,28 @@
         }
       ]
     },
+    "/images/blog/gamebiz-3coins-boardgame/01.png": {
+      "w": 1672,
+      "h": 941,
+      "bytes": 1865469,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/gamebiz-3coins-boardgame/01-600.webp",
+          "bytes": 39046
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/gamebiz-3coins-boardgame/01-960.webp",
+          "bytes": 68526
+        },
+        {
+          "w": 1672,
+          "src": "/images/blog/gamebiz-3coins-boardgame/01-1672.webp",
+          "bytes": 126844
+        }
+      ]
+    },
     "/images/blog/gamespark-cdpr-nonlinear-quest-interview/01.jpg": {
       "w": 670,
       "h": 447,
@@ -16852,6 +16874,151 @@
           "w": 1280,
           "src": "/images/blog/gamewatch-asora-interview/21-1280.webp",
           "bytes": 90548
+        }
+      ]
+    },
+    "/images/blog/genshin-snezhnaya-dev-interview/4gamer-001.jpg": {
+      "w": 1920,
+      "h": 1080,
+      "bytes": 1638589,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/genshin-snezhnaya-dev-interview/4gamer-001-600.webp",
+          "bytes": 49556
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/genshin-snezhnaya-dev-interview/4gamer-001-960.webp",
+          "bytes": 111238
+        },
+        {
+          "w": 1920,
+          "src": "/images/blog/genshin-snezhnaya-dev-interview/4gamer-001-1920.webp",
+          "bytes": 322992
+        }
+      ]
+    },
+    "/images/blog/genshin-snezhnaya-dev-interview/4gamer-002.jpg": {
+      "w": 1000,
+      "h": 1200,
+      "bytes": 190523,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/genshin-snezhnaya-dev-interview/4gamer-002-600.webp",
+          "bytes": 34336
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/genshin-snezhnaya-dev-interview/4gamer-002-1000.webp",
+          "bytes": 69310
+        }
+      ]
+    },
+    "/images/blog/genshin-snezhnaya-dev-interview/4gamer-003.jpg": {
+      "w": 1920,
+      "h": 1080,
+      "bytes": 1729915,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/genshin-snezhnaya-dev-interview/4gamer-003-600.webp",
+          "bytes": 35738
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/genshin-snezhnaya-dev-interview/4gamer-003-960.webp",
+          "bytes": 74262
+        },
+        {
+          "w": 1920,
+          "src": "/images/blog/genshin-snezhnaya-dev-interview/4gamer-003-1920.webp",
+          "bytes": 226212
+        }
+      ]
+    },
+    "/images/blog/genshin-snezhnaya-dev-interview/gs-1231268.jpg": {
+      "w": 670,
+      "h": 376,
+      "bytes": 82400,
+      "variants": [
+        {
+          "w": 670,
+          "src": "/images/blog/genshin-snezhnaya-dev-interview/gs-1231268-670.webp",
+          "bytes": 38896
+        }
+      ]
+    },
+    "/images/blog/genshin-snezhnaya-dev-interview/gs-1231269.jpg": {
+      "w": 670,
+      "h": 376,
+      "bytes": 66851,
+      "variants": [
+        {
+          "w": 670,
+          "src": "/images/blog/genshin-snezhnaya-dev-interview/gs-1231269-670.webp",
+          "bytes": 29184
+        }
+      ]
+    },
+    "/images/blog/genshin-snezhnaya-dev-interview/gs-1231270.jpg": {
+      "w": 670,
+      "h": 376,
+      "bytes": 84156,
+      "variants": [
+        {
+          "w": 670,
+          "src": "/images/blog/genshin-snezhnaya-dev-interview/gs-1231270-670.webp",
+          "bytes": 39434
+        }
+      ]
+    },
+    "/images/blog/genshin-snezhnaya-dev-interview/gs-1231271.jpg": {
+      "w": 670,
+      "h": 376,
+      "bytes": 87528,
+      "variants": [
+        {
+          "w": 670,
+          "src": "/images/blog/genshin-snezhnaya-dev-interview/gs-1231271-670.webp",
+          "bytes": 40110
+        }
+      ]
+    },
+    "/images/blog/genshin-snezhnaya-dev-interview/gs-1231272.jpg": {
+      "w": 670,
+      "h": 376,
+      "bytes": 82467,
+      "variants": [
+        {
+          "w": 670,
+          "src": "/images/blog/genshin-snezhnaya-dev-interview/gs-1231272-670.webp",
+          "bytes": 36586
+        }
+      ]
+    },
+    "/images/blog/genshin-snezhnaya-dev-interview/gs-1231273.jpg": {
+      "w": 670,
+      "h": 376,
+      "bytes": 69357,
+      "variants": [
+        {
+          "w": 670,
+          "src": "/images/blog/genshin-snezhnaya-dev-interview/gs-1231273-670.webp",
+          "bytes": 30802
+        }
+      ]
+    },
+    "/images/blog/genshin-snezhnaya-dev-interview/gs-1231274.jpg": {
+      "w": 670,
+      "h": 376,
+      "bytes": 72744,
+      "variants": [
+        {
+          "w": 670,
+          "src": "/images/blog/genshin-snezhnaya-dev-interview/gs-1231274-670.webp",
+          "bytes": 31644
         }
       ]
     },
