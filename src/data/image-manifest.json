@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-17T05:39:05.432Z",
+  "generatedAt": "2026-12-23T16:36:40.339Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -27649,6 +27649,360 @@
           "w": 500,
           "src": "/images/blog/ymgal-galgame-planning-guide/01-500.webp",
           "bytes": 14326
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/01.jpg": {
+      "w": 1299,
+      "h": 731,
+      "bytes": 275939,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/01-600.webp",
+          "bytes": 38160
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/01-960.webp",
+          "bytes": 94716
+        },
+        {
+          "w": 1299,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/01-1299.webp",
+          "bytes": 182162
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/02.jpg": {
+      "w": 1298,
+      "h": 730,
+      "bytes": 271709,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/02-600.webp",
+          "bytes": 67210
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/02-960.webp",
+          "bytes": 151086
+        },
+        {
+          "w": 1298,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/02-1298.webp",
+          "bytes": 266380
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/03.jpg": {
+      "w": 1298,
+      "h": 730,
+      "bytes": 152320,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/03-600.webp",
+          "bytes": 38812
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/03-960.webp",
+          "bytes": 75902
+        },
+        {
+          "w": 1298,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/03-1298.webp",
+          "bytes": 117676
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/04.jpg": {
+      "w": 1299,
+      "h": 865,
+      "bytes": 233874,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/04-600.webp",
+          "bytes": 46322
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/04-960.webp",
+          "bytes": 115422
+        },
+        {
+          "w": 1299,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/04-1299.webp",
+          "bytes": 223524
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/05.jpg": {
+      "w": 1000,
+      "h": 563,
+      "bytes": 90092,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/05-600.webp",
+          "bytes": 35138
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/05-1000.webp",
+          "bytes": 69584
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/06.jpg": {
+      "w": 800,
+      "h": 600,
+      "bytes": 86143,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/06-600.webp",
+          "bytes": 46502
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/06-800.webp",
+          "bytes": 68496
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/07.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 122124,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/07-600.webp",
+          "bytes": 20700
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/07-960.webp",
+          "bytes": 36400
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/07-1600.webp",
+          "bytes": 70478
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/08.jpg": {
+      "w": 1600,
+      "h": 1235,
+      "bytes": 280966,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/08-600.webp",
+          "bytes": 48504
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/08-960.webp",
+          "bytes": 91508
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/08-1600.webp",
+          "bytes": 164088
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/09.jpg": {
+      "w": 1299,
+      "h": 865,
+      "bytes": 129975,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/09-600.webp",
+          "bytes": 22222
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/09-960.webp",
+          "bytes": 55548
+        },
+        {
+          "w": 1299,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/09-1299.webp",
+          "bytes": 108788
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/10.jpg": {
+      "w": 1299,
+      "h": 865,
+      "bytes": 109678,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/10-600.webp",
+          "bytes": 17426
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/10-960.webp",
+          "bytes": 39366
+        },
+        {
+          "w": 1299,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/10-1299.webp",
+          "bytes": 75274
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/11.jpg": {
+      "w": 1299,
+      "h": 865,
+      "bytes": 141403,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/11-600.webp",
+          "bytes": 26014
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/11-960.webp",
+          "bytes": 59122
+        },
+        {
+          "w": 1299,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/11-1299.webp",
+          "bytes": 111860
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/12.jpg": {
+      "w": 1300,
+      "h": 731,
+      "bytes": 172159,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/12-600.webp",
+          "bytes": 47510
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/12-960.webp",
+          "bytes": 83894
+        },
+        {
+          "w": 1300,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/12-1300.webp",
+          "bytes": 120868
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/13.jpg": {
+      "w": 1000,
+      "h": 563,
+      "bytes": 154455,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/13-600.webp",
+          "bytes": 63408
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/13-1000.webp",
+          "bytes": 155864
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/14.jpg": {
+      "w": 1000,
+      "h": 1000,
+      "bytes": 231273,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/14-600.webp",
+          "bytes": 91494
+        },
+        {
+          "w": 1000,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/14-1000.webp",
+          "bytes": 200738
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/15.jpg": {
+      "w": 1600,
+      "h": 1233,
+      "bytes": 190771,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/15-600.webp",
+          "bytes": 32632
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/15-960.webp",
+          "bytes": 59810
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/15-1600.webp",
+          "bytes": 104762
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/16.jpg": {
+      "w": 1280,
+      "h": 988,
+      "bytes": 198131,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/16-600.webp",
+          "bytes": 53686
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/16-960.webp",
+          "bytes": 98240
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/16-1280.webp",
+          "bytes": 135632
+        }
+      ]
+    },
+    "/images/blog/yukes-aquaplus-presidents-interview/17.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 242595,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/17-600.webp",
+          "bytes": 41318
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/17-960.webp",
+          "bytes": 88836
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/yukes-aquaplus-presidents-interview/17-1600.webp",
+          "bytes": 186764
         }
       ]
     }
