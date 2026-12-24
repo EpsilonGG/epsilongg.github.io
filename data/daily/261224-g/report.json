@@ -1,0 +1,1134 @@
+{
+  "schema_version": 1,
+  "issue": {
+    "id": "261224-g",
+    "published_at": "2026-12-25T01:00:49.780002+09:00",
+    "window": {
+      "start": "2026-12-24T00:00:00+09:00",
+      "end": "2026-12-25T00:00:00+09:00"
+    },
+    "status": "confirmed",
+    "confirmed_at": "2026-12-24T16:05:44+00:00"
+  },
+  "counts": {
+    "items": 344,
+    "accounts": 87,
+    "late": 17,
+    "skipped_duplicate": 0
+  },
+  "description": "《WHITE ALBUM2 Visual Enhanced》定档多语言化，HEAVEN BURNS RED最终章公布，",
+  "highlights": [
+    {
+      "subject": "WHITE ALBUM2 Visual Enhanced",
+      "text": "AQUAPLUS定档2027年3月25日登陆三平台，收录新绘视觉与追加故事，Steam版首次支持英中，官方预约因维护延期。",
+      "rank": "headline",
+      "sources": [
+        "x:2135935576130130197",
+        "x:2135933680988377230",
+        "x:2136017603017781527"
+      ]
+    },
+    {
+      "subject": "HEAVEN BURNS RED 作为「最终章」的第六章",
+      "text": "麻枝准主笔主线新篇定于2027年3月开幕；平安夜情报局同步公布31F华村诗纪首篇个人剧情活动与声优时泽香保里的留言。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1285387495885766661",
+        "bilibili:1285191656132313110",
+        "bilibili:1285388994791604227"
+      ]
+    },
+    {
+      "subject": "Comiket 109 与電気外祭り2026冬",
+      "text": "C109与電気外祭り出展集中公开：きゃべつそふと合展、FAVORITE公布31日物贩，多家社团公布摊位与委售安排。",
+      "rank": "major",
+      "sources": [
+        "x:2136056764542132636",
+        "x:2136042191470698736",
+        "x:2136054305899921523",
+        "x:2135876266297553008"
+      ]
+    },
+    {
+      "subject": "Purple software 新企划",
+      "text": "三家门店出现含「梦」「魔法」词的神秘立看板，预告2027年1月25日公开新企划情报。",
+      "rank": "major",
+      "sources": [
+        "x:2136039190542561592",
+        "x:2135997741725601848"
+      ]
+    },
+    {
+      "subject": "Guilty dash 12月25日双发售",
+      "text": "《紫幻華は淫祀の夜に嗤う》与《Nightmare×BlackSmith～紅蓮のエクリプス～》同日发售，各店预约开放。",
+      "rank": "major",
+      "sources": [
+        "x:2136050513829650653"
+      ]
+    },
+    {
+      "subject": "アパタイト 12月25日双包装版发售",
+      "text": "《憑いてる彼女はオカルト女子》与《同僚の秘密がヤバい》包装版次日上市，同日部分门店举办购买与预约兑换活动，并公开多部新作预约日程。",
+      "rank": "major",
+      "sources": [
+        "x:2135950049649840542",
+        "x:2135950800908369926",
+        "x:2135951642264801678"
+      ]
+    },
+    {
+      "subject": "小日向柚月も初夜したいっ！",
+      "text": "ユニゾンシフト宣布Append下载版12月25日配信并追加柚月新路线，豪华DL版特典迷你ADV增至3篇，新增「柚月与神明们的圣诞节」。",
+      "rank": "major",
+      "sources": [
+        "x:2136017283504128094",
+        "x:2136061831105962453"
+      ]
+    },
+    {
+      "subject": "君色パトラIF",
+      "text": "エンターグラム开放Switch与Windows下载版预约，发售前一日享10%OFF，Windows版另备附数字内容的豪华版。",
+      "rank": "major",
+      "sources": [
+        "x:2136024102968144234"
+      ]
+    },
+    {
+      "subject": "きつ×みこ",
+      "text": "ANIM／アニム公开12月25日发售1天前倒计时语音，同时发布年末年始休业与通贩C-SHOP暂停发货安排。",
+      "rank": "major",
+      "sources": [
+        "x:2135933503426674696",
+        "x:2135921407427244529",
+        "x:2135921409134375397"
+      ]
+    },
+    {
+      "subject": "Fate/EXTRA Record",
+      "text": "Moepedia报道TYPE-MOON《Fate/EXTRA Record》试玩版已开始配信，是当日最受关注的主机新作进展之一。",
+      "rank": "major",
+      "sources": [
+        "x:2136102092439683302"
+      ]
+    },
+    {
+      "subject": "越界恋人 官方快闪",
+      "text": "CRYSTALiA与TamaMako将于2027年1月2日至12日在上海和广州举办官方快闪，关注转发抽选1名粉丝赠送纪念品。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1285346496127959062"
+      ]
+    },
+    {
+      "subject": "沉星之序",
+      "text": "GamirrorGames宣布作品获2026 TapTap年度「玩家最喜爱PC游戏」提名并入围「最佳PC独立游戏奖」，投票截止12月27日。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1285256370539462676"
+      ]
+    },
+    {
+      "subject": "冬季特卖与汉化促销",
+      "text": "Steam冬季特卖覆盖Key与JAST作品；HIKARI FIELD官网商城以22至53元促销多部汉化版。",
+      "rank": "major",
+      "sources": [
+        "bilibili:1285361736789000201",
+        "bilibili:1285214848964100098",
+        "bilibili:1285067961020710917",
+        "bilibili:1285299889295589380"
+      ]
+    },
+    {
+      "subject": "人弱被人骑 中文版",
+      "text": "Shiravune白舟公开弱者RPG中文版Steam商店页与试玩演示，含4名女主、多结局与恋爱模拟要素，呼吁加入愿望单。",
+      "rank": "minor",
+      "sources": [
+        "bilibili:1285208623400615943",
+        "bilibili:1285377286718095424"
+      ]
+    },
+    {
+      "subject": "DRAMAtical Murder re:code",
+      "text": "NITRO CHiRAL公开新成员绘制的圣诞插画，并提醒《DRAMAtical Murder re:code》即将登陆Steam。",
+      "rank": "minor",
+      "sources": [
+        "x:2136048999417450834"
+      ]
+    }
+  ],
+  "insights": [],
+  "interactions": [
+    {
+      "text": "【WHITE ALBUM2 Visual Enhanced 预约扩散】AQUAPLUS公布新作与多语言Steam版并宣布官方通贩因维护延期后，げっちゅ屋与Trader R18相继开放附原创B2挂毯特典的预约，ErogeAreAlive补充报道Steam页与发行信息。（值得关注：厂商公告与销售渠道、英文情报号在同日内形成完整的发售信息链，便于读者对照各店特典。）",
+      "sources": [
+        "x:2135935576130130197",
+        "x:2136017603017781527",
+        "x:2135996804353462565",
+        "x:2135978791197663542",
+        "x:2135990821019406502"
+      ]
+    },
+    {
+      "text": "【電気外祭り2026冬委售与出展联动】ギャルズフィクション称原无法参展，经白熊团子好意获得委售，自宅すたじお随即致谢并转发；同日onomatope*、エスクード与KISS也分别公布摊位、委售商品与博客通知。（值得关注：多个中小社团围绕同一线下展会互相支援并集中公开出展安排，体现冬日展会前的社群联动。）",
+      "sources": [
+        "x:2135876266297553008",
+        "x:2136096032928997742",
+        "x:2136069393453052198",
+        "x:2136054305899921523",
+        "x:2136055551683682351"
+      ]
+    }
+  ],
+  "works": [
+    "《WHITE ALBUM2 Visual Enhanced》公布新作：登陆Switch/Steam/Windows，",
+    "《HEAVEN BURNS RED 主线最终章第六章》公布新作：麻枝准主笔主线「作为最终章的第六章」定于2027年3月开幕，",
+    "《きつ×みこ》公布新作：12月25日发售，官网公开发售1天前倒计时语音。",
+    "《人弱被人骑》公布新作：弱者RPG中文版Steam商店页上线并公开试玩演示，含4名女主与多结局，",
+    "《小日向柚月も初夜したいっ！》公布新作：Append下载版12月25日配信，追加柚月新路线，",
+    "《DRAMAtical Murder re:code》公布新作：NITRO CHiRAL圣诞插画公布，并提醒该作24小时内登陆Steam。",
+    "《Nightmare×BlackSmith～紅蓮のエクリプス～》公布新作：12月25日发售，与《紫幻華》同日推出。",
+    "《わたくしは、悪役令嬢でございます！～婚約破棄されても追放されても娼婦に身をやつしても、意地悪だけは忘れませんわ～》公布新作：公开原画与剧本，DL版2月12日、包装版2月26日发售。",
+    "《ゼノ・トレスパス～幼馴染パイロット、超絶ビッチ堕ち～》公布新作：开放预约，DL版1月8日、包装版1月29日发售。",
+    "《同僚の秘密がヤバい～あまりに深すぎた性癖沼～》公布新作：包装版次日发售，原画桜ロマ子、剧本岡下誠。",
+    "《君色パトラIF》公布新作：Switch与Windows下载版开放预约，发售前一日10%OFF，",
+    "《在校日》公布新作：预告12月25日上线。",
+    "《恋愛、はじめまして》公布新作：预定2027年3月25日发售，首次公开「天使ちゃん（CV：奏雨）」自我介绍影片。",
+    "《憑いてる彼女はオカルト女子～俺しか見えてないのかよっ～》公布新作：包装版次日发售，原画urute、剧本坂元星日。",
+    "《新しくできた家族は同級生！？～姉と妹どちらがいい？》公布新作：开放预约，DL版1月15日、包装版1月29日发售。",
+    "《紫幻華は淫祀の夜に嗤う -倖せの村へようこそ-》公布新作：12月25日发售，店铺预约与特典详情已公开。",
+    "《越界恋人》公布新作：官方快闪活动将于2027年1月2日至12日在上海与广州举办，",
+    "《Ooe》正式发售/配信：ADELTA侦探BL游戏登陆Switch，",
+    "《Fate/EXTRA Record》新进展：试玩版开始配信。",
+    "《沉星之序》新进展：获2026 TapTap年度「玩家最喜爱PC游戏」"
+  ],
+  "categories": [],
+  "accounts": [
+    "Moepedia_net",
+    "appetite_game",
+    "Miel37319007",
+    "silkysplus",
+    "kiss_staff",
+    "AzarashiSoft",
+    "HOOKSOFT",
+    "Route2_tri",
+    "crowd_anim",
+    "escude1998",
+    "purple_NewWork",
+    "Guilty_WillPlus",
+    "smee_official",
+    "entergram_info",
+    "Amuse_kenzen",
+    "CalciteTw",
+    "key_official",
+    "POISON_NEW1992",
+    "lumpofsuger",
+    "hamham_soft",
+    "FANDC_Staff",
+    "eushully_info",
+    "NanaWind",
+    "Amuse_sub",
+    "stealcatAC",
+    "favo_official",
+    "fgremake",
+    "SAGAPLANETS",
+    "onomatope_twit",
+    "Gotcha_MIX",
+    "madostaff",
+    "alice_soft",
+    "cabbage_soft",
+    "nisidahajime",
+    "info_9_nine_",
+    "yuzusoft",
+    "jitaku_st",
+    "jita_gf",
+    "AQUAPLUS_JP",
+    "Cuteuphoria",
+    "holic_works",
+    "POISON_EX1992",
+    "Muvluv_Official",
+    "unisonshift",
+    "alcot_official",
+    "BEEP_SHOP",
+    "twit_Gungnir",
+    "LiLiM_NTR",
+    "Liaison__info",
+    "Nameless_offi",
+    "rail_romanesque",
+    "adahemas",
+    "Overflow_staff",
+    "akaerocore",
+    "akaeroCore_en",
+    "youtan0309",
+    "aikouka23",
+    "getchucom",
+    "bugbug_info",
+    "AKOUtw",
+    "alice_net_pc",
+    "trader_R18",
+    "masanlive",
+    "dengekionline",
+    "4GamerNews",
+    "akibablog",
+    "douzinr18",
+    "erogeAreAlive",
+    "Nooksite",
+    "getchucom_n",
+    "AirVelo2026",
+    "bili_3546777970018899",
+    "bili_298686071",
+    "bili_3546854253923281",
+    "bili_3546856072154027",
+    "bili_3546900143802616",
+    "bili_3546816528255265",
+    "bili_138256",
+    "bili_3546560407275783",
+    "bili_3546727040682166",
+    "bili_41883712",
+    "bili_3493105997187935",
+    "bili_1436152920",
+    "bili_2072586344",
+    "bili_477655087",
+    "bili_39471072",
+    "bili_16302815"
+  ],
+  "people": [
+    {
+      "handle": "Moepedia_net",
+      "category": "",
+      "summary": "① Moepedia发布《きつ×みこ》发售1天前倒计时语音；② Moepedia转述AQUAPLUS《WHITE ALBUM2 Visual Enhanced》2027年3月25日发售；③ Moepedia发布DMM GAMES「游戏检定」上线消息；④ Moepedia报道TYPE-MOON《Fate/EXTRA Record》试玩版开始配信。",
+      "via": [],
+      "sources": [
+        "x:2136085231656689900",
+        "x:2136095800816267590",
+        "x:2136099827964686470",
+        "x:2136102092439683302"
+      ]
+    },
+    {
+      "handle": "appetite_game",
+      "category": "",
+      "summary": "① アパタイト宣布《憑いてる彼女はオカルト女子～俺しか見えてないのかよっ～》包装版次日发售，原画urute、剧本坂元星日；② アパタイト宣布《同僚の秘密がヤバい～あまりに深すぎた性癖沼～》包装版次日发售，原画桜ロマ子、剧本岡下誠；③ アパタイト预告12月25日部分门店举办购买与预约兑换活动；④ アパタイト开放《ゼノ・トレスパス～幼馴染パイロット、超絶ビッチ堕ち～》预约，DL版1月8日、包装版1月29日发售；⑤ アパタイト开放《新しくできた家族は同級生！？～姉と妹どちらがいい？》预约，DL版1月15日、包装版1月29日发售；⑥ アパタイト公开《わたくしは、悪役令嬢でございます！～…意地悪だけは忘れませんわ～》原画蒼都かりん、剧本坂元星日，DL版2月12日、包装版2月26日发售。",
+      "via": [],
+      "sources": [
+        "x:2135950049649840542",
+        "x:2135950800908369926",
+        "x:2135951642264801678",
+        "x:2135995225915228338",
+        "x:2135996235366687206",
+        "x:2136026079441949022"
+      ]
+    },
+    {
+      "handle": "silkysplus",
+      "category": "",
+      "summary": "① シルキーズプラス晒出アンネ的圣诞装扮，宣布午间「たまキャス」因声线不适暂停，目标在忘年会配信前恢复并办Intro Voice问答；② シルキーズプラス转发かずきふみ消息，宣布《じゃれない》2卷12月25日发售；③ シルキーズプラス说明忘年会配信「第1回Intro Voice大会」规则：听Silky's Plus角色台词快速打出全名，并建议提前复习角色样本语音。",
+      "via": [],
+      "sources": [
+        "x:2135941516694786380",
+        "x:2135942787476721697",
+        "x:2135943411228369213"
+      ]
+    },
+    {
+      "handle": "kiss_staff",
+      "category": "",
+      "summary": "① KISS宣布《CRCハイポリお得セット》与《万引きした妹に鬼畜お仕置き!! 3Dアニメハイブリッド 後編》开始配信；② KISS更新KISS博客促销情报文章；③ KISS发布Custom Studio α Ver0.0.20，修复未与COM3D2.5联动时无法启动的问题；④ KISS更新博客，公布電気外祭り2026冬出展消息；⑤ KISS更新Producers News vol.18。",
+      "via": [],
+      "sources": [
+        "x:2136027592159605124",
+        "x:2136027662397399324",
+        "x:2136031754591076702",
+        "x:2136055551683682351",
+        "x:2136085708687491335"
+      ]
+    },
+    {
+      "handle": "AzarashiSoft",
+      "category": "",
+      "summary": "あざらしそふと在Fantia更新「向日葵邮便」第114封，主题为平安夜杂谈。",
+      "via": [],
+      "sources": [
+        "x:2136024094835359853"
+      ]
+    },
+    {
+      "handle": "HOOKSOFT",
+      "category": "",
+      "summary": "① HOOKSOFT更新2026年最后一篇Fantia文章，感谢一年支持并称明年继续每周更新；② HOOKSOFT总结年末徒然生放送圣诞与忘年会，虽因故障延迟开播仍顺利结束，展示工作人员手绘色纸赠品，来年继续。",
+      "via": [],
+      "sources": [
+        "x:2136019631735517641",
+        "x:2136089391370227861"
+      ]
+    },
+    {
+      "handle": "Route2_tri",
+      "category": "",
+      "summary": "Triangle发布《魔法戦士ソルシエルナイツ》1.03更新补丁，修正文本与事件CG显示及时机。",
+      "via": [],
+      "sources": [
+        "x:2136030296768455006"
+      ]
+    },
+    {
+      "handle": "crowd_anim",
+      "category": "",
+      "summary": "① ANIM／アニム通知12月29日至2027年1月3日年末年始休假，含产品支持，咨询1月4日起回复；② ANIM／アニム通知官方通贩C-SHOP自12月25日至2027年1月4日休业，期间订单1月5日起依次发货；③ ANIM／アニム公开《きつ×みこ》发售1天前倒计时语音。",
+      "via": [],
+      "sources": [
+        "x:2135921407427244529",
+        "x:2135921409134375397",
+        "x:2135933503426674696"
+      ]
+    },
+    {
+      "handle": "escude1998",
+      "category": "",
+      "summary": "エスクード宣布参加12月28日電気外祭り2026冬委售，除委託周边外还贩售复刻抱枕套与橡胶桌垫。",
+      "via": [],
+      "sources": [
+        "x:2136054305899921523"
+      ]
+    },
+    {
+      "handle": "purple_NewWork",
+      "category": "",
+      "summary": "① Purple software／パープルソフトウェア开启冬季新周边通贩，含翠前辈新绘抱枕与メルヴィ等新绘挂毯，截止1月13日正午；同时引用Purple冬季周边祭公告；② Purple software／パープルソフトウェア提示Sofmap、メロンブックス、骏河屋出现神秘立看板，含「梦」「魔法」等词，预定2027年1月25日公开新情报。",
+      "via": [],
+      "sources": [
+        "x:2136024644901847109",
+        "x:2136039190542561592"
+      ]
+    },
+    {
+      "handle": "Guilty_WillPlus",
+      "category": "",
+      "summary": "Guilty dash提醒《紫幻華は淫祀の夜に嗤う》与《Nightmare×BlackSmith～紅蓮のエクリプス～》两作12月25日发售。",
+      "via": [],
+      "sources": [
+        "x:2136050513829650653"
+      ]
+    },
+    {
+      "handle": "entergram_info",
+      "category": "",
+      "summary": "① エンターグラム宣布《君色パトラIF》Switch与Windows下载版当日开放预约，发售前一日享10%OFF，Windows版另有豪华版；② エンターグラム列出《君色パトラIF》任天堂株式会社 Store、DLSite与DMM的通常版及豪华版购买链接。",
+      "via": [],
+      "sources": [
+        "x:2136024102968144234",
+        "x:2136026654258713013"
+      ]
+    },
+    {
+      "handle": "Amuse_kenzen",
+      "category": "",
+      "summary": "① AMUSE CRAFT EROTICA送上圣诞问候，称今天打算买蛋糕回家并继续工作；② AMUSE CRAFT EROTICA宣传《つまもみ》66%OFF 1500日元，称官网提供无白消版本。",
+      "via": [],
+      "sources": [
+        "x:2135923351566921964",
+        "x:2135938262694785301"
+      ]
+    },
+    {
+      "handle": "key_official",
+      "category": "",
+      "summary": "Key公开《anemoi》角色歌「敦澤塁（CV：根本京里）」。",
+      "via": [],
+      "sources": [
+        "x:2136024522231058570"
+      ]
+    },
+    {
+      "handle": "POISON_NEW1992",
+      "category": "",
+      "summary": "POISON预告12月25日更新官方粉丝站，将公开最新作《完堕ちX金髪家族》新情报。",
+      "via": [],
+      "sources": [
+        "x:2136084498421043599"
+      ]
+    },
+    {
+      "handle": "lumpofsuger",
+      "category": "",
+      "summary": "① Lump of Sugar／ランプオブシュガー庆祝《Hello,good-bye》柊コハル生日；② Lump of Sugar／ランプオブシュガー庆祝《ダイヤミックデイズ》篠山時羽生日。",
+      "via": [],
+      "sources": [
+        "x:2135933503149576588",
+        "x:2135933514394583422"
+      ]
+    },
+    {
+      "handle": "hamham_soft",
+      "category": "",
+      "summary": "① はむはむソフト发圣诞祝福，称不论大小都要一起热闹；② はむはむソフト开启圣诞全作品限时促销至2027年1月4日，含10%至70%多档折扣。",
+      "via": [],
+      "sources": [
+        "x:2136015365058777495",
+        "x:2136048550043857220"
+      ]
+    },
+    {
+      "handle": "FANDC_Staff",
+      "category": "",
+      "summary": "① F&amp祝贺《Canvas2》竹内麻巳、《Piaキャロットへようこそ!!》稲葉翔子、《H～いつかたどりついた場所～》塚本梓的12月24日生日；② F&amp祝贺《Canvas》七城柚子与《きゃんきゃんバニープルミエール３》須崎花子女生日；③ F&amp为《こなたよりかなたまで》Web版限时公开至25日20时左右，带指定标签发帖可抽礼物；④ F&amp继续推进《同窓会》《秋山みどり》相关工作；⑤ F&amp为《こなたよりかなたまで》发售20周年公开「Imaginary affair」完整版PV，乐曲收录于KOTOKO精选盒；⑥ F&amp开启七尾奈留新绘「鳳仙エリス」等身大面板预约，聚苯乙烯35000日元、亚克力110000日元，并提醒搬运易损；⑦ F&amp开启たにはらなつき新绘「朝里利奈」等身大面板预约，聚苯乙烯35000日元、亚克力110000日元，并提醒搬运注意；⑧ F&amp接受《水月》琴乃宮雪女仆装预约，男女M～XXL及定制尺寸均可；⑨ F&amp回顾今年也做了痛车展示，并引用12月24日角色生日帖；⑩ F&amp称圣诞夜要炖肉；⑪ F&amp感谢协助更新X账号的工作人员并引用生日帖。",
+      "via": [],
+      "sources": [
+        "x:2135752292083118352",
+        "x:2135752540964655205",
+        "x:2135753698836172883",
+        "x:2135902652999643228",
+        "x:2135906768882696688",
+        "x:2136030437848089025",
+        "x:2136031198862508223",
+        "x:2136032226559287470",
+        "x:2136056192573317504",
+        "x:2136057549761999073",
+        "x:2136088596834918482"
+      ]
+    },
+    {
+      "handle": "eushully_info",
+      "category": "",
+      "summary": "エウシュリー接受冬季周边预约，新作与廉价版亚克力面板开始扩展至旧作，并尽量还原早期包装形状。",
+      "via": [],
+      "sources": [
+        "x:2135981414437065143"
+      ]
+    },
+    {
+      "handle": "NanaWind",
+      "category": "",
+      "summary": "NanaWind发圣诞插画，《春音アリスグラム》艾莉莎公主扮圣诞老人送来炸鸡、蛋糕与礼物。",
+      "via": [],
+      "sources": [
+        "x:2136071107937726795"
+      ]
+    },
+    {
+      "handle": "Amuse_sub",
+      "category": "",
+      "summary": "エレクトリップ宣传《幼なじみのお姉ちゃん先生とHでナイショな関係！？》1500日元配信中，原画阿月唯、剧本藤宫ひいろ、CV綾音まこ，周回会变化。",
+      "via": [],
+      "sources": [
+        "x:2135941282572943474"
+      ]
+    },
+    {
+      "handle": "stealcatAC",
+      "category": "",
+      "summary": "① スティールキャット自嘲昨晚吃太多导致腹痛，提醒年末年初别暴食；② スティールキャット提到年末是歌牌季节；③ スティールキャット转述AMUSECRAFT_INFO冬季休业公告：各品牌12月25日至1月4日暂停通贩处理与用户支持，期间仍可下单但发货延后。",
+      "via": [],
+      "sources": [
+        "x:2135908643631780172",
+        "x:2135908751458840837",
+        "x:2136003838968762585"
+      ]
+    },
+    {
+      "handle": "favo_official",
+      "category": "",
+      "summary": "① FAVORITE公布C109 FAVORITE×ωstar联合展位12月31日物贩安排，10:30～11:30限当日再贩「ぷっくりてぃシール」并售新周边库存；② FAVORITE公布C109 12月31日13:30举办FAVORITE徽章扭蛋，抽中可得司田カズヒロ手绘签名迷你福袋，每人限5次。",
+      "via": [],
+      "sources": [
+        "x:2136042191470698736",
+        "x:2136044859224162363"
+      ]
+    },
+    {
+      "handle": "fgremake",
+      "category": "",
+      "summary": "FG Remake提醒《遺作リメイク》DL版预约15%OFF优惠当日23:59截止，次日发售。",
+      "via": [],
+      "sources": [
+        "x:2135978780867150253"
+      ]
+    },
+    {
+      "handle": "SAGAPLANETS",
+      "category": "",
+      "summary": "SAGA PLANETS推出《フローラル・フローラブ》10周年特制橡胶桌垫，可作卡牌游戏垫或书桌垫。",
+      "via": [],
+      "sources": [
+        "x:2136039183189959010"
+      ]
+    },
+    {
+      "handle": "onomatope_twit",
+      "category": "",
+      "summary": "onomatope宣布久违参加12月28日電気外祭り，展位C-4，与CranCrown/CranCrownBLACK同场。",
+      "via": [],
+      "sources": [
+        "x:2136069393453052198"
+      ]
+    },
+    {
+      "handle": "madostaff",
+      "category": "",
+      "summary": "まどそふと公开C109贩售周边，含「トウリ」抱枕、「くくる」挂毯、「華乃」抱枕与「詩桜&莉々子」挂毯等。",
+      "via": [],
+      "sources": [
+        "x:2136080678676582521"
+      ]
+    },
+    {
+      "handle": "alice_soft",
+      "category": "",
+      "summary": "ALICESOFT／アリスソフト公开第61回AliceSoft放送局圣诞回，嘉宾風音、MC蒼乃むすび与御苑生メイ，含开场小剧场、来信、C109详情与序列号。",
+      "via": [],
+      "sources": [
+        "x:2136027459816698294"
+      ]
+    },
+    {
+      "handle": "cabbage_soft",
+      "category": "",
+      "summary": "① きゃべつそふと庆祝《ジュエリー・ナイツ・アルカディア》カーラ生日并重发生日纪念视频；② きゃべつそふと举办《あめぐれ》1999日元圣诞特卖，并限时优惠各作品；③ きゃべつそふと公布Comiket 109贩售周边清单，与まどそふと合展于1225&1226展位，部分商品为中国版标识。",
+      "via": [],
+      "sources": [
+        "x:2135752540126113819",
+        "x:2135984991863730612",
+        "x:2136056764542132636"
+      ]
+    },
+    {
+      "handle": "nisidahajime",
+      "category": "",
+      "summary": "の宣布每年例行《男の娘たちとのクリスマス2026》企划准备就绪。",
+      "via": [],
+      "sources": [
+        "x:2135765628200083680"
+      ]
+    },
+    {
+      "handle": "info_9_nine_",
+      "category": "",
+      "summary": "ぱれっと在YouTube公开结那等人的圣诞视频，邀请一同庆祝。",
+      "via": [],
+      "sources": [
+        "x:2136039763354452019"
+      ]
+    },
+    {
+      "handle": "jitaku_st",
+      "category": "",
+      "summary": "① 自宅すたじお感慨观看、聆听与品味作品能获得很大力量；② 自宅すたじお感谢白熊团子让《ギャルフェス》获得電気外祭り委售资格，并引用ギャルズフィクション的说明；③ 自宅すたじお引用茨城修弥的「我楽多 真魚」插画并喊「真魚ちゃん！！」；④ 自宅すたじお转发并应援琴音リナ的圣诞美少女游戏歌曲卡拉OK直播。",
+      "via": [],
+      "sources": [
+        "x:2135767230340337756",
+        "x:2136096032928997742",
+        "x:2136097984689705116",
+        "x:2136104481125548484"
+      ]
+    },
+    {
+      "handle": "jita_gf",
+      "category": "",
+      "summary": "① ギャルズフィクション称原无法参加電気外祭り，经白熊团子好意获得委售资格，计划免费发贺年卡、带《ギャルズフィクション-Festival-》主视觉屏风与亚克力立牌；② ギャルズフィクション发图称打算穿这件衣服去展会。",
+      "via": [],
+      "sources": [
+        "x:2135876266297553008",
+        "x:2136092341010403652"
+      ]
+    },
+    {
+      "handle": "AQUAPLUS_JP",
+      "category": "",
+      "summary": "① AQUAPLUS通知12月24日是《WHITE ALBUM》森川由绮的生日；② AQUAPLUS开启任天堂株式会社 eShop冬季促销，12月24日至2027年1月6日，《传颂之物 白之道标》31%OFF、《ToHeart》40%OFF；③ AQUAPLUS列出eShop折扣对象：白之道标及双包31%、单色莫比乌斯37%、三部曲套装55%、散りゆく者への子守唄/伪りの仮面/二人の白皇57%、义贼侦探ノスリ70%、ToHeart40%；④ AQUAPLUS公开《WHITE ALBUM2 Visual Enhanced》宣传PV，介绍新活动视觉与追加内容，2027年3月25日发售，各店预约开始；⑤ AQUAPLUS宣布《WHITE ALBUM2 Visual Enhanced》官方商城AQUAPLUS STORE当日17时开放预约，含限定套装、高级版与通常版，Switch/Windows双平台；⑥ AQUAPLUS公开《WHITE ALBUM2 Visual Enhanced》Steam页面，Steam版首次支持英语与简繁中文，呼吁加入愿望单；⑦ AQUAPLUS正式公布《WHITE ALBUM2 Visual Enhanced》2027年3月25日登陆Switch/Steam/Windows，收录新绘活动视觉、追加故事、广播剧CD与小说，St；⑧ AQUAPLUS称因通贩服务器紧急维护，原定当日17时开始的《WHITE ALBUM2 Visual Enhanced》官方预约可能延迟，并开始时间另行通知；⑨ AQUAPLUS因服务器维护耗时，宣布《WHITE ALBUM2 Visual Enhanced》官方通贩预约从当日17时推迟至次日以后。",
+      "via": [],
+      "sources": [
+        "x:2135752299427536908",
+        "x:2135918390783127981",
+        "x:2135918405538746775",
+        "x:2135933657261191409",
+        "x:2135933667281359333",
+        "x:2135933680988377230",
+        "x:2135935576130130197",
+        "x:2136006468155629660",
+        "x:2136017603017781527"
+      ]
+    },
+    {
+      "handle": "Cuteuphoria",
+      "category": "",
+      "summary": "Cuteuphoria发布圣诞Q酱形象问候，称要给所有人送去可爱与笑容。",
+      "via": [],
+      "sources": [
+        "x:2136069397663887670"
+      ]
+    },
+    {
+      "handle": "holic_works",
+      "category": "",
+      "summary": "① HolicWorks宣布原创BLCD《夜明け前にあいましょう》于平安夜0时发售，可在Stella Worth与各DL站购买；② HolicWorks更正《夜明け前にあいましょう》在がるまに的DL销售链接；③ HolicWorks引用佐藤せつじ的新年感想并称「我们公司也笑了」，祝新作大卖；④ HolicWorks回复㐂原的发售祝贺，称之后会慢慢鉴赏。",
+      "via": [],
+      "sources": [
+        "x:2135752289205772716",
+        "x:2135898069262856240",
+        "x:2136101568001028322",
+        "x:2136109245238243580"
+      ]
+    },
+    {
+      "handle": "POISON_EX1992",
+      "category": "",
+      "summary": "POISON EXTACY在合作纪念促销中公开《プリズム☆ま～じカル》OP影片，促销至12月26日4:59。",
+      "via": [],
+      "sources": [
+        "x:2136084485607244184"
+      ]
+    },
+    {
+      "handle": "Muvluv_Official",
+      "category": "",
+      "summary": "aNTIQ预告当日24时更新Web小说《MUV-LUV DIMENSIONS》最新话「3-18.黄昏世界 脱出前」。",
+      "via": [],
+      "sources": [
+        "x:2136039202005602788"
+      ]
+    },
+    {
+      "handle": "unisonshift",
+      "category": "",
+      "summary": "① ユニゾンシフト介绍《小日向柚月と初夜したい～本編＋アペンドパック～》げっちゅ屋有偿预约特典为柚月新衣装亚克力立牌；② ユニゾンシフト宣布《小日向柚月も初夜したいっ！》Append下载版12月25日配信，追加柚月新路线与新事件；③ ユニゾンシフト发布《小日向柚月と初夜したいっ！》实况视频，介绍歩サラ饰演的柚月被神明附身的麻烦剧情；④ ユニゾンシフト宣布《小日向柚月も初夜したいっ！》Append豪华DL版特典迷你ADV由2篇增至3篇，新增「柚月与神明们的圣诞节」。",
+      "via": [],
+      "sources": [
+        "x:2135943799083778124",
+        "x:2136017283504128094",
+        "x:2136022567848747300",
+        "x:2136061831105962453"
+      ]
+    },
+    {
+      "handle": "alcot_official",
+      "category": "",
+      "summary": "① ALcot宣布PRIMIL新绘抱枕套第4弹「Clover Heart's 御子柴玲亜」2027年1月1日0时开始受注；② ALcot宣布2027年1月1日0时同步开卖新年绘帆布画与绘马，现货即发；与抱枕套同购物车将合并至抱枕生产后发货。",
+      "via": [],
+      "sources": [
+        "x:2136065108480758195",
+        "x:2136070785924219005"
+      ]
+    },
+    {
+      "handle": "BEEP_SHOP",
+      "category": "",
+      "summary": "① BEEP宣布游戏中心随八木桥百货「大复古展」12月24日开张，设置街机并迎来首位玩弹珠机的孩子，展期至2027年1月11日；② BEEP修理班正在修Game Boy Color《卡片捕获者小樱》特别版，怀疑音量弱源于电容老化；③ BEEP分享世嘉《パチンコ・ダービー》传单，吐槽柏青哥与赛马游戏组合，称想摸实物；④ BEEP发布《アテナ アーケードアドベンチャー》商品情报，介绍《アテナ》《サイコソルジャー》《KOFスカイステージ》一币通关攻略；⑤ BEEP总结大复古展首日顺利，称猜拳机人气高，并为桌机临时制作遮光罩方便游玩，展期至1月11日。",
+      "via": [],
+      "sources": [
+        "x:2135917667588739209",
+        "x:2135951632559214828",
+        "x:2136007678254260497",
+        "x:2136024102687129846",
+        "x:2136057821921984683"
+      ]
+    },
+    {
+      "handle": "twit_Gungnir",
+      "category": "",
+      "summary": "Innocent Grey提醒Innocent Grey《Karanoshojo Complete Box Édition Standard》预约期至12月25日截止，通常版将长期销售但期间预约有助确定。",
+      "via": [],
+      "sources": [
+        "x:2135958689370796511"
+      ]
+    },
+    {
+      "handle": "LiLiM_NTR",
+      "category": "",
+      "summary": "LiLiM启动《初恋BLUE》（LiLiM DARKNESS）封面插画联动特集，首回由BugBug介绍角色与男性角色魅力。",
+      "via": [],
+      "sources": [
+        "x:2136025263536521301"
+      ]
+    },
+    {
+      "handle": "Liaison__info",
+      "category": "",
+      "summary": "Liaison祝贺《天瀬島は色恋ざかり》铃羽リリヤ（CV：歩サラ）生日。",
+      "via": [],
+      "sources": [
+        "x:2135752539484414254"
+      ]
+    },
+    {
+      "handle": "Nameless_offi",
+      "category": "",
+      "summary": "Nameless引用秋叶原White&CrossLoad咖啡厅公告：《DeepOne-領界侵犯-》Cafe WINTER自12月29日开始，公开马克杯与托特包图案。",
+      "via": [],
+      "sources": [
+        "x:2136063307970965513"
+      ]
+    },
+    {
+      "handle": "rail_romanesque",
+      "category": "",
+      "summary": "① RaRo仅发布两段视频无文字；② RaRo聊平安夜超级冷月，称熊本下雨看不到，邀能看到月亮的人抬头欣赏。",
+      "via": [],
+      "sources": [
+        "x:2135903364382851295",
+        "x:2136098184409841683"
+      ]
+    },
+    {
+      "handle": "adahemas",
+      "category": "",
+      "summary": "① Sonora吐槽每次Comiket都买马克笔却没用完的记忆；② Sonora向圣诞老人讨礼物；③ Sonora称喉咙有异物感，希望只是心理作用；④ Sonora称交完稿后原本想做这做那，真结束却毫无干劲，只是发呆；⑤ Sonora称看到印刷厂来报缺陷就压力大到快受不了；⑥ Sonora自嘲明天可能轮到自己。",
+      "via": [],
+      "sources": [
+        "x:2135757744150073396",
+        "x:2135766603342180546",
+        "x:2135954786264744122",
+        "x:2136076975395807335",
+        "x:2136112892907012214",
+        "x:2136112952063529097"
+      ]
+    },
+    {
+      "handle": "Overflow_staff",
+      "category": "",
+      "summary": "① オーバーフロー发文称账号「复活了……大概？」；② オーバーフロー感谢官方账号登上趋势；③ オーバーフロー解释账号被锁原因：误把《Summer Days》起始日期填成生日，导致注册时显示未成年；④ オーバーフロー提醒《Summer Days》也提供DVD包装版，趁机入手；⑤ オーバーフロー宣布Abema「School Days」播出开始；⑥ オーバーフロー称账号被X新闻提及并致谢，送上圣诞快乐；⑦ オーバーフロー预告23时起同步观看Vtuber西園寺世界的Abema School Days一齐放送；⑧ オーバーフロー宣布Vtuber西園寺世界同步观看开始。",
+      "via": [],
+      "sources": [
+        "x:2135783132825829685",
+        "x:2135783727955587315",
+        "x:2135784025885462674",
+        "x:2135928019349021121",
+        "x:2136038685594521619",
+        "x:2136088633035903295",
+        "x:2136096746556256614",
+        "x:2136100544011981229"
+      ]
+    },
+    {
+      "handle": "akaerocore",
+      "category": "",
+      "summary": "① akaeroCore宣传《Love, Peace, and Roseleaf》Steam 70%OFF；② akaeroCore宣传哥特赛博题材新作Steam限时30%OFF，含无修正与动画H场景，好评率超90%。",
+      "via": [
+        "akaeroCore_en"
+      ],
+      "sources": [
+        "x:2135824009379860668",
+        "x:2135891957180256303"
+      ]
+    },
+    {
+      "handle": "youtan0309",
+      "category": "",
+      "summary": "① ユウ回顾12年前今日发售的《WHITE ALBUM2 ミニアフターストーリー》，称丸户史明的FD曾极度稀有后收录于EXTENDED EDITION；② ユウ纪念Purple software《クナド国記》发售5周年，称赞文明三度毁灭背景下的哲学主题与角色魅力；③ ユウ回顾22年前今日发售的AbelSoftware《十次元立方体サイファー ～蒼き月の水底～》，称谜题难解且角色时间行动设定富有推理价值；④ ユウ回顾16年前今日发售的Purple software《初恋サクラメント》，称融合宗教、悬疑与SF，Grand route收束出色；⑤ ユウ回顾27年前今日发售的渡辺製作所《THE QUEEN OF HEART '99》，称其扩展至Leaf全明星并加入网络对战引发热潮。",
+      "via": [],
+      "sources": [
+        "x:2135752295958605918",
+        "x:2135753546666766461",
+        "x:2135754804102095353",
+        "x:2135756062909456399",
+        "x:2135757320319889624"
+      ]
+    },
+    {
+      "handle": "aikouka23",
+      "category": "",
+      "summary": "エロゲ情報収集愛好家引用ユウ对《クナド国記》发售5周年的感想，称赞其哲学主题与角色魅力，同时吐槽包装易晒黄。",
+      "via": [],
+      "sources": [
+        "x:2136037501395722642"
+      ]
+    },
+    {
+      "handle": "getchucom",
+      "category": "",
+      "summary": "① Getchu.com开放ダキカノ第8季第3弹「夏堀おうか」抱枕套（附语音剧）与B2挂毯预约，たわわ製麺所新绘；② Getchu.com开放ダキカノ新系列「ダキカノセカンドアフター」乃木坂舞抱枕套与B2挂毯预约，夜ノみつき新绘；③ Getchu.com开放ピンクパイナップル×石射蒼《淫触王デマール 第二章》预约，附げっちゅ屋新绘B2挂毯特典。",
+      "via": [],
+      "sources": [
+        "x:2136067475754143876",
+        "x:2136068061199221230",
+        "x:2136069185835000061"
+      ]
+    },
+    {
+      "handle": "AKOUtw",
+      "category": "",
+      "summary": "① AKOU自嘲怪时间起床又睡回笼觉失败，并道早安；② AKOU称最近睡眠不足；③ AKOU转发并推荐一款次日推出Append的中型游戏，附视频；④ AKOU关注Purple Software的神秘立看板，猜测25日是否会掀开，称是有趣的促销。",
+      "via": [],
+      "sources": [
+        "x:2135857734629355576",
+        "x:2135899815603314719",
+        "x:2136026333956526570",
+        "x:2136037380637548638"
+      ]
+    },
+    {
+      "handle": "alice_net_pc",
+      "category": "",
+      "summary": "① アリス回应门店询问，称年内中古福袋因新作备货与盘点尚未准备完，方向确定会推进，定案后另行公告；② アリス提醒Innocent Grey《Karanoshojo Complete Box Edition Standard》预约与订货截止为12月25日，之后可能无法确保货源；③ アリス称次日新作发售，门店10～20时营业欢迎光临。",
+      "via": [],
+      "sources": [
+        "x:2135970172649488602",
+        "x:2135980181907198081",
+        "x:2136047907182936358"
+      ]
+    },
+    {
+      "handle": "trader_R18",
+      "category": "",
+      "summary": "① トレーダー更新2026/12/24成人动画与漫画12月发售门店特典周边回收价，门店回收受理为周二至周五；② トレーダー开放《WHITE ALBUM2 Visual Enhanced 通常版》预约，2027/3/25发售，特典为冬馬かずさ新绘B2挂毯；③ トレーダー开放《WHITE ALBUM2 Visual Enhanced プレミアムエディション》预约，2027/3/25发售，特典为冬馬かずさ新绘B2挂毯；④ トレーダー更新12月发售PC游戏门店特典周边回收价，注明不回收Trader特典，周末与周一停收。",
+      "via": [],
+      "sources": [
+        "x:2135963689924649117",
+        "x:2135978791197663542",
+        "x:2135993891501543817",
+        "x:2136047693139222753"
+      ]
+    },
+    {
+      "handle": "masanlive",
+      "category": "",
+      "summary": "① まさん边吃便利店蛋糕边喊好吃，并祝大家圣诞快乐；② まさん感谢观看人数超预期并祝大家圣诞愉快；③ まさん公开圣诞杂谈直播回放链接。",
+      "via": [],
+      "sources": [
+        "x:2135939749328335183",
+        "x:2136055567257051385",
+        "x:2136091692596093029"
+      ]
+    },
+    {
+      "handle": "dengekionline",
+      "category": "",
+      "summary": "電撃オンライン报道《例外配達》登陆Switch/Switch 2，新增Switch版结局与「チラ丸集め」，现价30%OFF 690日元。",
+      "via": [],
+      "sources": [
+        "x:2135752418650632253"
+      ]
+    },
+    {
+      "handle": "4GamerNews",
+      "category": "",
+      "summary": "① 4Gamer报道增量游戏《Peel the Earth》Steam试玩版上线，最多4人合作「剥掉整个地球」，可从百余国选起点；② 4Gamer报道《雷电I・II・DX COLLECTION》（暂名）制作决定，收录含海外版共9个版本；《ライデンファイターズ》三部曲当日在Steam发售并举行纪念促销至2027年1月8日。",
+      "via": [],
+      "sources": [
+        "x:2136060260028957033",
+        "x:2136105571388666325"
+      ]
+    },
+    {
+      "handle": "akibablog",
+      "category": "",
+      "summary": "① アキバ报道浏览器游戏《异世界悠闲农家 Dreamy Life》正式服务上线；② アキバ报道Book Off线上书店公布「2026年最畅销游戏」榜单，第一名出人意料。",
+      "via": [],
+      "sources": [
+        "x:2136015344351551896",
+        "x:2136023819894890678"
+      ]
+    },
+    {
+      "handle": "erogeAreAlive",
+      "category": "",
+      "summary": "① erogeAreAlive报道ADELTA侦探BL游戏《Ooe》登陆Switch，为系列首次英译移植，追加日之出剧情与配音；② erogeAreAlive报道《WHITE ALBUM2 Visual Enhanced》Steam页面上线，AQUAPLUS自发，含新绘与粉丝期望场景插画，3月25日支持日英中；③ erogeAreAlive补充《WHITE ALBUM2 Visual Enhanced》开发商与发行商均为AQUAPLUS，附VNDB与Steam链接；④ erogeAreAlive报道Purple software将于1月25日公开新企划；⑤ erogeAreAlive发布NITRO CHiRAL圣诞插画，画师为新成员Otemoto Shinnosuke，并提醒DRAMAtical Murder re:code 24小时内登陆Steam。",
+      "via": [],
+      "sources": [
+        "x:2135963683578863669",
+        "x:2135990821019406502",
+        "x:2135990824966262916",
+        "x:2135997741725601848",
+        "x:2136048999417450834"
+      ]
+    },
+    {
+      "handle": "Nooksite",
+      "category": "",
+      "summary": "Nooksite推荐《怪物猎人：荒野》Switch 2版评测，称是系统上最佳移植之一。",
+      "via": [],
+      "sources": [
+        "x:2135769903093481960"
+      ]
+    },
+    {
+      "handle": "getchucom_n",
+      "category": "",
+      "summary": "① Getchu.com开放《制服カノジョ3 みさ熱愛BOX ゲームセット》预约，附げっちゅ屋原创亚克力挂件特典；② Getchu.com开放《WHITE ALBUM2 Visual Enhanced》预约，附げっちゅ屋原创B2挂毯特典。",
+      "via": [],
+      "sources": [
+        "x:2135995093840732319",
+        "x:2135996804353462565"
+      ]
+    },
+    {
+      "handle": "AirVelo2026",
+      "category": "",
+      "summary": "① AirVelocity宣布Switch下载版特价至1月7日：《ラブピカルポッピー》40%OFF、《恋にはあまえが必要です》与《Sugar*Style》60%OFF；② AirVelocity首次公开《恋愛、はじめまして》自我介绍影片第一弹「天使ちゃん（CV：奏雨）」，预定2027年3月25日发售。",
+      "via": [],
+      "sources": [
+        "x:2136025104790491572",
+        "x:2136027966052413655"
+      ]
+    },
+    {
+      "handle": "bili_3546777970018899",
+      "category": "",
+      "summary": "Acacia新春祭2027开放B站充电购票，1月11日上半场免费直播，下半场含三木谷奈々迷你演唱会与出演者Talk Show。",
+      "via": [],
+      "sources": [
+        "bilibili:1285359531308613634"
+      ]
+    },
+    {
+      "handle": "bili_298686071",
+      "category": "",
+      "summary": "① 《沉星之序》获2026 TapTap年度游戏大赏「玩家最喜爱PC游戏」提名并入围「最佳PC独立游戏奖」，投票至12月27日；② 账号以圣诞值班梗宣传《零售地狱》限时65折。",
+      "via": [],
+      "sources": [
+        "bilibili:1285256370539462676",
+        "bilibili:1285352723835781126"
+      ]
+    },
+    {
+      "handle": "bili_3546854253923281",
+      "category": "",
+      "summary": "账号感谢炒饭老师并宣传武汉视觉小说only展会，引导在千岛组局购票。",
+      "via": [],
+      "sources": [
+        "bilibili:1285274641331388438"
+      ]
+    },
+    {
+      "handle": "bili_3546856072154027",
+      "category": "",
+      "summary": "《越界恋人》官方快闪活动将于2027年1月2日在上海与广州举办，TamaMako携手CRYSTALiA并抽选1名粉丝送纪念品。",
+      "via": [],
+      "sources": [
+        "bilibili:1285346496127959062"
+      ]
+    },
+    {
+      "handle": "bili_3546900143802616",
+      "category": "",
+      "summary": "账号介绍《Muv-Luv Unlimited篇》圣诞派对剧情，训练取消后大家交换礼物。",
+      "via": [],
+      "sources": [
+        "bilibili:1285346274901491719"
+      ]
+    },
+    {
+      "handle": "bili_3546816528255265",
+      "category": "",
+      "summary": "Key社账号庆祝12月24日《CLANNAD》古河渚生日。",
+      "via": [],
+      "sources": [
+        "bilibili:1285052499177242624"
+      ]
+    },
+    {
+      "handle": "bili_138256",
+      "category": "",
+      "summary": "账号转发道具发放消息，称免费小礼物已到炒饭手里，欢迎来玩。",
+      "via": [],
+      "sources": [
+        "bilibili:1285294539914870793"
+      ]
+    },
+    {
+      "handle": "bili_3546560407275783",
+      "category": "",
+      "summary": "另一账号同步转发《越界恋人》2027年1月2日上海与广州快闪活动及抽奖信息。",
+      "via": [],
+      "sources": [
+        "bilibili:1285346496127959076"
+      ]
+    },
+    {
+      "handle": "bili_3546727040682166",
+      "category": "",
+      "summary": "账号借《星光咖啡馆与死神之蝶》表情包送上节日快乐。",
+      "via": [],
+      "sources": [
+        "bilibili:1285250374747291650"
+      ]
+    },
+    {
+      "handle": "bili_41883712",
+      "category": "",
+      "summary": "① HIKARI FIELD官网商城促销MOONSTONE《追忆夏色年华》官方中文版，22元，内置简繁中文并支持Steam成就等；② HIKARI FIELD促销Lump of Sugar《雪境迷途遇仙踪》国际中文版，24元，原画萌木原文武，支持简繁切换；③ HIKARI FIELD为《想要传达给你的爱恋》四条凛香生日推出当日特别减1元优惠，介绍君岛青等原画与新岛夕剧本；④ HIKARI FIELD促销柚子社《天使☆嚣嚣 RE-BOOT!》国际中文版，53元，1080p并内置简繁日英四版本；⑤ HIKARI FIELD促销《痴情哥哥与病弱妹妹的乡间生活》海外版，38元，收录本篇与append1-5，五语言并附《爱上火车》等音声特典；⑥ HIKARI FIELD促销SAGA PLANETS《初雪樱》海外版，45元，1080p四语言并支持成就与卡牌。",
+      "via": [],
+      "sources": [
+        "bilibili:1285067961020710917",
+        "bilibili:1285207117999898624",
+        "bilibili:1285253503655084032",
+        "bilibili:1285299889295589380",
+        "bilibili:1285346274937143296",
+        "bilibili:1285392660575551494"
+      ]
+    },
+    {
+      "handle": "bili_3493105997187935",
+      "category": "",
+      "summary": "① 弱者RPG《人弱被人骑》中文版Steam商店页上线，含4名女主、多结局与恋爱模拟要素，呼吁加入愿望单；② 《人弱被人骑》中文版Steam商店页上线消息附带试玩演示，再次呼吁加入愿望单。",
+      "via": [],
+      "sources": [
+        "bilibili:1285208623400615943",
+        "bilibili:1285377286718095424"
+      ]
+    },
+    {
+      "handle": "bili_1436152920",
+      "category": "",
+      "summary": "① JAST Store与Steam冬季特卖进行中，宣传只有选定女主角才能开启其特殊事件；② 账号宣传经典蔷薇向视觉小说《sweet pool》参与Steam冬季4折，提及淵井鏑剧本；③ 账号宣传《Eiyu*Senki – The World Conquest》参与Steam冬季5折，主打收集历史人物；④ 账号宣传《VenusBlood GAIA International》参与Steam冬季75折；⑤ 账号提醒视觉小说《在校日》将于12月25日上线。",
+      "via": [],
+      "sources": [
+        "bilibili:1285214848964100098",
+        "bilibili:1285261234610896903",
+        "bilibili:1285307620227284992",
+        "bilibili:1285338544002301959",
+        "bilibili:1285384929669021705"
+      ]
+    },
+    {
+      "handle": "bili_477655087",
+      "category": "",
+      "summary": "账号提醒Steam冬季特卖中《Little Busters!》等Key作品正在特价。",
+      "via": [],
+      "sources": [
+        "bilibili:1285361736789000201"
+      ]
+    },
+    {
+      "handle": "bili_39471072",
+      "category": "",
+      "summary": "① Key社账号同祝《CLANNAD》古河渚生日与《LUNARiA -Virtualized Moonchild-》发售五周年，并提及松山刚后续作品；② 《HEAVEN BURNS RED》日服/繁中服/韩服平安夜情报局预告麻枝准主笔「最终章第六章」首则消息、现役队员首篇个人活动与新卡；③ Key社成员Na-Ga发本周水贴，以「anemoi」名义问圣诞要不要来点披萨；④ A3推出Key社《anemoi》和服主题Q版周边，2027年3月中旬发货，1月30日至2月12日在池袋eeo store线下上架并开放预订；⑤ COSPA推出《CLANNAD》光坂高校校徽魔术贴徽章（含税2420日元），并再版官方授权光坂高校校服cos服；⑥ 键闻速报：麻枝准主笔《HEAVEN BURNS RED》主线「作为最终章的第六章」定于2027年3月开幕；⑦ 账号称31F华村诗纪终于等到以自己为主角的剧情活动；⑧ 华村诗纪声优时泽香保里留言「久等了，小鸟们」；⑨ 《绯染情报局》日版第133期完整回放，主持为前川凉子与内田秀，GREE娱乐社长柿沼洋平陪场；⑩ 绯染情报局12月24日总结：祝30G菅原千惠生日，公布「最终章第六章」首则消息、新卡详情与华村诗纪个人活动信息。",
+      "via": [],
+      "sources": [
+        "bilibili:1285068218775371814",
+        "bilibili:1285191656132313110",
+        "bilibili:1285253761360461828",
+        "bilibili:1285334775184228360",
+        "bilibili:1285354005883518994",
+        "bilibili:1285387495885766661",
+        "bilibili:1285388994791604227",
+        "bilibili:1285397099392794625",
+        "bilibili:1285401695049744405",
+        "bilibili:1285419093917171717"
+      ]
+    },
+    {
+      "handle": "bili_16302815",
+      "category": "",
+      "summary": "阿宅分享社死日常：丢弃坏手办被楼下大妈捡回门口，感叹下次得丢远点。",
+      "via": [],
+      "sources": [
+        "bilibili:1285223277794426885"
+      ]
+    }
+  ],
+  "provenance": {
+    "generator": "daily",
+    "prompt_version": 13,
+    "cache_key": "answers:1",
+    "generated_at": "2026-12-24T16:05:30+00:00",
+    "versions": {
+      "generator": "daily/apply/2",
+      "prompt_version": 13,
+      "prompt_md_sha256": "",
+      "prompt_json_sha256": "",
+      "input_hash": "",
+      "generation_schema_sha256": "sha256:bfd877ef2e464acdcc0c6aed5efdef97f5745e701f9c57dc9f70c86ef16afcb3",
+      "report_schema_sha256": "sha256:cd17ea722c640a17f6a1a9143af1581e9169a50c800be78af8aa8f7e9584f61a",
+      "weekly_rules_sha256": "sha256:cee5737bde1ebb47d1103daae27f8ae69fa6d2b2f13625fee24d4efdb2405bcd"
+    }
+  }
+}
