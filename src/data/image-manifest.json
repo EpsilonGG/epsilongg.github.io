@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-23T16:36:40.339Z",
+  "generatedAt": "2026-12-27T10:59:18.615Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -24336,6 +24336,425 @@
           "w": 1600,
           "src": "/images/blog/ksl-live-world-2026-report/23-1600.webp",
           "bytes": 162522
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/01.jpg": {
+      "w": 884,
+      "h": 600,
+      "bytes": 99192,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/01-600.webp",
+          "bytes": 44648
+        },
+        {
+          "w": 884,
+          "src": "/images/blog/kyokucho-maid-education-interview/01-884.webp",
+          "bytes": 80642
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/02.jpg": {
+      "w": 1024,
+      "h": 818,
+      "bytes": 176765,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/02-600.webp",
+          "bytes": 63504
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/kyokucho-maid-education-interview/02-1024.webp",
+          "bytes": 139350
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/03.jpg": {
+      "w": 960,
+      "h": 540,
+      "bytes": 56096,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/03-600.webp",
+          "bytes": 19496
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kyokucho-maid-education-interview/03-960.webp",
+          "bytes": 36488
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/04.jpg": {
+      "w": 960,
+      "h": 540,
+      "bytes": 132606,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/04-600.webp",
+          "bytes": 54996
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kyokucho-maid-education-interview/04-960.webp",
+          "bytes": 113628
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/05.jpg": {
+      "w": 960,
+      "h": 540,
+      "bytes": 112299,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/05-600.webp",
+          "bytes": 46012
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/kyokucho-maid-education-interview/05-960.webp",
+          "bytes": 89764
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/06.jpg": {
+      "w": 1024,
+      "h": 505,
+      "bytes": 77848,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/06-600.webp",
+          "bytes": 26470
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/kyokucho-maid-education-interview/06-1024.webp",
+          "bytes": 58352
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/07.jpg": {
+      "w": 883,
+      "h": 1024,
+      "bytes": 118088,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/07-600.webp",
+          "bytes": 52112
+        },
+        {
+          "w": 883,
+          "src": "/images/blog/kyokucho-maid-education-interview/07-883.webp",
+          "bytes": 84980
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/08.jpg": {
+      "w": 436,
+      "h": 402,
+      "bytes": 41711,
+      "variants": [
+        {
+          "w": 436,
+          "src": "/images/blog/kyokucho-maid-education-interview/08-436.webp",
+          "bytes": 35260
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/09.jpg": {
+      "w": 800,
+      "h": 418,
+      "bytes": 75564,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/09-600.webp",
+          "bytes": 40594
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/kyokucho-maid-education-interview/09-800.webp",
+          "bytes": 60278
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/10.jpg": {
+      "w": 884,
+      "h": 600,
+      "bytes": 98527,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/10-600.webp",
+          "bytes": 44296
+        },
+        {
+          "w": 884,
+          "src": "/images/blog/kyokucho-maid-education-interview/10-884.webp",
+          "bytes": 79416
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/11.jpg": {
+      "w": 1024,
+      "h": 818,
+      "bytes": 176765,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/11-600.webp",
+          "bytes": 63504
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/kyokucho-maid-education-interview/11-1024.webp",
+          "bytes": 139350
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/12.jpg": {
+      "w": 560,
+      "h": 420,
+      "bytes": 58562,
+      "variants": [
+        {
+          "w": 560,
+          "src": "/images/blog/kyokucho-maid-education-interview/12-560.webp",
+          "bytes": 47616
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/13.jpg": {
+      "w": 1024,
+      "h": 998,
+      "bytes": 113148,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/13-600.webp",
+          "bytes": 37638
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/kyokucho-maid-education-interview/13-1024.webp",
+          "bytes": 76674
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/14.jpg": {
+      "w": 1024,
+      "h": 730,
+      "bytes": 91072,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/14-600.webp",
+          "bytes": 30480
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/kyokucho-maid-education-interview/14-1024.webp",
+          "bytes": 62890
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/15.jpg": {
+      "w": 560,
+      "h": 420,
+      "bytes": 61919,
+      "variants": [
+        {
+          "w": 560,
+          "src": "/images/blog/kyokucho-maid-education-interview/15-560.webp",
+          "bytes": 53030
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/16.jpg": {
+      "w": 725,
+      "h": 1024,
+      "bytes": 89209,
+      "variants": [
+        {
+          "w": 725,
+          "src": "/images/blog/kyokucho-maid-education-interview/16-725.webp",
+          "bytes": 66872
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/17.jpg": {
+      "w": 1024,
+      "h": 574,
+      "bytes": 75347,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/17-600.webp",
+          "bytes": 26654
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/kyokucho-maid-education-interview/17-1024.webp",
+          "bytes": 57916
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/18.jpg": {
+      "w": 878,
+      "h": 1024,
+      "bytes": 97063,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/18-600.webp",
+          "bytes": 41912
+        },
+        {
+          "w": 878,
+          "src": "/images/blog/kyokucho-maid-education-interview/18-878.webp",
+          "bytes": 72022
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/19.jpg": {
+      "w": 553,
+      "h": 665,
+      "bytes": 51070,
+      "variants": [
+        {
+          "w": 553,
+          "src": "/images/blog/kyokucho-maid-education-interview/19-553.webp",
+          "bytes": 39102
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/20.jpg": {
+      "w": 906,
+      "h": 967,
+      "bytes": 123937,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/20-600.webp",
+          "bytes": 55570
+        },
+        {
+          "w": 906,
+          "src": "/images/blog/kyokucho-maid-education-interview/20-906.webp",
+          "bytes": 98808
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/21.jpg": {
+      "w": 560,
+      "h": 420,
+      "bytes": 65107,
+      "variants": [
+        {
+          "w": 560,
+          "src": "/images/blog/kyokucho-maid-education-interview/21-560.webp",
+          "bytes": 57058
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/22.jpg": {
+      "w": 814,
+      "h": 851,
+      "bytes": 125558,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/22-600.webp",
+          "bytes": 68738
+        },
+        {
+          "w": 814,
+          "src": "/images/blog/kyokucho-maid-education-interview/22-814.webp",
+          "bytes": 104566
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/23.jpg": {
+      "w": 1024,
+      "h": 440,
+      "bytes": 91843,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/23-600.webp",
+          "bytes": 33616
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/kyokucho-maid-education-interview/23-1024.webp",
+          "bytes": 76762
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/24.jpg": {
+      "w": 835,
+      "h": 1024,
+      "bytes": 116356,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/24-600.webp",
+          "bytes": 58182
+        },
+        {
+          "w": 835,
+          "src": "/images/blog/kyokucho-maid-education-interview/24-835.webp",
+          "bytes": 87470
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/25.jpg": {
+      "w": 725,
+      "h": 1024,
+      "bytes": 108353,
+      "variants": [
+        {
+          "w": 725,
+          "src": "/images/blog/kyokucho-maid-education-interview/25-725.webp",
+          "bytes": 87774
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/26.jpg": {
+      "w": 725,
+      "h": 1024,
+      "bytes": 68132,
+      "variants": [
+        {
+          "w": 725,
+          "src": "/images/blog/kyokucho-maid-education-interview/26-725.webp",
+          "bytes": 48238
+        }
+      ]
+    },
+    "/images/blog/kyokucho-maid-education-interview/27.jpg": {
+      "w": 800,
+      "h": 418,
+      "bytes": 75564,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/kyokucho-maid-education-interview/27-600.webp",
+          "bytes": 40594
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/kyokucho-maid-education-interview/27-800.webp",
+          "bytes": 60278
         }
       ]
     },
