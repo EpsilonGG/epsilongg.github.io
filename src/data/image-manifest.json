@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-27T10:59:18.615Z",
+  "generatedAt": "2026-12-28T06:01:10.844Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -6797,6 +6797,287 @@
           "w": 1600,
           "src": "/images/blog/famitsu-aniplex-roundtable/hero-1600.webp",
           "bytes": 237116
+        }
+      ]
+    },
+    "/images/blog/famitsu-fgo-11th-anniversary-interview/01.jpg": {
+      "w": 1600,
+      "h": 900,
+      "bytes": 152279,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/01-600.webp",
+          "bytes": 29868
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/01-960.webp",
+          "bytes": 51844
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/01-1600.webp",
+          "bytes": 92162
+        }
+      ]
+    },
+    "/images/blog/famitsu-fgo-11th-anniversary-interview/02.jpg": {
+      "w": 1378,
+      "h": 1378,
+      "bytes": 103015,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/02-600.webp",
+          "bytes": 26628
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/02-960.webp",
+          "bytes": 43862
+        },
+        {
+          "w": 1378,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/02-1378.webp",
+          "bytes": 60644
+        }
+      ]
+    },
+    "/images/blog/famitsu-fgo-11th-anniversary-interview/03.jpg": {
+      "w": 1068,
+      "h": 1068,
+      "bytes": 55158,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/03-600.webp",
+          "bytes": 17424
+        },
+        {
+          "w": 1068,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/03-1068.webp",
+          "bytes": 31144
+        }
+      ]
+    },
+    "/images/blog/famitsu-fgo-11th-anniversary-interview/04.jpg": {
+      "w": 1600,
+      "h": 738,
+      "bytes": 81719,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/04-600.webp",
+          "bytes": 15370
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/04-960.webp",
+          "bytes": 24908
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/04-1600.webp",
+          "bytes": 43678
+        }
+      ]
+    },
+    "/images/blog/famitsu-fgo-11th-anniversary-interview/05.jpg": {
+      "w": 1600,
+      "h": 738,
+      "bytes": 100656,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/05-600.webp",
+          "bytes": 18340
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/05-960.webp",
+          "bytes": 32690
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/05-1600.webp",
+          "bytes": 59200
+        }
+      ]
+    },
+    "/images/blog/famitsu-fgo-11th-anniversary-interview/06.jpg": {
+      "w": 1600,
+      "h": 738,
+      "bytes": 144121,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/06-600.webp",
+          "bytes": 30134
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/06-960.webp",
+          "bytes": 52344
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/06-1600.webp",
+          "bytes": 91302
+        }
+      ]
+    },
+    "/images/blog/famitsu-fgo-11th-anniversary-interview/07.jpg": {
+      "w": 1600,
+      "h": 738,
+      "bytes": 155720,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/07-600.webp",
+          "bytes": 33904
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/07-960.webp",
+          "bytes": 59584
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/07-1600.webp",
+          "bytes": 104598
+        }
+      ]
+    },
+    "/images/blog/famitsu-fgo-11th-anniversary-interview/08.jpg": {
+      "w": 1600,
+      "h": 738,
+      "bytes": 168152,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/08-600.webp",
+          "bytes": 34784
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/08-960.webp",
+          "bytes": 61134
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/08-1600.webp",
+          "bytes": 106892
+        }
+      ]
+    },
+    "/images/blog/famitsu-fgo-11th-anniversary-interview/09.jpg": {
+      "w": 1600,
+      "h": 738,
+      "bytes": 126592,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/09-600.webp",
+          "bytes": 24454
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/09-960.webp",
+          "bytes": 41966
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/09-1600.webp",
+          "bytes": 71260
+        }
+      ]
+    },
+    "/images/blog/famitsu-fgo-11th-anniversary-interview/10.jpg": {
+      "w": 1600,
+      "h": 738,
+      "bytes": 149511,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/10-600.webp",
+          "bytes": 25374
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/10-960.webp",
+          "bytes": 49474
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/10-1600.webp",
+          "bytes": 98166
+        }
+      ]
+    },
+    "/images/blog/famitsu-fgo-11th-anniversary-interview/11.jpg": {
+      "w": 1600,
+      "h": 738,
+      "bytes": 129766,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/11-600.webp",
+          "bytes": 24712
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/11-960.webp",
+          "bytes": 42750
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/11-1600.webp",
+          "bytes": 79890
+        }
+      ]
+    },
+    "/images/blog/famitsu-fgo-11th-anniversary-interview/12.jpg": {
+      "w": 1600,
+      "h": 738,
+      "bytes": 95914,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/12-600.webp",
+          "bytes": 16640
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/12-960.webp",
+          "bytes": 28352
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/12-1600.webp",
+          "bytes": 52982
+        }
+      ]
+    },
+    "/images/blog/famitsu-fgo-11th-anniversary-interview/13.jpg": {
+      "w": 1600,
+      "h": 738,
+      "bytes": 52979,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/13-600.webp",
+          "bytes": 8000
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/13-960.webp",
+          "bytes": 14134
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/famitsu-fgo-11th-anniversary-interview/13-1600.webp",
+          "bytes": 24782
         }
       ]
     },
