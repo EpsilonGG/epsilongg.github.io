@@ -1,6 +1,6 @@
 {
   "$comment": "由 scripts/optimize_images.mjs 生成，请勿手改。",
-  "generatedAt": "2026-12-28T06:01:10.844Z",
+  "generatedAt": "2026-12-30T09:24:07.332Z",
   "images": {
     "/images/blog/4gamer-gate-of-gates-interview/01.jpg": {
       "w": 1280,
@@ -459,6 +459,896 @@
           "w": 1200,
           "src": "/images/blog/4gamer-last-origin-2-agf2026/18-1200.webp",
           "bytes": 115918
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/01.jpg": {
+      "w": 913,
+      "h": 1260,
+      "bytes": 321874,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/01-600.webp",
+          "bytes": 129750
+        },
+        {
+          "w": 913,
+          "src": "/images/blog/4gamer-millard-indie-interview/01-913.webp",
+          "bytes": 258888
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/02.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 152817,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/02-600.webp",
+          "bytes": 25394
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/02-960.webp",
+          "bytes": 54292
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/4gamer-millard-indie-interview/02-1280.webp",
+          "bytes": 92078
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/03.jpg": {
+      "w": 1043,
+      "h": 1592,
+      "bytes": 148352,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/03-600.webp",
+          "bytes": 27594
+        },
+        {
+          "w": 1043,
+          "src": "/images/blog/4gamer-millard-indie-interview/03-1043.webp",
+          "bytes": 74818
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/04.jpg": {
+      "w": 512,
+      "h": 352,
+      "bytes": 66012,
+      "variants": [
+        {
+          "w": 512,
+          "src": "/images/blog/4gamer-millard-indie-interview/04-512.webp",
+          "bytes": 49410
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/05.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 261449,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/05-600.webp",
+          "bytes": 50276
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/05-960.webp",
+          "bytes": 115566
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/4gamer-millard-indie-interview/05-1280.webp",
+          "bytes": 199804
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/06.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 65112,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/06-600.webp",
+          "bytes": 10644
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/06-960.webp",
+          "bytes": 19488
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/4gamer-millard-indie-interview/06-1280.webp",
+          "bytes": 30462
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/07.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 167363,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/07-600.webp",
+          "bytes": 29636
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/07-960.webp",
+          "bytes": 65756
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/4gamer-millard-indie-interview/07-1280.webp",
+          "bytes": 109818
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/08.jpg": {
+      "w": 800,
+      "h": 943,
+      "bytes": 85809,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/08-600.webp",
+          "bytes": 30678
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/4gamer-millard-indie-interview/08-800.webp",
+          "bytes": 46390
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/09.jpg": {
+      "w": 1600,
+      "h": 688,
+      "bytes": 286915,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/09-600.webp",
+          "bytes": 41686
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/09-960.webp",
+          "bytes": 94756
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/4gamer-millard-indie-interview/09-1600.webp",
+          "bytes": 221884
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/10.jpg": {
+      "w": 597,
+      "h": 822,
+      "bytes": 127415,
+      "variants": [
+        {
+          "w": 597,
+          "src": "/images/blog/4gamer-millard-indie-interview/10-597.webp",
+          "bytes": 100952
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/11.jpg": {
+      "w": 1600,
+      "h": 772,
+      "bytes": 190315,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/11-600.webp",
+          "bytes": 27012
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/11-960.webp",
+          "bytes": 54244
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/4gamer-millard-indie-interview/11-1600.webp",
+          "bytes": 111962
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/12.jpg": {
+      "w": 603,
+      "h": 378,
+      "bytes": 53490,
+      "variants": [
+        {
+          "w": 603,
+          "src": "/images/blog/4gamer-millard-indie-interview/12-603.webp",
+          "bytes": 42594
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/13.jpg": {
+      "w": 645,
+      "h": 384,
+      "bytes": 58733,
+      "variants": [
+        {
+          "w": 645,
+          "src": "/images/blog/4gamer-millard-indie-interview/13-645.webp",
+          "bytes": 46188
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/14.jpg": {
+      "w": 512,
+      "h": 384,
+      "bytes": 36279,
+      "variants": [
+        {
+          "w": 512,
+          "src": "/images/blog/4gamer-millard-indie-interview/14-512.webp",
+          "bytes": 24738
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/15.jpg": {
+      "w": 1600,
+      "h": 1553,
+      "bytes": 273500,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/15-600.webp",
+          "bytes": 44192
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/15-960.webp",
+          "bytes": 77074
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/4gamer-millard-indie-interview/15-1600.webp",
+          "bytes": 141186
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/16.jpg": {
+      "w": 1600,
+      "h": 1088,
+      "bytes": 460979,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/16-600.webp",
+          "bytes": 56288
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/16-960.webp",
+          "bytes": 136598
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/4gamer-millard-indie-interview/16-1600.webp",
+          "bytes": 332610
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/17.jpg": {
+      "w": 800,
+      "h": 600,
+      "bytes": 49701,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/17-600.webp",
+          "bytes": 18752
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/4gamer-millard-indie-interview/17-800.webp",
+          "bytes": 25742
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/18.jpg": {
+      "w": 800,
+      "h": 600,
+      "bytes": 35930,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/18-600.webp",
+          "bytes": 10124
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/4gamer-millard-indie-interview/18-800.webp",
+          "bytes": 15676
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/19.jpg": {
+      "w": 800,
+      "h": 600,
+      "bytes": 126264,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/19-600.webp",
+          "bytes": 61678
+        },
+        {
+          "w": 800,
+          "src": "/images/blog/4gamer-millard-indie-interview/19-800.webp",
+          "bytes": 96376
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/20.jpg": {
+      "w": 512,
+      "h": 384,
+      "bytes": 34160,
+      "variants": [
+        {
+          "w": 512,
+          "src": "/images/blog/4gamer-millard-indie-interview/20-512.webp",
+          "bytes": 22586
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/21.jpg": {
+      "w": 254,
+      "h": 321,
+      "bytes": 16854,
+      "variants": [
+        {
+          "w": 254,
+          "src": "/images/blog/4gamer-millard-indie-interview/21-254.webp",
+          "bytes": 11362
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/22.jpg": {
+      "w": 1600,
+      "h": 900,
+      "bytes": 317725,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/22-600.webp",
+          "bytes": 44818
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/22-960.webp",
+          "bytes": 99550
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/4gamer-millard-indie-interview/22-1600.webp",
+          "bytes": 222312
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/23.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 277799,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/23-600.webp",
+          "bytes": 59340
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/23-960.webp",
+          "bytes": 122798
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/4gamer-millard-indie-interview/23-1280.webp",
+          "bytes": 199460
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/24.jpg": {
+      "w": 512,
+      "h": 384,
+      "bytes": 29727,
+      "variants": [
+        {
+          "w": 512,
+          "src": "/images/blog/4gamer-millard-indie-interview/24-512.webp",
+          "bytes": 18424
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/25.jpg": {
+      "w": 1600,
+      "h": 900,
+      "bytes": 173695,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/25-600.webp",
+          "bytes": 24596
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/25-960.webp",
+          "bytes": 50314
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/4gamer-millard-indie-interview/25-1600.webp",
+          "bytes": 106500
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/26.jpg": {
+      "w": 254,
+      "h": 364,
+      "bytes": 17102,
+      "variants": [
+        {
+          "w": 254,
+          "src": "/images/blog/4gamer-millard-indie-interview/26-254.webp",
+          "bytes": 11018
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/27.jpg": {
+      "w": 1024,
+      "h": 576,
+      "bytes": 85740,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/27-600.webp",
+          "bytes": 24516
+        },
+        {
+          "w": 1024,
+          "src": "/images/blog/4gamer-millard-indie-interview/27-1024.webp",
+          "bytes": 52126
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/28.jpg": {
+      "w": 1131,
+      "h": 733,
+      "bytes": 202635,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/28-600.webp",
+          "bytes": 47418
+        },
+        {
+          "w": 1131,
+          "src": "/images/blog/4gamer-millard-indie-interview/28-1131.webp",
+          "bytes": 152196
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/29.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 44785,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/29-600.webp",
+          "bytes": 7780
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/29-960.webp",
+          "bytes": 11148
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/4gamer-millard-indie-interview/29-1280.webp",
+          "bytes": 15096
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/30.jpg": {
+      "w": 1600,
+      "h": 1200,
+      "bytes": 212763,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/30-600.webp",
+          "bytes": 22250
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/30-960.webp",
+          "bytes": 43248
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/4gamer-millard-indie-interview/30-1600.webp",
+          "bytes": 107482
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/31.jpg": {
+      "w": 512,
+      "h": 384,
+      "bytes": 35175,
+      "variants": [
+        {
+          "w": 512,
+          "src": "/images/blog/4gamer-millard-indie-interview/31-512.webp",
+          "bytes": 22848
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/32.jpg": {
+      "w": 1536,
+      "h": 864,
+      "bytes": 22527,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/32-600.webp",
+          "bytes": 3164
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/32-960.webp",
+          "bytes": 5592
+        },
+        {
+          "w": 1536,
+          "src": "/images/blog/4gamer-millard-indie-interview/32-1536.webp",
+          "bytes": 9312
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/33.jpg": {
+      "w": 615,
+      "h": 690,
+      "bytes": 149835,
+      "variants": [
+        {
+          "w": 615,
+          "src": "/images/blog/4gamer-millard-indie-interview/33-615.webp",
+          "bytes": 143698
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/34.jpg": {
+      "w": 1200,
+      "h": 900,
+      "bytes": 102948,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/34-600.webp",
+          "bytes": 21306
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-millard-indie-interview/34-1200.webp",
+          "bytes": 52644
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/35.jpg": {
+      "w": 1600,
+      "h": 1065,
+      "bytes": 446943,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/35-600.webp",
+          "bytes": 60018
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/35-960.webp",
+          "bytes": 140208
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/4gamer-millard-indie-interview/35-1600.webp",
+          "bytes": 311162
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/36.jpg": {
+      "w": 1600,
+      "h": 900,
+      "bytes": 103721,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/36-600.webp",
+          "bytes": 13402
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/36-960.webp",
+          "bytes": 26920
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/4gamer-millard-indie-interview/36-1600.webp",
+          "bytes": 57436
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/37.jpg": {
+      "w": 254,
+      "h": 350,
+      "bytes": 18531,
+      "variants": [
+        {
+          "w": 254,
+          "src": "/images/blog/4gamer-millard-indie-interview/37-254.webp",
+          "bytes": 12656
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/38.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 164568,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/38-600.webp",
+          "bytes": 33642
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/38-960.webp",
+          "bytes": 71666
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/4gamer-millard-indie-interview/38-1280.webp",
+          "bytes": 108552
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/39.jpg": {
+      "w": 1600,
+      "h": 900,
+      "bytes": 278043,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/39-600.webp",
+          "bytes": 38424
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/39-960.webp",
+          "bytes": 83036
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/4gamer-millard-indie-interview/39-1600.webp",
+          "bytes": 190900
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/40.jpg": {
+      "w": 1200,
+      "h": 900,
+      "bytes": 332866,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/40-600.webp",
+          "bytes": 73660
+        },
+        {
+          "w": 1200,
+          "src": "/images/blog/4gamer-millard-indie-interview/40-1200.webp",
+          "bytes": 279658
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/41.jpg": {
+      "w": 512,
+      "h": 384,
+      "bytes": 34065,
+      "variants": [
+        {
+          "w": 512,
+          "src": "/images/blog/4gamer-millard-indie-interview/41-512.webp",
+          "bytes": 21452
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/42.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 161054,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/42-600.webp",
+          "bytes": 37426
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/42-960.webp",
+          "bytes": 69978
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/4gamer-millard-indie-interview/42-1280.webp",
+          "bytes": 95808
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/43.jpg": {
+      "w": 1218,
+      "h": 186,
+      "bytes": 22103,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/43-600.webp",
+          "bytes": 4440
+        },
+        {
+          "w": 1218,
+          "src": "/images/blog/4gamer-millard-indie-interview/43-1218.webp",
+          "bytes": 12504
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/44.jpg": {
+      "w": 1400,
+      "h": 1050,
+      "bytes": 262816,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/44-600.webp",
+          "bytes": 45696
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/44-960.webp",
+          "bytes": 92608
+        },
+        {
+          "w": 1400,
+          "src": "/images/blog/4gamer-millard-indie-interview/44-1400.webp",
+          "bytes": 163416
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/45.jpg": {
+      "w": 254,
+      "h": 354,
+      "bytes": 17523,
+      "variants": [
+        {
+          "w": 254,
+          "src": "/images/blog/4gamer-millard-indie-interview/45-254.webp",
+          "bytes": 11616
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/46.jpg": {
+      "w": 1536,
+      "h": 857,
+      "bytes": 231628,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/46-600.webp",
+          "bytes": 46112
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/46-960.webp",
+          "bytes": 84868
+        },
+        {
+          "w": 1536,
+          "src": "/images/blog/4gamer-millard-indie-interview/46-1536.webp",
+          "bytes": 142644
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/47.jpg": {
+      "w": 1600,
+      "h": 656,
+      "bytes": 137453,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/47-600.webp",
+          "bytes": 21334
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/47-960.webp",
+          "bytes": 40366
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/4gamer-millard-indie-interview/47-1600.webp",
+          "bytes": 78492
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/48.jpg": {
+      "w": 1536,
+      "h": 1024,
+      "bytes": 298814,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/48-600.webp",
+          "bytes": 47934
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/4gamer-millard-indie-interview/48-960.webp",
+          "bytes": 103186
+        },
+        {
+          "w": 1536,
+          "src": "/images/blog/4gamer-millard-indie-interview/48-1536.webp",
+          "bytes": 208382
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/49.jpg": {
+      "w": 740,
+      "h": 1184,
+      "bytes": 158005,
+      "variants": [
+        {
+          "w": 740,
+          "src": "/images/blog/4gamer-millard-indie-interview/49-740.webp",
+          "bytes": 97408
+        }
+      ]
+    },
+    "/images/blog/4gamer-millard-indie-interview/50.jpg": {
+      "w": 996,
+      "h": 720,
+      "bytes": 247276,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/4gamer-millard-indie-interview/50-600.webp",
+          "bytes": 82274
+        },
+        {
+          "w": 996,
+          "src": "/images/blog/4gamer-millard-indie-interview/50-996.webp",
+          "bytes": 202446
         }
       ]
     },
@@ -5873,6 +6763,590 @@
           "w": 1080,
           "src": "/images/blog/busara-bugbug-interview/15-1080.webp",
           "bytes": 32608
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/01.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 159229,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/01-600.webp",
+          "bytes": 34782
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/01-960.webp",
+          "bytes": 75046
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/01-1280.webp",
+          "bytes": 114866
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/02.jpg": {
+      "w": 1600,
+      "h": 1103,
+      "bytes": 163955,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/02-600.webp",
+          "bytes": 25978
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/02-960.webp",
+          "bytes": 45856
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/02-1600.webp",
+          "bytes": 80668
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/03.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 167976,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/03-600.webp",
+          "bytes": 23732
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/03-960.webp",
+          "bytes": 43048
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/03-1600.webp",
+          "bytes": 86718
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/04.jpg": {
+      "w": 446,
+      "h": 600,
+      "bytes": 30737,
+      "variants": [
+        {
+          "w": 446,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/04-446.webp",
+          "bytes": 17900
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/05.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 178853,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/05-600.webp",
+          "bytes": 26422
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/05-960.webp",
+          "bytes": 47864
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/05-1600.webp",
+          "bytes": 93672
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/06.jpg": {
+      "w": 1600,
+      "h": 1103,
+      "bytes": 140501,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/06-600.webp",
+          "bytes": 18126
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/06-960.webp",
+          "bytes": 30070
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/06-1600.webp",
+          "bytes": 55560
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/07.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 197328,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/07-600.webp",
+          "bytes": 29582
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/07-960.webp",
+          "bytes": 55270
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/07-1600.webp",
+          "bytes": 109464
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/08.jpg": {
+      "w": 1600,
+      "h": 1103,
+      "bytes": 119630,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/08-600.webp",
+          "bytes": 15654
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/08-960.webp",
+          "bytes": 27586
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/08-1600.webp",
+          "bytes": 52152
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/09.jpg": {
+      "w": 1600,
+      "h": 1103,
+      "bytes": 136827,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/09-600.webp",
+          "bytes": 20938
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/09-960.webp",
+          "bytes": 37106
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/09-1600.webp",
+          "bytes": 67700
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/10.jpg": {
+      "w": 1600,
+      "h": 1103,
+      "bytes": 171409,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/10-600.webp",
+          "bytes": 26592
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/10-960.webp",
+          "bytes": 47316
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/10-1600.webp",
+          "bytes": 81632
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/11.jpg": {
+      "w": 1600,
+      "h": 900,
+      "bytes": 140945,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/11-600.webp",
+          "bytes": 20402
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/11-960.webp",
+          "bytes": 37294
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/11-1600.webp",
+          "bytes": 74322
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/12.jpg": {
+      "w": 1600,
+      "h": 900,
+      "bytes": 342540,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/12-600.webp",
+          "bytes": 51494
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/12-960.webp",
+          "bytes": 108456
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/12-1600.webp",
+          "bytes": 246464
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/13.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 107707,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/13-600.webp",
+          "bytes": 13814
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/13-960.webp",
+          "bytes": 25198
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/13-1600.webp",
+          "bytes": 50664
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/14.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 123020,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/14-600.webp",
+          "bytes": 16564
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/14-960.webp",
+          "bytes": 30196
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/14-1600.webp",
+          "bytes": 58502
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/15.jpg": {
+      "w": 1600,
+      "h": 900,
+      "bytes": 142286,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/15-600.webp",
+          "bytes": 21702
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/15-960.webp",
+          "bytes": 39536
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/15-1600.webp",
+          "bytes": 74396
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/16.jpg": {
+      "w": 1600,
+      "h": 900,
+      "bytes": 118416,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/16-600.webp",
+          "bytes": 17378
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/16-960.webp",
+          "bytes": 28884
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/16-1600.webp",
+          "bytes": 54252
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/17.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 135365,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/17-600.webp",
+          "bytes": 18208
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/17-960.webp",
+          "bytes": 33026
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/17-1600.webp",
+          "bytes": 65534
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/18.jpg": {
+      "w": 1600,
+      "h": 898,
+      "bytes": 126617,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/18-600.webp",
+          "bytes": 18262
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/18-960.webp",
+          "bytes": 32792
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/18-1600.webp",
+          "bytes": 63522
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/19.jpg": {
+      "w": 1600,
+      "h": 900,
+      "bytes": 98801,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/19-600.webp",
+          "bytes": 12876
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/19-960.webp",
+          "bytes": 20678
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/19-1600.webp",
+          "bytes": 39282
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/20.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 145173,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/20-600.webp",
+          "bytes": 20000
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/20-960.webp",
+          "bytes": 35150
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/20-1600.webp",
+          "bytes": 69910
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/21.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 175635,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/21-600.webp",
+          "bytes": 24326
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/21-960.webp",
+          "bytes": 44990
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/21-1600.webp",
+          "bytes": 92116
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/22.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 148976,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/22-600.webp",
+          "bytes": 19258
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/22-960.webp",
+          "bytes": 35816
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/22-1600.webp",
+          "bytes": 76698
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/23.jpg": {
+      "w": 1600,
+      "h": 900,
+      "bytes": 159517,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/23-600.webp",
+          "bytes": 24922
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/23-960.webp",
+          "bytes": 47552
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/23-1600.webp",
+          "bytes": 92266
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/24.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 203575,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/24-600.webp",
+          "bytes": 29306
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/24-960.webp",
+          "bytes": 57026
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/24-1600.webp",
+          "bytes": 117540
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/25.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 137904,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/25-600.webp",
+          "bytes": 17996
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/25-960.webp",
+          "bytes": 32154
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/25-1600.webp",
+          "bytes": 66896
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/26.jpg": {
+      "w": 1600,
+      "h": 1066,
+      "bytes": 206802,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/26-600.webp",
+          "bytes": 29890
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/26-960.webp",
+          "bytes": 57794
+        },
+        {
+          "w": 1600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/26-1600.webp",
+          "bytes": 116726
+        }
+      ]
+    },
+    "/images/blog/denfami-pearl-in-blue-interview/27.jpg": {
+      "w": 1280,
+      "h": 720,
+      "bytes": 146321,
+      "variants": [
+        {
+          "w": 600,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/27-600.webp",
+          "bytes": 31462
+        },
+        {
+          "w": 960,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/27-960.webp",
+          "bytes": 65190
+        },
+        {
+          "w": 1280,
+          "src": "/images/blog/denfami-pearl-in-blue-interview/27-1280.webp",
+          "bytes": 100500
         }
       ]
     },
