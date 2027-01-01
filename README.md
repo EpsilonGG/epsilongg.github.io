@@ -35,9 +35,9 @@ Life Science ｜ Vibe Coding ｜ Galgame ｜ Doujin ASMR
 ## 最近更新
 
 <!-- RECENT:START -->
-- [“失败也好玩”的游戏正在走红——进军独立游戏市场的多美与“ENJOYN GAMES”看到了什么](https://epsilongg.github.io/blog/gamespark-enjoyn-games-interview/)
-- [渡辺僚一十二期专栏合集：黄油编剧的狂想与工作法](https://epsilongg.github.io/blog/bugbug-watanabe-ryoichi-columns/)
-- [渡辺僚一八篇创作术专栏合集：从被窝、澡堂到世界观的偏门工作法](https://epsilongg.github.io/blog/fanbox-watanabe-creative-technique-columns/)
+- [「独立」究竟是什么？大厂为什么执着于「独立」——Scott Millard 谈游戏业近三十年与创作自由的当下](https://epsilongg.github.io/blog/4gamer-millard-indie-interview/)
+- [「怎么脱女主角袜子」吵了三小时——《パールインブルー》制作人 × ゲムぼく。欲望满载的恋爱喜剧对谈](https://epsilongg.github.io/blog/denfami-pearl-in-blue-interview/)
+- [《FGO》奈须蘑菇＆武内崇 11 周年访谈：8 年前真的打算结束服务，目标是“最快乐、再无第二次的葬礼”](https://epsilongg.github.io/blog/famitsu-fgo-11th-anniversary-interview/)
 <!-- RECENT:END -->
 
 ---
